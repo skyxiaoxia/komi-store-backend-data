@@ -1,8 +1,8 @@
 {
   "category": "topics/media",
   "platform": "android",
-  "lastUpdated": "2026-11-29T09:58:08.114780Z",
-  "totalCount": 28,
+  "lastUpdated": "2026-11-30T11:14:14.431110Z",
+  "totalCount": 29,
   "repositories": [
     {
       "id": 598940882,
@@ -15,8 +15,8 @@
       "description": "An Android native video player",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/anilbeesetti/nextplayer",
-      "stargazersCount": 4827,
-      "forksCount": 419,
+      "stargazersCount": 4832,
+      "forksCount": 420,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -34,15 +34,15 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/anilbeesetti/nextplayer/releases{/id}",
-      "updatedAt": "2026-11-29T09:59:08Z",
+      "updatedAt": "2026-11-30T10:13:20Z",
       "createdAt": "2023-02-08T05:34:22Z",
       "pushedAt": "2026-11-28T15:03:00Z",
-      "downloadCount": 232021,
-      "openIssuesCount": 529,
+      "downloadCount": 232668,
+      "openIssuesCount": 530,
       "archived": false,
       "latestReleaseDate": "2026-11-14T16:03:53Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 614314251,
@@ -55,8 +55,8 @@
       "description": "Media Gallery app for Android made with Jetpack Compose",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/IacobIonut01/ReFra",
-      "stargazersCount": 3070,
-      "forksCount": 197,
+      "stargazersCount": 3074,
+      "forksCount": 198,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -66,15 +66,15 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/IacobIonut01/ReFra/releases{/id}",
-      "updatedAt": "2026-11-29T03:28:28Z",
+      "updatedAt": "2026-11-30T05:58:37Z",
       "createdAt": "2023-03-15T10:40:57Z",
-      "pushedAt": "2026-11-29T00:06:24Z",
-      "downloadCount": 237120,
-      "openIssuesCount": 181,
+      "pushedAt": "2026-11-30T00:31:56Z",
+      "downloadCount": 238536,
+      "openIssuesCount": 180,
       "archived": false,
       "latestReleaseDate": "2026-10-04T16:54:56Z",
-      "releaseRecency": 55,
-      "releaseRecencyText": "Released 55 days ago"
+      "releaseRecency": 56,
+      "releaseRecencyText": "Released 56 days ago"
     },
     {
       "id": 1088320038,
@@ -87,8 +87,8 @@
       "description": "A beautiful media player for android, based on mpv-android and built with Jetpack Compose. Forked from mpvKt",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/marlboro-advance/mpvEx",
-      "stargazersCount": 2833,
-      "forksCount": 257,
+      "stargazersCount": 2838,
+      "forksCount": 260,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -102,15 +102,62 @@
         "videoplayer"
       ],
       "releasesUrl": "https://api.github.com/repos/marlboro-advance/mpvEx/releases{/id}",
-      "updatedAt": "2026-11-29T05:22:29Z",
+      "updatedAt": "2026-11-30T09:37:06Z",
       "createdAt": "2025-11-02T18:34:51Z",
       "pushedAt": "2026-10-24T14:14:31Z",
-      "downloadCount": 197206,
+      "downloadCount": 197488,
       "openIssuesCount": 283,
       "archived": false,
       "latestReleaseDate": "2026-09-25T12:22:15Z",
-      "releaseRecency": 64,
-      "releaseRecencyText": "Released 64 days ago"
+      "releaseRecency": 65,
+      "releaseRecencyText": "Released 65 days ago"
+    },
+    {
+      "id": 1283291297,
+      "name": "Levyra-deepsound",
+      "fullName": "LUC4N3X/Levyra-deepsound",
+      "owner": {
+        "login": "LUC4N3X",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/241364318?v=4"
+      },
+      "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LUC4N3X/Levyra-deepsound",
+      "stargazersCount": 2182,
+      "forksCount": 82,
+      "language": "Kotlin",
+      "topics": [
+        "ad-free-music",
+        "android",
+        "android-music-player",
+        "apple-music",
+        "audio-player",
+        "foss",
+        "jetpack-compose",
+        "jiosaavn",
+        "kotlin",
+        "material3-expressive",
+        "music-client",
+        "music-downloader",
+        "music-player",
+        "music-streaming",
+        "newpipe",
+        "offline-music-player",
+        "open-source",
+        "spotify",
+        "youtube",
+        "youtube-music"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LUC4N3X/Levyra-deepsound/releases{/id}",
+      "updatedAt": "2026-11-30T11:41:03Z",
+      "createdAt": "2026-06-28T19:00:45Z",
+      "pushedAt": "2026-11-30T11:41:35Z",
+      "downloadCount": 27943,
+      "openIssuesCount": 12,
+      "archived": false,
+      "latestReleaseDate": "2026-11-29T22:39:24Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 673692665,
@@ -123,8 +170,8 @@
       "description": "A sane music player built with media3 and material design library that is following android's standard strictly.",
       "defaultBranch": "beta",
       "htmlUrl": "https://github.com/FoedusProgramme/Gramophone",
-      "stargazersCount": 2418,
-      "forksCount": 162,
+      "stargazersCount": 2421,
+      "forksCount": 165,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -139,15 +186,15 @@
         "music-player"
       ],
       "releasesUrl": "https://api.github.com/repos/FoedusProgramme/Gramophone/releases{/id}",
-      "updatedAt": "2026-11-29T05:04:13Z",
+      "updatedAt": "2026-11-30T11:13:22Z",
       "createdAt": "2023-08-02T07:57:11Z",
       "pushedAt": "2026-11-29T06:52:05Z",
-      "downloadCount": 57830,
-      "openIssuesCount": 328,
+      "downloadCount": 57987,
+      "openIssuesCount": 329,
       "archived": false,
       "latestReleaseDate": "2026-08-20T10:00:43Z",
-      "releaseRecency": 101,
-      "releaseRecencyText": "Released 101 days ago"
+      "releaseRecency": 102,
+      "releaseRecencyText": "Released 102 days ago"
     },
     {
       "id": 799994079,
@@ -160,7 +207,7 @@
       "description": "A Material 3 Music Player for Android with local file & YouTube Music support. Forked from InnerTune",
       "defaultBranch": "lite",
       "htmlUrl": "https://github.com/OuterTune/OuterTune",
-      "stargazersCount": 5469,
+      "stargazersCount": 5470,
       "forksCount": 384,
       "language": "Kotlin",
       "topics": [
@@ -170,15 +217,15 @@
         "music-player"
       ],
       "releasesUrl": "https://api.github.com/repos/OuterTune/OuterTune/releases{/id}",
-      "updatedAt": "2026-11-29T07:06:39Z",
+      "updatedAt": "2026-11-30T09:12:39Z",
       "createdAt": "2024-05-13T13:55:37Z",
       "pushedAt": "2026-10-12T18:01:37Z",
-      "downloadCount": 1649203,
+      "downloadCount": 1650169,
       "openIssuesCount": 299,
       "archived": false,
       "latestReleaseDate": "2025-12-19T04:38:56Z",
-      "releaseRecency": 345,
-      "releaseRecencyText": "Released 345 days ago"
+      "releaseRecency": 346,
+      "releaseRecencyText": "Released 346 days ago"
     },
     {
       "id": 418086942,
@@ -191,8 +238,8 @@
       "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7311,
-      "forksCount": 452,
+      "stargazersCount": 7318,
+      "forksCount": 454,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -217,15 +264,15 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-11-29T10:05:57Z",
+      "updatedAt": "2026-11-30T09:37:10Z",
       "createdAt": "2021-10-17T10:03:14Z",
-      "pushedAt": "2026-11-29T06:16:16Z",
-      "downloadCount": 101144,
+      "pushedAt": "2026-11-30T05:19:07Z",
+      "downloadCount": 101435,
       "openIssuesCount": 72,
       "archived": false,
       "latestReleaseDate": "2026-09-11T14:10:31Z",
-      "releaseRecency": 78,
-      "releaseRecencyText": "Released 78 days ago"
+      "releaseRecency": 79,
+      "releaseRecencyText": "Released 79 days ago"
     },
     {
       "id": 283211901,
@@ -238,8 +285,8 @@
       "description": "Browse media content with your own rules on Android TV",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/yuliskov/SmartTube",
-      "stargazersCount": 36764,
-      "forksCount": 2370,
+      "stargazersCount": 36792,
+      "forksCount": 2378,
       "language": "Java",
       "topics": [
         "android",
@@ -251,15 +298,15 @@
         "rxjava-android"
       ],
       "releasesUrl": "https://api.github.com/repos/yuliskov/SmartTube/releases{/id}",
-      "updatedAt": "2026-11-29T09:51:37Z",
+      "updatedAt": "2026-11-30T10:55:57Z",
       "createdAt": "2020-07-28T12:53:52Z",
-      "pushedAt": "2026-11-28T12:23:28Z",
-      "downloadCount": 8446471,
-      "openIssuesCount": 831,
+      "pushedAt": "2026-11-29T22:52:46Z",
+      "downloadCount": 8395422,
+      "openIssuesCount": 827,
       "archived": false,
       "latestReleaseDate": "2026-11-19T13:56:02Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago"
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago"
     },
     {
       "id": 1048623630,
@@ -272,8 +319,8 @@
       "description": "🌸 The Cutest Music Player With Support Local File and Youtube Music for Android!",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/rukamori/ArchiveTune",
-      "stargazersCount": 8965,
-      "forksCount": 384,
+      "stargazersCount": 9006,
+      "forksCount": 386,
       "language": "Kotlin",
       "topics": [
         "android-application",
@@ -296,15 +343,15 @@
         "youtube-music-client"
       ],
       "releasesUrl": "https://api.github.com/repos/rukamori/ArchiveTune/releases{/id}",
-      "updatedAt": "2026-11-29T09:56:07Z",
+      "updatedAt": "2026-11-30T10:57:04Z",
       "createdAt": "2025-09-01T18:42:42Z",
-      "pushedAt": "2026-11-28T06:00:26Z",
-      "downloadCount": 1299741,
-      "openIssuesCount": 212,
+      "pushedAt": "2026-11-29T13:41:49Z",
+      "downloadCount": 1312735,
+      "openIssuesCount": 219,
       "archived": false,
       "latestReleaseDate": "2026-11-23T12:07:01Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago"
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
     },
     {
       "id": 288218307,
@@ -340,15 +387,15 @@
         "songs"
       ],
       "releasesUrl": "https://api.github.com/repos/OxygenCobalt/Auxio/releases{/id}",
-      "updatedAt": "2026-11-29T07:26:57Z",
+      "updatedAt": "2026-11-30T07:30:06Z",
       "createdAt": "2020-08-17T15:35:11Z",
-      "pushedAt": "2026-11-15T04:56:48Z",
-      "downloadCount": 195206,
-      "openIssuesCount": 211,
+      "pushedAt": "2026-11-29T23:54:59Z",
+      "downloadCount": 195551,
+      "openIssuesCount": 193,
       "archived": false,
       "latestReleaseDate": "2026-08-04T04:07:24Z",
-      "releaseRecency": 117,
-      "releaseRecencyText": "Released 117 days ago"
+      "releaseRecency": 118,
+      "releaseRecencyText": "Released 118 days ago"
     },
     {
       "id": 521189491,
@@ -361,8 +408,8 @@
       "description": "Android app for streaming and downloading media.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/recloudstream/cloudstream",
-      "stargazersCount": 11458,
-      "forksCount": 1248,
+      "stargazersCount": 11470,
+      "forksCount": 1250,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -373,15 +420,15 @@
         "video-streaming"
       ],
       "releasesUrl": "https://api.github.com/repos/recloudstream/cloudstream/releases{/id}",
-      "updatedAt": "2026-11-29T08:35:45Z",
+      "updatedAt": "2026-11-30T09:38:59Z",
       "createdAt": "2022-08-04T08:42:38Z",
-      "pushedAt": "2026-11-29T01:51:47Z",
-      "downloadCount": 7142862,
-      "openIssuesCount": 593,
+      "pushedAt": "2026-11-30T07:18:02Z",
+      "downloadCount": 7160245,
+      "openIssuesCount": 596,
       "archived": false,
       "latestReleaseDate": "2026-11-09T12:58:06Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago"
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago"
     },
     {
       "id": 142573775,
@@ -394,7 +441,7 @@
       "description": "Best Material You Design music player for Android",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/RetroMusicPlayer/RetroMusicPlayer",
-      "stargazersCount": 5427,
+      "stargazersCount": 5426,
       "forksCount": 953,
       "language": "Kotlin",
       "topics": [
@@ -410,15 +457,15 @@
         "mvvm-architecture"
       ],
       "releasesUrl": "https://api.github.com/repos/RetroMusicPlayer/RetroMusicPlayer/releases{/id}",
-      "updatedAt": "2026-11-29T00:04:12Z",
+      "updatedAt": "2026-11-30T06:59:08Z",
       "createdAt": "2018-07-27T12:21:51Z",
       "pushedAt": "2026-11-24T12:32:10Z",
-      "downloadCount": 95044,
-      "openIssuesCount": 390,
+      "downloadCount": 95232,
+      "openIssuesCount": 391,
       "archived": false,
       "latestReleaseDate": "2026-08-13T16:45:08Z",
-      "releaseRecency": 107,
-      "releaseRecencyText": "Released 107 days ago"
+      "releaseRecency": 108,
+      "releaseRecencyText": "Released 108 days ago"
     },
     {
       "id": 46907841,
@@ -443,12 +490,12 @@
       "updatedAt": "2026-11-28T23:29:57Z",
       "createdAt": "2015-11-26T06:18:37Z",
       "pushedAt": "2026-09-16T13:15:25Z",
-      "downloadCount": 13720,
+      "downloadCount": 13724,
       "openIssuesCount": 11,
       "archived": false,
       "latestReleaseDate": "2025-10-30T09:30:41Z",
-      "releaseRecency": 395,
-      "releaseRecencyText": "Released 395 days ago"
+      "releaseRecency": 396,
+      "releaseRecencyText": "Released 396 days ago"
     },
     {
       "id": 311451920,
@@ -461,8 +508,8 @@
       "description": "▶ Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/moneytoo/Player",
-      "stargazersCount": 2829,
-      "forksCount": 317,
+      "stargazersCount": 2831,
+      "forksCount": 318,
       "language": "Java",
       "topics": [
         "android",
@@ -477,15 +524,15 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/moneytoo/Player/releases{/id}",
-      "updatedAt": "2026-11-28T23:33:56Z",
+      "updatedAt": "2026-11-30T10:13:51Z",
       "createdAt": "2020-11-09T20:05:41Z",
-      "pushedAt": "2026-11-26T20:13:04Z",
-      "downloadCount": 202179,
-      "openIssuesCount": 89,
+      "pushedAt": "2026-11-29T18:44:06Z",
+      "downloadCount": 202701,
+      "openIssuesCount": 91,
       "archived": false,
       "latestReleaseDate": "2026-11-12T19:54:27Z",
-      "releaseRecency": 16,
-      "releaseRecencyText": "Released 16 days ago"
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago"
     },
     {
       "id": 73614722,
@@ -498,7 +545,7 @@
       "description": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-while-cache support",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/CarGuo/GSYVideoPlayer",
-      "stargazersCount": 21538,
+      "stargazersCount": 21537,
       "forksCount": 4312,
       "language": "Java",
       "topics": [
@@ -514,15 +561,15 @@
         "videocache"
       ],
       "releasesUrl": "https://api.github.com/repos/CarGuo/GSYVideoPlayer/releases{/id}",
-      "updatedAt": "2026-11-28T17:15:02Z",
+      "updatedAt": "2026-11-30T07:29:27Z",
       "createdAt": "2016-11-13T12:34:31Z",
       "pushedAt": "2026-11-23T01:40:27Z",
-      "downloadCount": 74831,
+      "downloadCount": 74845,
       "openIssuesCount": 17,
       "archived": false,
       "latestReleaseDate": "2026-11-11T02:49:07Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago"
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago"
     },
     {
       "id": 987110251,
@@ -536,19 +583,19 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/PixelPlayerHQ/PixelPlayer",
       "stargazersCount": 7069,
-      "forksCount": 593,
+      "forksCount": 594,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/PixelPlayerHQ/PixelPlayer/releases{/id}",
-      "updatedAt": "2026-11-29T04:18:21Z",
+      "updatedAt": "2026-11-30T07:17:33Z",
       "createdAt": "2025-05-20T15:33:18Z",
       "pushedAt": "2026-11-23T07:35:50Z",
-      "downloadCount": 431310,
-      "openIssuesCount": 9,
+      "downloadCount": 431860,
+      "openIssuesCount": 10,
       "archived": false,
       "latestReleaseDate": "2026-06-13T21:44:52Z",
-      "releaseRecency": 168,
-      "releaseRecencyText": "Released 168 days ago"
+      "releaseRecency": 169,
+      "releaseRecencyText": "Released 169 days ago"
     },
     {
       "id": 600800971,
@@ -561,8 +608,8 @@
       "description": "A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in Flutter",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/namidaco/namida",
-      "stargazersCount": 6964,
-      "forksCount": 381,
+      "stargazersCount": 6969,
+      "forksCount": 382,
       "language": "Dart",
       "topics": [
         "android",
@@ -577,15 +624,15 @@
         "youtube-player"
       ],
       "releasesUrl": "https://api.github.com/repos/namidaco/namida/releases{/id}",
-      "updatedAt": "2026-11-29T06:10:26Z",
+      "updatedAt": "2026-11-30T10:46:24Z",
       "createdAt": "2023-02-12T16:36:03Z",
       "pushedAt": "2026-11-20T19:16:17Z",
-      "downloadCount": 886763,
-      "openIssuesCount": 76,
+      "downloadCount": 888808,
+      "openIssuesCount": 77,
       "archived": false,
       "latestReleaseDate": "2026-11-20T19:16:18Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago"
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     },
     {
       "id": 32483164,
@@ -619,13 +666,13 @@
       "releasesUrl": "https://api.github.com/repos/clangen/musikcube/releases{/id}",
       "updatedAt": "2026-11-26T01:45:18Z",
       "createdAt": "2015-03-18T20:41:57Z",
-      "pushedAt": "2026-11-29T03:35:30Z",
-      "downloadCount": 152556,
+      "pushedAt": "2026-11-30T04:18:50Z",
+      "downloadCount": 152632,
       "openIssuesCount": 180,
       "archived": false,
       "latestReleaseDate": "2025-09-21T07:16:59Z",
-      "releaseRecency": 434,
-      "releaseRecencyText": "Released 434 days ago"
+      "releaseRecency": 435,
+      "releaseRecencyText": "Released 435 days ago"
     },
     {
       "id": 56722299,
@@ -638,8 +685,8 @@
       "description": "Video player for Android based on libmpv ↦ #mpv-android @ irc.libera.chat",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mpv-android/mpv-android",
-      "stargazersCount": 3739,
-      "forksCount": 559,
+      "stargazersCount": 3744,
+      "forksCount": 567,
       "language": "Kotlin",
       "topics": [
         "android-app",
@@ -650,15 +697,15 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/mpv-android/mpv-android/releases{/id}",
-      "updatedAt": "2026-11-29T07:26:43Z",
+      "updatedAt": "2026-11-30T03:14:22Z",
       "createdAt": "2016-04-20T21:29:44Z",
-      "pushedAt": "2026-11-24T20:36:22Z",
-      "downloadCount": 377451,
-      "openIssuesCount": 172,
+      "pushedAt": "2026-11-29T21:47:41Z",
+      "downloadCount": 378900,
+      "openIssuesCount": 171,
       "archived": false,
       "latestReleaseDate": "2026-09-17T15:33:45Z",
-      "releaseRecency": 72,
-      "releaseRecencyText": "Released 72 days ago"
+      "releaseRecency": 73,
+      "releaseRecencyText": "Released 73 days ago"
     },
     {
       "id": 1449548089,
@@ -671,8 +718,8 @@
       "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ersinkoc/phonebox",
-      "stargazersCount": 8560,
-      "forksCount": 943,
+      "stargazersCount": 9201,
+      "forksCount": 954,
       "language": "JavaScript",
       "topics": [
         "android",
@@ -694,15 +741,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ersinkoc/phonebox/releases{/id}",
-      "updatedAt": "2026-11-29T10:19:50Z",
+      "updatedAt": "2026-11-30T11:41:53Z",
       "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-11-29T10:20:15Z",
-      "downloadCount": 412300,
-      "openIssuesCount": 22,
+      "pushedAt": "2026-11-30T11:13:09Z",
+      "downloadCount": 502278,
+      "openIssuesCount": 18,
       "archived": false,
-      "latestReleaseDate": "2026-11-27T17:25:21Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-11-30T01:55:46Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 390549311,
@@ -715,20 +762,20 @@
       "description": "A multi-platform local music player in continuous development since 2020, serving over one million users. This repository is used for issue tracking and official Android package releases.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Moriafly/SaltPlayerSource",
-      "stargazersCount": 7724,
+      "stargazersCount": 7730,
       "forksCount": 232,
       "language": null,
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Moriafly/SaltPlayerSource/releases{/id}",
-      "updatedAt": "2026-11-29T09:15:45Z",
+      "updatedAt": "2026-11-30T10:50:34Z",
       "createdAt": "2021-07-29T00:32:09Z",
       "pushedAt": "2026-11-20T01:07:18Z",
-      "downloadCount": 260623,
+      "downloadCount": 260977,
       "openIssuesCount": 775,
       "archived": false,
       "latestReleaseDate": "2026-11-02T08:29:13Z",
-      "releaseRecency": 27,
-      "releaseRecencyText": "Released 27 days ago"
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago"
     },
     {
       "id": 1270126592,
@@ -741,8 +788,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/realidkroo/Mochy-Music",
-      "stargazersCount": 2903,
-      "forksCount": 136,
+      "stargazersCount": 3087,
+      "forksCount": 144,
       "language": "Kotlin",
       "topics": [
         "music",
@@ -752,13 +799,13 @@
         "players"
       ],
       "releasesUrl": "https://api.github.com/repos/realidkroo/Mochy-Music/releases{/id}",
-      "updatedAt": "2026-11-29T10:16:59Z",
+      "updatedAt": "2026-11-30T11:39:06Z",
       "createdAt": "2026-06-15T12:13:15Z",
-      "pushedAt": "2026-11-29T08:28:01Z",
-      "downloadCount": 218754,
-      "openIssuesCount": 159,
+      "pushedAt": "2026-11-29T18:35:38Z",
+      "downloadCount": 246220,
+      "openIssuesCount": 157,
       "archived": false,
-      "latestReleaseDate": "2026-11-29T05:35:03Z",
+      "latestReleaseDate": "2026-11-29T18:35:38Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -773,8 +820,8 @@
       "description": "Plug-in media player",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Minireel/HGhub",
-      "stargazersCount": 12368,
-      "forksCount": 9325,
+      "stargazersCount": 12446,
+      "forksCount": 9351,
       "language": "Rust",
       "topics": [
         "android",
@@ -785,15 +832,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Minireel/HGhub/releases{/id}",
-      "updatedAt": "2026-11-29T10:14:25Z",
+      "updatedAt": "2026-11-30T11:36:54Z",
       "createdAt": "2026-11-03T14:04:27Z",
       "pushedAt": "2026-11-28T03:29:30Z",
-      "downloadCount": 60651,
+      "downloadCount": 63993,
       "openIssuesCount": 9,
       "archived": false,
       "latestReleaseDate": "2026-11-28T03:43:10Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 133509731,
@@ -806,7 +853,7 @@
       "description": "NOVA opeN sOurce Video plAyer: main repository to build them all",
       "defaultBranch": "nova",
       "htmlUrl": "https://github.com/nova-video-player/aos-AVP",
-      "stargazersCount": 4849,
+      "stargazersCount": 4852,
       "forksCount": 293,
       "language": "HTML",
       "topics": [
@@ -818,15 +865,15 @@
         "video"
       ],
       "releasesUrl": "https://api.github.com/repos/nova-video-player/aos-AVP/releases{/id}",
-      "updatedAt": "2026-11-29T06:29:19Z",
+      "updatedAt": "2026-11-30T06:39:54Z",
       "createdAt": "2018-05-15T11:59:08Z",
-      "pushedAt": "2026-11-28T18:56:33Z",
-      "downloadCount": 587903,
-      "openIssuesCount": 1000,
+      "pushedAt": "2026-11-29T21:29:38Z",
+      "downloadCount": 592478,
+      "openIssuesCount": 998,
       "archived": false,
-      "latestReleaseDate": "2026-11-27T19:24:15Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-11-29T21:29:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 291841401,
@@ -839,7 +886,7 @@
       "description": "An open source music player made for Jellyfin",
       "defaultBranch": "redesign",
       "htmlUrl": "https://github.com/finamp-app/finamp",
-      "stargazersCount": 4633,
+      "stargazersCount": 4636,
       "forksCount": 337,
       "language": "Dart",
       "topics": [
@@ -849,15 +896,15 @@
         "music"
       ],
       "releasesUrl": "https://api.github.com/repos/finamp-app/finamp/releases{/id}",
-      "updatedAt": "2026-11-29T09:14:10Z",
+      "updatedAt": "2026-11-29T19:41:28Z",
       "createdAt": "2020-08-31T22:51:36Z",
-      "pushedAt": "2026-11-25T16:26:07Z",
-      "downloadCount": 145350,
-      "openIssuesCount": 419,
+      "pushedAt": "2026-11-30T01:41:36Z",
+      "downloadCount": 145536,
+      "openIssuesCount": 417,
       "archived": false,
       "latestReleaseDate": "2026-10-29T20:24:39Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago"
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago"
     },
     {
       "id": 862412685,
@@ -870,7 +917,7 @@
       "description": "一个视频播放器，支持网盘直连、元数据刮削、IPTV、文件管理等 /   A video player that supports direct connection to network disk, metadata scraping, IPTV, file management, etc.",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/GhostenEditor/Ghosten-Player",
-      "stargazersCount": 3476,
+      "stargazersCount": 3479,
       "forksCount": 220,
       "language": "Dart",
       "topics": [
@@ -887,15 +934,15 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/GhostenEditor/Ghosten-Player/releases{/id}",
-      "updatedAt": "2026-11-29T05:59:08Z",
+      "updatedAt": "2026-11-30T11:40:35Z",
       "createdAt": "2024-09-24T14:56:56Z",
       "pushedAt": "2026-11-16T12:37:40Z",
-      "downloadCount": 87595,
+      "downloadCount": 87785,
       "openIssuesCount": 59,
       "archived": false,
       "latestReleaseDate": "2026-09-22T15:50:17Z",
-      "releaseRecency": 67,
-      "releaseRecencyText": "Released 67 days ago"
+      "releaseRecency": 68,
+      "releaseRecencyText": "Released 68 days ago"
     },
     {
       "id": 555519447,
@@ -908,20 +955,20 @@
       "description": null,
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/google-ai-edge/mediapipe-samples",
-      "stargazersCount": 2899,
-      "forksCount": 796,
+      "stargazersCount": 2902,
+      "forksCount": 797,
       "language": "Jupyter Notebook",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/google-ai-edge/mediapipe-samples/releases{/id}",
-      "updatedAt": "2026-11-28T08:59:57Z",
+      "updatedAt": "2026-11-30T09:21:09Z",
       "createdAt": "2022-10-21T18:43:33Z",
       "pushedAt": "2026-11-23T14:20:04Z",
-      "downloadCount": 22402,
+      "downloadCount": 22408,
       "openIssuesCount": 130,
       "archived": false,
       "latestReleaseDate": "2025-05-01T00:18:24Z",
-      "releaseRecency": 577,
-      "releaseRecencyText": "Released 577 days ago"
+      "releaseRecency": 578,
+      "releaseRecencyText": "Released 578 days ago"
     },
     {
       "id": 200432345,
@@ -952,13 +999,13 @@
       "releasesUrl": "https://api.github.com/repos/zoriya/Kyoo/releases{/id}",
       "updatedAt": "2026-11-29T01:38:34Z",
       "createdAt": "2019-08-04T00:12:27Z",
-      "pushedAt": "2026-11-29T00:43:38Z",
-      "downloadCount": 13848,
+      "pushedAt": "2026-11-30T09:05:02Z",
+      "downloadCount": 13863,
       "openIssuesCount": 50,
       "archived": false,
       "latestReleaseDate": "2026-11-28T19:17:19Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 1071031551,
@@ -972,7 +1019,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Kopuz-org/kopuz",
       "stargazersCount": 2015,
-      "forksCount": 120,
+      "forksCount": 124,
       "language": "Rust",
       "topics": [
         "applemusic",
@@ -991,15 +1038,15 @@
         "yt-music"
       ],
       "releasesUrl": "https://api.github.com/repos/Kopuz-org/kopuz/releases{/id}",
-      "updatedAt": "2026-11-29T02:38:56Z",
+      "updatedAt": "2026-11-30T07:18:06Z",
       "createdAt": "2025-10-06T19:13:18Z",
-      "pushedAt": "2026-11-28T17:52:13Z",
-      "downloadCount": 26005,
-      "openIssuesCount": 93,
+      "pushedAt": "2026-11-30T11:08:32Z",
+      "downloadCount": 26051,
+      "openIssuesCount": 75,
       "archived": false,
       "latestReleaseDate": "2026-11-20T14:25:27Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago"
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     }
   ]
 }
