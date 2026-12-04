@@ -1,7 +1,7 @@
 {
   "category": "topics/dev-tools",
   "platform": "windows",
-  "lastUpdated": "2026-12-03T00:00:42.515479Z",
+  "lastUpdated": "2026-12-04T02:56:17.683783Z",
   "totalCount": 81,
   "repositories": [
     {
@@ -15,7 +15,7 @@
       "description": "A FOSS Git multiplatform client for newbies and pros",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/JetpackDuba/Gitnuro",
-      "stargazersCount": 2851,
+      "stargazersCount": 2854,
       "forksCount": 172,
       "language": "Kotlin",
       "topics": [
@@ -28,15 +28,15 @@
         "rust"
       ],
       "releasesUrl": "https://api.github.com/repos/JetpackDuba/Gitnuro/releases{/id}",
-      "updatedAt": "2026-12-03T00:32:47Z",
+      "updatedAt": "2026-12-03T12:27:23Z",
       "createdAt": "2021-09-23T20:41:02Z",
       "pushedAt": "2026-12-02T20:16:10Z",
-      "downloadCount": 59914,
+      "downloadCount": 60148,
       "openIssuesCount": 96,
       "archived": false,
       "latestReleaseDate": "2026-12-02T00:22:45Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 973688295,
@@ -49,8 +49,8 @@
       "description": "Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/domcyrus/rustnet",
-      "stargazersCount": 5284,
-      "forksCount": 250,
+      "stargazersCount": 5406,
+      "forksCount": 258,
       "language": "Rust",
       "topics": [
         "android",
@@ -74,15 +74,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/domcyrus/rustnet/releases{/id}",
-      "updatedAt": "2026-12-02T23:36:23Z",
+      "updatedAt": "2026-12-04T03:23:01Z",
       "createdAt": "2025-04-27T14:29:47Z",
-      "pushedAt": "2026-12-02T20:18:42Z",
-      "downloadCount": 44214,
-      "openIssuesCount": 21,
+      "pushedAt": "2026-12-03T21:15:05Z",
+      "downloadCount": 44849,
+      "openIssuesCount": 22,
       "archived": false,
       "latestReleaseDate": "2026-11-30T19:21:33Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 1004406667,
@@ -95,7 +95,7 @@
       "description": "An open-source API debugging and stress testing tool inspired by Postman and a simplified JMeter, optimized for developers with a clean UI and powerful features.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/lakernote/easy-postman",
-      "stargazersCount": 746,
+      "stargazersCount": 747,
       "forksCount": 65,
       "language": "Java",
       "topics": [
@@ -109,15 +109,15 @@
         "tools"
       ],
       "releasesUrl": "https://api.github.com/repos/lakernote/easy-postman/releases{/id}",
-      "updatedAt": "2026-12-01T01:19:44Z",
+      "updatedAt": "2026-12-03T09:16:41Z",
       "createdAt": "2025-06-18T15:17:27Z",
-      "pushedAt": "2026-12-02T12:47:29Z",
-      "downloadCount": 23570,
-      "openIssuesCount": 14,
+      "pushedAt": "2026-12-04T02:56:18Z",
+      "downloadCount": 23752,
+      "openIssuesCount": 13,
       "archived": false,
-      "latestReleaseDate": "2026-12-01T13:11:56Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-03T04:30:11Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 106087444,
@@ -130,8 +130,8 @@
       "description": "Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/electerm/electerm",
-      "stargazersCount": 15761,
-      "forksCount": 1270,
+      "stargazersCount": 15771,
+      "forksCount": 1271,
       "language": "JavaScript",
       "topics": [
         "ai",
@@ -156,15 +156,15 @@
         "zmodem"
       ],
       "releasesUrl": "https://api.github.com/repos/electerm/electerm/releases{/id}",
-      "updatedAt": "2026-12-02T19:31:45Z",
+      "updatedAt": "2026-12-04T02:09:23Z",
       "createdAt": "2017-10-07T09:54:11Z",
-      "pushedAt": "2026-12-03T00:30:04Z",
-      "downloadCount": 3446600,
-      "openIssuesCount": 325,
+      "pushedAt": "2026-12-04T03:09:55Z",
+      "downloadCount": 3457103,
+      "openIssuesCount": 322,
       "archived": false,
       "latestReleaseDate": "2026-12-01T22:35:02Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 1131194319,
@@ -177,20 +177,20 @@
       "description": "A git client based on the IntelliJ platform",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/DetachHead/rebased",
-      "stargazersCount": 6677,
+      "stargazersCount": 6704,
       "forksCount": 273,
       "language": "Java",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/DetachHead/rebased/releases{/id}",
-      "updatedAt": "2026-12-02T19:59:35Z",
+      "updatedAt": "2026-12-04T03:15:47Z",
       "createdAt": "2026-01-09T16:06:43Z",
       "pushedAt": "2026-11-27T09:30:57Z",
-      "downloadCount": 92473,
+      "downloadCount": 92988,
       "openIssuesCount": 48,
       "archived": false,
       "latestReleaseDate": "2026-11-08T02:59:15Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago"
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago"
     },
     {
       "id": 911000471,
@@ -203,20 +203,20 @@
       "description": "Termora is a terminal emulator and SSH client for Windows, macOS and Linux.",
       "defaultBranch": "2.x",
       "htmlUrl": "https://github.com/TermoraDev/termora",
-      "stargazersCount": 3857,
-      "forksCount": 246,
+      "stargazersCount": 3858,
+      "forksCount": 247,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/TermoraDev/termora/releases{/id}",
-      "updatedAt": "2026-12-01T05:40:58Z",
+      "updatedAt": "2026-12-04T02:38:09Z",
       "createdAt": "2025-01-02T02:41:09Z",
       "pushedAt": "2026-09-29T07:03:31Z",
-      "downloadCount": 174715,
-      "openIssuesCount": 204,
+      "downloadCount": 174940,
+      "openIssuesCount": 205,
       "archived": false,
       "latestReleaseDate": "2025-06-17T01:57:28Z",
-      "releaseRecency": 533,
-      "releaseRecencyText": "Released 533 days ago"
+      "releaseRecency": 535,
+      "releaseRecencyText": "Released 535 days ago"
     },
     {
       "id": 51980455,
@@ -229,7 +229,7 @@
       "description": "A cross-platform, OpenGL terminal emulator.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/alacritty/alacritty",
-      "stargazersCount": 66451,
+      "stargazersCount": 66467,
       "forksCount": 3720,
       "language": "Rust",
       "topics": [
@@ -245,15 +245,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/alacritty/alacritty/releases{/id}",
-      "updatedAt": "2026-12-03T00:10:49Z",
+      "updatedAt": "2026-12-04T03:00:12Z",
       "createdAt": "2016-02-18T05:02:30Z",
-      "pushedAt": "2026-12-01T23:19:52Z",
-      "downloadCount": 3362114,
-      "openIssuesCount": 346,
+      "pushedAt": "2026-12-03T00:40:46Z",
+      "downloadCount": 3401912,
+      "openIssuesCount": 345,
       "archived": false,
       "latestReleaseDate": "2026-04-06T19:24:18Z",
-      "releaseRecency": 240,
-      "releaseRecencyText": "Released 240 days ago"
+      "releaseRecency": 241,
+      "releaseRecencyText": "Released 241 days ago"
     },
     {
       "id": 56899284,
@@ -266,8 +266,8 @@
       "description": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/Kong/insomnia",
-      "stargazersCount": 40203,
-      "forksCount": 2401,
+      "stargazersCount": 40204,
+      "forksCount": 2399,
       "language": "TypeScript",
       "topics": [
         "api",
@@ -282,15 +282,15 @@
         "websockets"
       ],
       "releasesUrl": "https://api.github.com/repos/Kong/insomnia/releases{/id}",
-      "updatedAt": "2026-12-02T21:01:50Z",
+      "updatedAt": "2026-12-03T17:43:21Z",
       "createdAt": "2016-04-23T03:54:26Z",
-      "pushedAt": "2026-12-02T10:20:17Z",
-      "downloadCount": 144389888,
-      "openIssuesCount": 932,
+      "pushedAt": "2026-12-04T01:21:27Z",
+      "downloadCount": 144468781,
+      "openIssuesCount": 929,
       "archived": false,
       "latestReleaseDate": "2026-11-25T08:35:45Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
     },
     {
       "id": 120568143,
@@ -303,7 +303,7 @@
       "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wezterm/wezterm",
-      "stargazersCount": 29784,
+      "stargazersCount": 29798,
       "forksCount": 1941,
       "language": "Rust",
       "topics": [
@@ -315,15 +315,15 @@
         "terminal-emulators"
       ],
       "releasesUrl": "https://api.github.com/repos/wezterm/wezterm/releases{/id}",
-      "updatedAt": "2026-12-02T23:26:41Z",
+      "updatedAt": "2026-12-04T02:49:08Z",
       "createdAt": "2018-02-07T05:35:46Z",
-      "pushedAt": "2026-11-30T10:35:54Z",
-      "downloadCount": 1733890,
-      "openIssuesCount": 2009,
+      "pushedAt": "2026-12-03T02:01:44Z",
+      "downloadCount": 1737178,
+      "openIssuesCount": 2010,
       "archived": false,
       "latestReleaseDate": "2024-02-03T18:32:26Z",
-      "releaseRecency": 1033,
-      "releaseRecencyText": "Released 1033 days ago"
+      "releaseRecency": 1034,
+      "releaseRecencyText": "Released 1034 days ago"
     },
     {
       "id": 501045649,
@@ -336,7 +336,7 @@
       "description": "An open-source, AI-integrated, cross-platform terminal for seamless workflows",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wavetermdev/waveterm",
-      "stargazersCount": 22775,
+      "stargazersCount": 22784,
       "forksCount": 1204,
       "language": "Go",
       "topics": [
@@ -350,15 +350,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/wavetermdev/waveterm/releases{/id}",
-      "updatedAt": "2026-12-02T22:20:33Z",
+      "updatedAt": "2026-12-03T19:02:14Z",
       "createdAt": "2022-06-08T00:26:00Z",
       "pushedAt": "2026-11-24T08:54:13Z",
-      "downloadCount": 136332,
+      "downloadCount": 136495,
       "openIssuesCount": 614,
       "archived": false,
       "latestReleaseDate": "2026-04-16T16:01:54Z",
-      "releaseRecency": 230,
-      "releaseRecencyText": "Released 230 days ago"
+      "releaseRecency": 231,
+      "releaseRecencyText": "Released 231 days ago"
     },
     {
       "id": 1428347546,
@@ -371,8 +371,8 @@
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/l0ng-ai/openidea",
-      "stargazersCount": 11843,
-      "forksCount": 1127,
+      "stargazersCount": 12435,
+      "forksCount": 1179,
       "language": "TypeScript",
       "topics": [
         "code-editor",
@@ -392,15 +392,15 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/l0ng-ai/openidea/releases{/id}",
-      "updatedAt": "2026-12-03T00:30:07Z",
+      "updatedAt": "2026-12-04T03:26:35Z",
       "createdAt": "2026-10-21T12:23:14Z",
-      "pushedAt": "2026-12-03T00:14:48Z",
-      "downloadCount": 611093,
-      "openIssuesCount": 259,
+      "pushedAt": "2026-12-04T03:24:43Z",
+      "downloadCount": 648170,
+      "openIssuesCount": 282,
       "archived": false,
-      "latestReleaseDate": "2026-11-30T09:41:43Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "latestReleaseDate": "2026-12-03T05:59:39Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 1135479670,
@@ -429,12 +429,12 @@
       "updatedAt": "2026-11-29T00:17:26Z",
       "createdAt": "2026-01-16T06:44:31Z",
       "pushedAt": "2026-10-14T16:35:34Z",
-      "downloadCount": 17046,
+      "downloadCount": 17117,
       "openIssuesCount": 7,
       "archived": false,
       "latestReleaseDate": "2026-09-08T05:42:04Z",
-      "releaseRecency": 85,
-      "releaseRecencyText": "Released 85 days ago"
+      "releaseRecency": 86,
+      "releaseRecencyText": "Released 86 days ago"
     },
     {
       "id": 1109544111,
@@ -464,8 +464,8 @@
       "openIssuesCount": 3,
       "archived": false,
       "latestReleaseDate": "2025-12-11T18:32:16Z",
-      "releaseRecency": 356,
-      "releaseRecencyText": "Released 356 days ago"
+      "releaseRecency": 357,
+      "releaseRecencyText": "Released 357 days ago"
     },
     {
       "id": 1173257656,
@@ -478,7 +478,7 @@
       "description": "A GPU-accelerated desktop Git client built in Rust with GPUI",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/noahbclarkson/rgitui",
-      "stargazersCount": 297,
+      "stargazersCount": 300,
       "forksCount": 28,
       "language": "Rust",
       "topics": [
@@ -495,15 +495,15 @@
         "rust"
       ],
       "releasesUrl": "https://api.github.com/repos/noahbclarkson/rgitui/releases{/id}",
-      "updatedAt": "2026-12-02T10:32:30Z",
+      "updatedAt": "2026-12-03T18:57:35Z",
       "createdAt": "2026-03-05T07:03:42Z",
-      "pushedAt": "2026-12-01T05:40:28Z",
-      "downloadCount": 2334,
-      "openIssuesCount": 3,
+      "pushedAt": "2026-12-03T13:21:25Z",
+      "downloadCount": 2384,
+      "openIssuesCount": 5,
       "archived": false,
       "latestReleaseDate": "2026-12-01T05:58:03Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 1321429467,
@@ -516,7 +516,7 @@
       "description": "Everyday Git, made delightful. A modern, fast, beautiful open-source Git client for macOS, Windows, and Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/cheat2001/angkorgit",
-      "stargazersCount": 174,
+      "stargazersCount": 175,
       "forksCount": 27,
       "language": "TypeScript",
       "topics": [
@@ -539,15 +539,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/cheat2001/angkorgit/releases{/id}",
-      "updatedAt": "2026-12-01T21:03:31Z",
+      "updatedAt": "2026-12-03T05:43:10Z",
       "createdAt": "2026-08-03T08:02:09Z",
       "pushedAt": "2026-12-02T10:14:33Z",
-      "downloadCount": 9060,
+      "downloadCount": 9137,
       "openIssuesCount": 8,
       "archived": false,
       "latestReleaseDate": "2026-11-15T08:07:07Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago"
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago"
     },
     {
       "id": 1230724268,
@@ -560,8 +560,8 @@
       "description": "Open-source AI coding workbench in Rust: desktop app (GUI) + terminal TUI. Multi-session agents, plan and goal modes, built-in terminal and browser, diff review and Git commits, MCP client and server, skills, knowledge base and long-term memory. Works with OpenAI, Anthropic, Gemini, DeepSeek and more.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OpenVulcan/vulcan-code",
-      "stargazersCount": 134,
-      "forksCount": 15,
+      "stargazersCount": 135,
+      "forksCount": 16,
       "language": "Rust",
       "topics": [
         "agentic-coding",
@@ -586,15 +586,15 @@
         "tui"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenVulcan/vulcan-code/releases{/id}",
-      "updatedAt": "2026-11-28T13:02:57Z",
+      "updatedAt": "2026-12-03T21:07:00Z",
       "createdAt": "2026-05-06T09:00:30Z",
-      "pushedAt": "2026-11-30T13:27:42Z",
-      "downloadCount": 445,
+      "pushedAt": "2026-12-03T07:41:53Z",
+      "downloadCount": 452,
       "openIssuesCount": 0,
       "archived": false,
-      "latestReleaseDate": "2026-11-30T13:27:43Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "latestReleaseDate": "2026-12-03T07:41:54Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 849406496,
@@ -607,8 +607,8 @@
       "description": "FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Fincept-Corporation/FinceptTerminal",
-      "stargazersCount": 34464,
-      "forksCount": 4925,
+      "stargazersCount": 34501,
+      "forksCount": 4929,
       "language": "C++",
       "topics": [
         "agent",
@@ -630,15 +630,15 @@
         "trading"
       ],
       "releasesUrl": "https://api.github.com/repos/Fincept-Corporation/FinceptTerminal/releases{/id}",
-      "updatedAt": "2026-12-03T00:31:59Z",
+      "updatedAt": "2026-12-04T02:16:14Z",
       "createdAt": "2024-08-29T14:38:08Z",
       "pushedAt": "2026-11-19T10:39:29Z",
-      "downloadCount": 132234,
+      "downloadCount": 133705,
       "openIssuesCount": 10,
       "archived": false,
       "latestReleaseDate": "2026-11-18T08:38:35Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 2857373,
@@ -651,7 +651,7 @@
       "description": "ConEmu: Customizable Windows terminal with tabs, splits, quake-style, hotkeys and more",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ConEmu/ConEmu",
-      "stargazersCount": 9299,
+      "stargazersCount": 9300,
       "forksCount": 628,
       "language": "C++",
       "topics": [
@@ -664,15 +664,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ConEmu/ConEmu/releases{/id}",
-      "updatedAt": "2026-12-01T17:12:55Z",
+      "updatedAt": "2026-12-03T14:41:38Z",
       "createdAt": "2011-11-26T19:48:52Z",
       "pushedAt": "2026-11-15T23:28:37Z",
-      "downloadCount": 6645815,
+      "downloadCount": 6646422,
       "openIssuesCount": 1074,
       "archived": false,
       "latestReleaseDate": "2023-07-24T00:07:27Z",
-      "releaseRecency": 1228,
-      "releaseRecencyText": "Released 1228 days ago"
+      "releaseRecency": 1229,
+      "releaseRecencyText": "Released 1229 days ago"
     },
     {
       "id": 202277409,
@@ -685,7 +685,7 @@
       "description": "Modern C++ Terminal Emulator",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/contour-terminal/contour",
-      "stargazersCount": 3108,
+      "stargazersCount": 3113,
       "forksCount": 163,
       "language": "C++",
       "topics": [
@@ -705,15 +705,15 @@
         "xterm"
       ],
       "releasesUrl": "https://api.github.com/repos/contour-terminal/contour/releases{/id}",
-      "updatedAt": "2026-12-02T23:21:12Z",
+      "updatedAt": "2026-12-04T02:41:33Z",
       "createdAt": "2019-08-14T04:56:47Z",
-      "pushedAt": "2026-12-02T23:06:41Z",
-      "downloadCount": 49487,
+      "pushedAt": "2026-12-03T10:14:56Z",
+      "downloadCount": 49579,
       "openIssuesCount": 159,
       "archived": false,
       "latestReleaseDate": "2026-10-23T05:20:49Z",
-      "releaseRecency": 40,
-      "releaseRecencyText": "Released 40 days ago"
+      "releaseRecency": 41,
+      "releaseRecencyText": "Released 41 days ago"
     },
     {
       "id": 32215007,
@@ -739,12 +739,12 @@
       "updatedAt": "2026-11-03T05:11:04Z",
       "createdAt": "2015-03-14T14:07:46Z",
       "pushedAt": "2026-03-16T21:19:52Z",
-      "downloadCount": 19657,
+      "downloadCount": 19688,
       "openIssuesCount": 86,
       "archived": false,
       "latestReleaseDate": "2022-01-15T11:55:42Z",
-      "releaseRecency": 1782,
-      "releaseRecencyText": "Released 1782 days ago"
+      "releaseRecency": 1783,
+      "releaseRecencyText": "Released 1783 days ago"
     },
     {
       "id": 214978063,
@@ -757,7 +757,7 @@
       "description": "Handy tool set for developers",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/rememberber/MooTool",
-      "stargazersCount": 2053,
+      "stargazersCount": 2051,
       "forksCount": 263,
       "language": "TypeScript",
       "topics": [
@@ -775,15 +775,15 @@
         "tool"
       ],
       "releasesUrl": "https://api.github.com/repos/rememberber/MooTool/releases{/id}",
-      "updatedAt": "2026-12-02T19:26:18Z",
+      "updatedAt": "2026-12-03T08:42:00Z",
       "createdAt": "2019-10-14T07:35:58Z",
       "pushedAt": "2026-11-30T03:43:14Z",
-      "downloadCount": 39310,
+      "downloadCount": 39419,
       "openIssuesCount": 20,
       "archived": false,
       "latestReleaseDate": "2026-11-30T03:42:45Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 965415649,
@@ -796,18 +796,18 @@
       "description": "Lightweight coding agent that runs in your terminal",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/openai/codex",
-      "stargazersCount": 137129,
-      "forksCount": 21722,
+      "stargazersCount": 137268,
+      "forksCount": 21739,
       "language": "Rust",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/openai/codex/releases{/id}",
-      "updatedAt": "2026-12-03T00:34:16Z",
+      "updatedAt": "2026-12-04T03:27:19Z",
       "createdAt": "2025-04-13T05:37:54Z",
-      "pushedAt": "2026-12-03T00:27:46Z",
-      "downloadCount": 23530545,
-      "openIssuesCount": 29298,
+      "pushedAt": "2026-12-04T02:22:20Z",
+      "downloadCount": 9019586,
+      "openIssuesCount": 29445,
       "archived": false,
-      "latestReleaseDate": "2026-12-02T02:16:28Z",
+      "latestReleaseDate": "2026-12-04T02:05:06Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -822,8 +822,8 @@
       "description": "A terminal for a more modern age",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Eugeny/tabby",
-      "stargazersCount": 75679,
-      "forksCount": 4370,
+      "stargazersCount": 75697,
+      "forksCount": 4371,
       "language": "TypeScript",
       "topics": [
         "serial",
@@ -833,15 +833,15 @@
         "terminal-emulators"
       ],
       "releasesUrl": "https://api.github.com/repos/Eugeny/tabby/releases{/id}",
-      "updatedAt": "2026-12-03T00:19:17Z",
+      "updatedAt": "2026-12-04T03:12:40Z",
       "createdAt": "2016-12-23T09:06:10Z",
       "pushedAt": "2026-12-01T23:18:49Z",
-      "downloadCount": 20713604,
-      "openIssuesCount": 2734,
+      "downloadCount": 20722429,
+      "openIssuesCount": 2739,
       "archived": false,
       "latestReleaseDate": "2026-10-07T06:43:54Z",
-      "releaseRecency": 56,
-      "releaseRecencyText": "Released 56 days ago"
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago"
     },
     {
       "id": 1137711311,
@@ -854,8 +854,8 @@
       "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/codewhale-hq/Codewhale",
-      "stargazersCount": 41215,
-      "forksCount": 3585,
+      "stargazersCount": 41212,
+      "forksCount": 3586,
       "language": "Rust",
       "topics": [
         "agent-client-protocol",
@@ -878,15 +878,15 @@
         "tui"
       ],
       "releasesUrl": "https://api.github.com/repos/codewhale-hq/Codewhale/releases{/id}",
-      "updatedAt": "2026-12-03T00:07:54Z",
+      "updatedAt": "2026-12-04T03:17:00Z",
       "createdAt": "2026-01-19T18:21:01Z",
-      "pushedAt": "2026-12-03T00:33:45Z",
-      "downloadCount": 1437569,
-      "openIssuesCount": 93,
+      "pushedAt": "2026-12-04T01:50:57Z",
+      "downloadCount": 1440762,
+      "openIssuesCount": 112,
       "archived": false,
       "latestReleaseDate": "2026-11-23T22:52:50Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago"
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago"
     },
     {
       "id": 292014229,
@@ -899,8 +899,8 @@
       "description": "A terminal workspace with batteries included",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/zellij-org/zellij",
-      "stargazersCount": 36446,
-      "forksCount": 1596,
+      "stargazersCount": 36470,
+      "forksCount": 1598,
       "language": "Rust",
       "topics": [
         "multiplexer",
@@ -908,15 +908,15 @@
         "workspace"
       ],
       "releasesUrl": "https://api.github.com/repos/zellij-org/zellij/releases{/id}",
-      "updatedAt": "2026-12-02T23:39:05Z",
+      "updatedAt": "2026-12-04T02:52:03Z",
       "createdAt": "2020-09-01T14:04:28Z",
-      "pushedAt": "2026-11-30T15:30:10Z",
-      "downloadCount": 1787781,
-      "openIssuesCount": 2030,
+      "pushedAt": "2026-12-03T12:02:26Z",
+      "downloadCount": 1794478,
+      "openIssuesCount": 2033,
       "archived": false,
       "latestReleaseDate": "2026-11-24T07:48:25Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago"
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     },
     {
       "id": 247725846,
@@ -929,8 +929,8 @@
       "description": "Blazing 💥 fast terminal-ui for git written in rust 🦀",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gitui-org/gitui",
-      "stargazersCount": 22703,
-      "forksCount": 813,
+      "stargazersCount": 22704,
+      "forksCount": 812,
       "language": "Rust",
       "topics": [
         "async",
@@ -944,15 +944,15 @@
         "tui"
       ],
       "releasesUrl": "https://api.github.com/repos/gitui-org/gitui/releases{/id}",
-      "updatedAt": "2026-12-02T18:33:42Z",
+      "updatedAt": "2026-12-04T03:08:41Z",
       "createdAt": "2020-03-16T14:38:01Z",
       "pushedAt": "2026-10-06T07:08:04Z",
-      "downloadCount": 440332,
+      "downloadCount": 440956,
       "openIssuesCount": 368,
       "archived": false,
       "latestReleaseDate": "2026-03-24T23:26:28Z",
-      "releaseRecency": 253,
-      "releaseRecencyText": "Released 253 days ago"
+      "releaseRecency": 254,
+      "releaseRecencyText": "Released 254 days ago"
     },
     {
       "id": 118945118,
@@ -965,7 +965,7 @@
       "description": "Terminal JSON viewer & processor",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/antonmedv/fx",
-      "stargazersCount": 20728,
+      "stargazersCount": 20730,
       "forksCount": 506,
       "language": "Go",
       "topics": [
@@ -975,15 +975,15 @@
         "tui"
       ],
       "releasesUrl": "https://api.github.com/repos/antonmedv/fx/releases{/id}",
-      "updatedAt": "2026-12-02T23:05:15Z",
+      "updatedAt": "2026-12-03T15:32:40Z",
       "createdAt": "2018-01-25T17:29:43Z",
-      "pushedAt": "2026-12-02T21:16:24Z",
-      "downloadCount": 373550,
-      "openIssuesCount": 8,
+      "pushedAt": "2026-12-03T15:35:29Z",
+      "downloadCount": 374328,
+      "openIssuesCount": 9,
       "archived": false,
       "latestReleaseDate": "2026-11-20T15:15:06Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago"
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
     },
     {
       "id": 417230885,
@@ -996,8 +996,8 @@
       "description": "A rich terminal UI for GitHub that doesn't break your flow.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dlvhdr/gh-dash",
-      "stargazersCount": 12793,
-      "forksCount": 476,
+      "stargazersCount": 12799,
+      "forksCount": 477,
       "language": "Go",
       "topics": [
         "bubbles",
@@ -1014,15 +1014,15 @@
         "tui"
       ],
       "releasesUrl": "https://api.github.com/repos/dlvhdr/gh-dash/releases{/id}",
-      "updatedAt": "2026-12-02T16:18:17Z",
+      "updatedAt": "2026-12-04T03:22:42Z",
       "createdAt": "2021-10-14T17:53:33Z",
       "pushedAt": "2026-11-30T20:16:50Z",
-      "downloadCount": 201315,
+      "downloadCount": 202209,
       "openIssuesCount": 115,
       "archived": false,
       "latestReleaseDate": "2026-11-30T20:25:07Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 68063511,
@@ -1035,8 +1035,8 @@
       "description": "Share your terminal over the web",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tsl0922/ttyd",
-      "stargazersCount": 12706,
-      "forksCount": 1236,
+      "stargazersCount": 12708,
+      "forksCount": 1237,
       "language": "C",
       "topics": [
         "openwrt",
@@ -1050,15 +1050,15 @@
         "xterm"
       ],
       "releasesUrl": "https://api.github.com/repos/tsl0922/ttyd/releases{/id}",
-      "updatedAt": "2026-12-02T20:53:46Z",
+      "updatedAt": "2026-12-03T11:49:54Z",
       "createdAt": "2016-09-13T01:43:54Z",
       "pushedAt": "2026-11-24T09:21:49Z",
-      "downloadCount": 5152971,
-      "openIssuesCount": 151,
+      "downloadCount": 5170047,
+      "openIssuesCount": 152,
       "archived": false,
       "latestReleaseDate": "2024-03-30T03:18:34Z",
-      "releaseRecency": 977,
-      "releaseRecencyText": "Released 977 days ago"
+      "releaseRecency": 979,
+      "releaseRecencyText": "Released 979 days ago"
     },
     {
       "id": 585860664,
@@ -1071,18 +1071,18 @@
       "description": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/github/copilot-cli",
-      "stargazersCount": 11496,
-      "forksCount": 1979,
+      "stargazersCount": 11501,
+      "forksCount": 1975,
       "language": "Python",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/github/copilot-cli/releases{/id}",
-      "updatedAt": "2026-12-02T20:04:03Z",
+      "updatedAt": "2026-12-04T01:57:39Z",
       "createdAt": "2023-01-06T09:22:30Z",
-      "pushedAt": "2026-12-02T23:22:53Z",
-      "downloadCount": 104050605,
-      "openIssuesCount": 2183,
+      "pushedAt": "2026-12-04T01:08:22Z",
+      "downloadCount": 105101793,
+      "openIssuesCount": 2194,
       "archived": false,
-      "latestReleaseDate": "2026-12-02T12:49:47Z",
+      "latestReleaseDate": "2026-12-03T17:55:24Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -1097,8 +1097,8 @@
       "description": "Terminal based IDE & text editor: easy, powerful and fast",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/sinelaw/fresh",
-      "stargazersCount": 9644,
-      "forksCount": 392,
+      "stargazersCount": 9655,
+      "forksCount": 391,
       "language": "Rust",
       "topics": [
         "ide",
@@ -1106,15 +1106,15 @@
         "text-editor"
       ],
       "releasesUrl": "https://api.github.com/repos/sinelaw/fresh/releases{/id}",
-      "updatedAt": "2026-12-02T20:51:08Z",
+      "updatedAt": "2026-12-04T02:49:12Z",
       "createdAt": "2024-12-24T19:50:15Z",
-      "pushedAt": "2026-12-03T00:29:25Z",
-      "downloadCount": 641791,
-      "openIssuesCount": 388,
+      "pushedAt": "2026-12-04T03:22:15Z",
+      "downloadCount": 643874,
+      "openIssuesCount": 386,
       "archived": false,
       "latestReleaseDate": "2026-11-30T21:48:03Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 1217291538,
@@ -1127,8 +1127,8 @@
       "description": "Lightweight (7MB) terminal-first AI-native development environment",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/crynta/terax-ai",
-      "stargazersCount": 9505,
-      "forksCount": 1075,
+      "stargazersCount": 9504,
+      "forksCount": 1076,
       "language": "TypeScript",
       "topics": [
         "agents",
@@ -1145,15 +1145,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/crynta/terax-ai/releases{/id}",
-      "updatedAt": "2026-12-02T23:06:44Z",
+      "updatedAt": "2026-12-03T22:06:03Z",
       "createdAt": "2026-04-21T18:33:12Z",
       "pushedAt": "2026-12-01T00:09:21Z",
-      "downloadCount": 432809,
+      "downloadCount": 434178,
       "openIssuesCount": 519,
       "archived": false,
       "latestReleaseDate": "2026-10-16T11:55:46Z",
-      "releaseRecency": 47,
-      "releaseRecencyText": "Released 47 days ago"
+      "releaseRecency": 48,
+      "releaseRecencyText": "Released 48 days ago"
     },
     {
       "id": 465844859,
@@ -1166,7 +1166,7 @@
       "description": "Podman Desktop is the best free and open source tool to work with Containers and Kubernetes for developers. Get an intuitive and user-friendly interface to effortlessly build, manage, and deploy containers and Kubernetes — all from your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/podman-desktop/podman-desktop",
-      "stargazersCount": 8234,
+      "stargazersCount": 8236,
       "forksCount": 600,
       "language": "TypeScript",
       "topics": [
@@ -1182,15 +1182,15 @@
         "ui"
       ],
       "releasesUrl": "https://api.github.com/repos/podman-desktop/podman-desktop/releases{/id}",
-      "updatedAt": "2026-12-02T20:18:29Z",
+      "updatedAt": "2026-12-03T16:31:12Z",
       "createdAt": "2022-03-03T18:45:51Z",
-      "pushedAt": "2026-12-02T17:00:15Z",
-      "downloadCount": 85493599,
-      "openIssuesCount": 866,
+      "pushedAt": "2026-12-04T03:05:20Z",
+      "downloadCount": 85635096,
+      "openIssuesCount": 852,
       "archived": false,
       "latestReleaseDate": "2026-11-18T23:51:18Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 1111357457,
@@ -1203,8 +1203,8 @@
       "description": "SSH workspace, SFTP, and terminals in one",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/binaricat/Netcatty",
-      "stargazersCount": 7805,
-      "forksCount": 732,
+      "stargazersCount": 7834,
+      "forksCount": 739,
       "language": "TypeScript",
       "topics": [
         "electron",
@@ -1219,13 +1219,13 @@
         "xterm"
       ],
       "releasesUrl": "https://api.github.com/repos/binaricat/Netcatty/releases{/id}",
-      "updatedAt": "2026-12-03T00:33:21Z",
+      "updatedAt": "2026-12-04T03:18:31Z",
       "createdAt": "2025-12-06T19:22:10Z",
-      "pushedAt": "2026-12-02T12:04:43Z",
-      "downloadCount": 1288015,
-      "openIssuesCount": 162,
+      "pushedAt": "2026-12-04T03:27:39Z",
+      "downloadCount": 1305304,
+      "openIssuesCount": 160,
       "archived": false,
-      "latestReleaseDate": "2026-12-02T04:54:10Z",
+      "latestReleaseDate": "2026-12-04T00:41:41Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -1240,8 +1240,8 @@
       "description": "A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/raphamorim/rio",
-      "stargazersCount": 7787,
-      "forksCount": 397,
+      "stargazersCount": 7792,
+      "forksCount": 398,
       "language": "Rust",
       "topics": [
         "gpu-acceleration",
@@ -1259,15 +1259,15 @@
         "wgpu"
       ],
       "releasesUrl": "https://api.github.com/repos/raphamorim/rio/releases{/id}",
-      "updatedAt": "2026-12-02T16:45:43Z",
+      "updatedAt": "2026-12-04T02:43:04Z",
       "createdAt": "2022-10-05T15:18:41Z",
       "pushedAt": "2026-12-01T20:00:45Z",
-      "downloadCount": 308064,
-      "openIssuesCount": 358,
+      "downloadCount": 308665,
+      "openIssuesCount": 359,
       "archived": false,
       "latestReleaseDate": "2026-11-15T00:24:19Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago"
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago"
     },
     {
       "id": 1150626239,
@@ -1280,7 +1280,7 @@
       "description": "ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ValueCell-ai/ClawX",
-      "stargazersCount": 7582,
+      "stargazersCount": 7585,
       "forksCount": 1135,
       "language": "TypeScript",
       "topics": [
@@ -1294,15 +1294,15 @@
         "skill"
       ],
       "releasesUrl": "https://api.github.com/repos/ValueCell-ai/ClawX/releases{/id}",
-      "updatedAt": "2026-12-02T19:04:57Z",
+      "updatedAt": "2026-12-03T10:23:03Z",
       "createdAt": "2026-02-05T13:58:36Z",
-      "pushedAt": "2026-12-01T16:25:48Z",
-      "downloadCount": 194380,
+      "pushedAt": "2026-12-03T17:02:04Z",
+      "downloadCount": 194634,
       "openIssuesCount": 49,
       "archived": false,
       "latestReleaseDate": "2026-11-23T11:16:29Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago"
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago"
     },
     {
       "id": 475337801,
@@ -1315,7 +1315,7 @@
       "description": "A free, open-source developer workspace. Snippets, notes, HTTP requests, calculations, and dev tools in one local-first app.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/massCodeIO/massCode",
-      "stargazersCount": 7122,
+      "stargazersCount": 7123,
       "forksCount": 287,
       "language": "TypeScript",
       "topics": [
@@ -1338,15 +1338,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/massCodeIO/massCode/releases{/id}",
-      "updatedAt": "2026-12-02T16:14:25Z",
+      "updatedAt": "2026-12-03T13:26:40Z",
       "createdAt": "2022-03-29T07:54:21Z",
       "pushedAt": "2026-11-24T07:45:05Z",
-      "downloadCount": 689258,
-      "openIssuesCount": 4,
+      "downloadCount": 693791,
+      "openIssuesCount": 5,
       "archived": false,
       "latestReleaseDate": "2026-11-24T08:24:12Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago"
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     },
     {
       "id": 119336293,
@@ -1359,7 +1359,7 @@
       "description": "A highly extensible Markdown editor featuring version control, AI Copilot, document annotations, mind maps, document encryption, executable code snippets, chart embedding, HTML applets, plugins, and macro replacement. Its integrated sidebar terminal makes working with AI faster and more convenient.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/purocean/yn",
-      "stargazersCount": 6782,
+      "stargazersCount": 6786,
       "forksCount": 919,
       "language": "TypeScript",
       "topics": [
@@ -1385,15 +1385,15 @@
         "vue"
       ],
       "releasesUrl": "https://api.github.com/repos/purocean/yn/releases{/id}",
-      "updatedAt": "2026-12-02T16:02:46Z",
+      "updatedAt": "2026-12-03T10:55:24Z",
       "createdAt": "2018-01-29T05:30:00Z",
       "pushedAt": "2026-12-01T18:19:44Z",
-      "downloadCount": 600799,
+      "downloadCount": 601231,
       "openIssuesCount": 83,
       "archived": false,
       "latestReleaseDate": "2026-10-17T04:43:07Z",
-      "releaseRecency": 46,
-      "releaseRecencyText": "Released 46 days ago"
+      "releaseRecency": 47,
+      "releaseRecencyText": "Released 47 days ago"
     },
     {
       "id": 145153231,
@@ -1406,7 +1406,7 @@
       "description": "DevSpace - The Fastest Developer Tool for Kubernetes ⚡ Automate your deployment workflow with DevSpace and develop software directly inside Kubernetes.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/devspace-sh/devspace",
-      "stargazersCount": 5253,
+      "stargazersCount": 5254,
       "forksCount": 428,
       "language": "Go",
       "topics": [
@@ -1432,15 +1432,15 @@
         "minikube"
       ],
       "releasesUrl": "https://api.github.com/repos/devspace-sh/devspace/releases{/id}",
-      "updatedAt": "2026-12-03T00:29:49Z",
+      "updatedAt": "2026-12-03T10:04:26Z",
       "createdAt": "2018-08-17T18:18:43Z",
       "pushedAt": "2026-12-02T10:48:51Z",
-      "downloadCount": 5901760,
-      "openIssuesCount": 142,
+      "downloadCount": 5909286,
+      "openIssuesCount": 143,
       "archived": false,
       "latestReleaseDate": "2026-04-23T18:13:49Z",
-      "releaseRecency": 223,
-      "releaseRecencyText": "Released 223 days ago"
+      "releaseRecency": 224,
+      "releaseRecencyText": "Released 224 days ago"
     },
     {
       "id": 1191052193,
@@ -1453,8 +1453,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "stargazersCount": 4857,
-      "forksCount": 775,
+      "stargazersCount": 4868,
+      "forksCount": 780,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1479,15 +1479,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/PurpleDoubleD/locally-uncensored/releases{/id}",
-      "updatedAt": "2026-12-02T20:02:14Z",
+      "updatedAt": "2026-12-03T23:54:14Z",
       "createdAt": "2026-03-24T21:52:47Z",
       "pushedAt": "2026-12-02T08:25:17Z",
-      "downloadCount": 1165456,
+      "downloadCount": 1182655,
       "openIssuesCount": 33,
       "archived": false,
       "latestReleaseDate": "2026-12-02T04:23:00Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 1165453205,
@@ -1525,15 +1525,15 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/bjarneo/cliamp/releases{/id}",
-      "updatedAt": "2026-12-02T23:33:24Z",
+      "updatedAt": "2026-12-04T03:27:09Z",
       "createdAt": "2026-02-24T07:18:59Z",
-      "pushedAt": "2026-12-02T07:34:47Z",
-      "downloadCount": 126744,
-      "openIssuesCount": 63,
+      "pushedAt": "2026-12-03T13:29:52Z",
+      "downloadCount": 128697,
+      "openIssuesCount": 65,
       "archived": false,
       "latestReleaseDate": "2026-12-01T18:43:10Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 243213207,
@@ -1574,12 +1574,12 @@
       "updatedAt": "2026-11-28T13:58:21Z",
       "createdAt": "2020-02-26T08:43:58Z",
       "pushedAt": "2026-11-17T02:02:49Z",
-      "downloadCount": 3418427,
+      "downloadCount": 3424317,
       "openIssuesCount": 19,
       "archived": false,
       "latestReleaseDate": "2026-11-12T10:00:38Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago"
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago"
     },
     {
       "id": 618514446,
@@ -1592,8 +1592,8 @@
       "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gptme/gptme",
-      "stargazersCount": 4501,
-      "forksCount": 495,
+      "stargazersCount": 4503,
+      "forksCount": 497,
       "language": "Python",
       "topics": [
         "agent",
@@ -1618,15 +1618,15 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/gptme/gptme/releases{/id}",
-      "updatedAt": "2026-12-02T16:15:31Z",
+      "updatedAt": "2026-12-03T22:51:14Z",
       "createdAt": "2023-03-24T16:25:01Z",
-      "pushedAt": "2026-12-03T00:18:35Z",
-      "downloadCount": 12752,
-      "openIssuesCount": 107,
+      "pushedAt": "2026-12-04T03:00:11Z",
+      "downloadCount": 12872,
+      "openIssuesCount": 86,
       "archived": false,
       "latestReleaseDate": "2026-12-02T14:01:08Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 1289958986,
@@ -1639,8 +1639,8 @@
       "description": "AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kuddev/pebrel",
-      "stargazersCount": 4003,
-      "forksCount": 230,
+      "stargazersCount": 4016,
+      "forksCount": 229,
       "language": "Rust",
       "topics": [
         "ai-cli",
@@ -1662,13 +1662,13 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Kuddev/pebrel/releases{/id}",
-      "updatedAt": "2026-12-03T00:06:07Z",
+      "updatedAt": "2026-12-04T03:20:50Z",
       "createdAt": "2026-07-05T12:17:36Z",
-      "pushedAt": "2026-12-02T23:58:59Z",
-      "downloadCount": 73375,
-      "openIssuesCount": 177,
+      "pushedAt": "2026-12-04T00:50:30Z",
+      "downloadCount": 75156,
+      "openIssuesCount": 165,
       "archived": false,
-      "latestReleaseDate": "2026-12-02T23:56:54Z",
+      "latestReleaseDate": "2026-12-03T04:29:32Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -1683,8 +1683,8 @@
       "description": "Tmux on Windows Powershell - tmux for PowerShell, Windows Terminal, cmd.exe. Includes psmux, pmux, and tmux commands. This is native High-Performance Tmux designed for Windows in Rust 🦀",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/psmux/psmux",
-      "stargazersCount": 3926,
-      "forksCount": 261,
+      "stargazersCount": 3933,
+      "forksCount": 262,
       "language": "PowerShell",
       "topics": [
         "cli",
@@ -1705,15 +1705,15 @@
         "windows-tmux"
       ],
       "releasesUrl": "https://api.github.com/repos/psmux/psmux/releases{/id}",
-      "updatedAt": "2026-12-02T20:12:46Z",
+      "updatedAt": "2026-12-04T02:11:37Z",
       "createdAt": "2025-11-30T18:09:19Z",
-      "pushedAt": "2026-12-02T23:31:14Z",
-      "downloadCount": 196198,
-      "openIssuesCount": 41,
+      "pushedAt": "2026-12-04T01:59:54Z",
+      "downloadCount": 197268,
+      "openIssuesCount": 35,
       "archived": false,
       "latestReleaseDate": "2026-10-13T09:38:51Z",
-      "releaseRecency": 50,
-      "releaseRecencyText": "Released 50 days ago"
+      "releaseRecency": 51,
+      "releaseRecencyText": "Released 51 days ago"
     },
     {
       "id": 1158449837,
@@ -1755,12 +1755,12 @@
       "updatedAt": "2026-12-02T10:32:26Z",
       "createdAt": "2026-02-15T11:49:39Z",
       "pushedAt": "2026-11-19T11:42:19Z",
-      "downloadCount": 18386,
+      "downloadCount": 18452,
       "openIssuesCount": 47,
       "archived": false,
       "latestReleaseDate": "2026-11-19T09:44:22Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago"
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
     },
     {
       "id": 1039227029,
@@ -1789,12 +1789,12 @@
       "updatedAt": "2026-12-02T08:28:07Z",
       "createdAt": "2025-08-16T18:48:24Z",
       "pushedAt": "2026-08-10T09:09:28Z",
-      "downloadCount": 9207,
+      "downloadCount": 9276,
       "openIssuesCount": 17,
       "archived": false,
       "latestReleaseDate": "2026-05-26T15:38:21Z",
-      "releaseRecency": 190,
-      "releaseRecencyText": "Released 190 days ago"
+      "releaseRecency": 191,
+      "releaseRecencyText": "Released 191 days ago"
     },
     {
       "id": 436414970,
@@ -1819,12 +1819,12 @@
       "updatedAt": "2026-12-01T18:00:06Z",
       "createdAt": "2021-12-08T22:50:51Z",
       "pushedAt": "2026-11-21T14:50:27Z",
-      "downloadCount": 57105,
+      "downloadCount": 57187,
       "openIssuesCount": 8,
       "archived": false,
       "latestReleaseDate": "2026-11-21T14:16:20Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
     },
     {
       "id": 209153343,
@@ -1837,7 +1837,7 @@
       "description": "QA Wolf from anywhere — your terminal, your CI, your AI agent.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/qawolf/cli",
-      "stargazersCount": 3457,
+      "stargazersCount": 3458,
       "forksCount": 140,
       "language": "TypeScript",
       "topics": [
@@ -1852,13 +1852,13 @@
         "testing"
       ],
       "releasesUrl": "https://api.github.com/repos/qawolf/cli/releases{/id}",
-      "updatedAt": "2026-12-02T11:18:07Z",
+      "updatedAt": "2026-12-04T03:10:02Z",
       "createdAt": "2019-09-17T20:45:48Z",
-      "pushedAt": "2026-12-02T23:12:39Z",
-      "downloadCount": 2854,
+      "pushedAt": "2026-12-03T23:51:29Z",
+      "downloadCount": 2882,
       "openIssuesCount": 21,
       "archived": false,
-      "latestReleaseDate": "2026-12-02T22:55:48Z",
+      "latestReleaseDate": "2026-12-03T20:17:29Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -1873,7 +1873,7 @@
       "description": "Terminal image viewer with native support for iTerm and Kitty",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/atanunq/viu",
-      "stargazersCount": 3320,
+      "stargazersCount": 3319,
       "forksCount": 80,
       "language": "Rust",
       "topics": [
@@ -1883,15 +1883,15 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/atanunq/viu/releases{/id}",
-      "updatedAt": "2026-12-02T16:07:42Z",
+      "updatedAt": "2026-12-03T01:02:53Z",
       "createdAt": "2019-04-12T14:51:16Z",
       "pushedAt": "2025-12-15T10:20:59Z",
-      "downloadCount": 34051,
+      "downloadCount": 34121,
       "openIssuesCount": 51,
       "archived": false,
       "latestReleaseDate": "2025-12-15T10:27:30Z",
-      "releaseRecency": 352,
-      "releaseRecencyText": "Released 352 days ago"
+      "releaseRecency": 353,
+      "releaseRecencyText": "Released 353 days ago"
     },
     {
       "id": 629049442,
@@ -1904,8 +1904,8 @@
       "description": "AI in your terminal for free",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aandrew-me/tgpt",
-      "stargazersCount": 3308,
-      "forksCount": 368,
+      "stargazersCount": 3307,
+      "forksCount": 369,
       "language": "Go",
       "topics": [
         "ai",
@@ -1923,15 +1923,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/aandrew-me/tgpt/releases{/id}",
-      "updatedAt": "2026-12-02T21:44:53Z",
+      "updatedAt": "2026-12-03T19:19:53Z",
       "createdAt": "2023-04-17T14:11:25Z",
-      "pushedAt": "2026-12-02T20:04:34Z",
-      "downloadCount": 210252,
-      "openIssuesCount": 3,
+      "pushedAt": "2026-12-03T08:58:06Z",
+      "downloadCount": 210357,
+      "openIssuesCount": 4,
       "archived": false,
       "latestReleaseDate": "2026-11-12T12:25:59Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago"
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago"
     },
     {
       "id": 45923375,
@@ -1958,12 +1958,12 @@
       "updatedAt": "2026-12-01T09:05:43Z",
       "createdAt": "2015-11-10T16:07:21Z",
       "pushedAt": "2026-09-04T16:47:26Z",
-      "downloadCount": 151783,
+      "downloadCount": 151971,
       "openIssuesCount": 27,
       "archived": false,
       "latestReleaseDate": "2026-03-29T16:29:35Z",
-      "releaseRecency": 248,
-      "releaseRecencyText": "Released 248 days ago"
+      "releaseRecency": 249,
+      "releaseRecencyText": "Released 249 days ago"
     },
     {
       "id": 965885460,
@@ -1976,7 +1976,7 @@
       "description": "Open source AI terminal for cloud and infrastructure management, enabling you to deploy, troubleshoot, and automate services using natural language and intelligent agents.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/chaterm/Chaterm",
-      "stargazersCount": 3118,
+      "stargazersCount": 3120,
       "forksCount": 300,
       "language": "TypeScript",
       "topics": [
@@ -1997,15 +1997,15 @@
         "windsurf"
       ],
       "releasesUrl": "https://api.github.com/repos/chaterm/Chaterm/releases{/id}",
-      "updatedAt": "2026-12-01T23:06:36Z",
+      "updatedAt": "2026-12-04T02:02:45Z",
       "createdAt": "2025-04-14T04:19:01Z",
-      "pushedAt": "2026-12-02T02:05:34Z",
-      "downloadCount": 15994,
-      "openIssuesCount": 77,
+      "pushedAt": "2026-12-04T02:53:43Z",
+      "downloadCount": 16004,
+      "openIssuesCount": 70,
       "archived": false,
       "latestReleaseDate": "2026-11-19T09:46:30Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago"
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
     },
     {
       "id": 1152969678,
@@ -2018,7 +2018,7 @@
       "description": "a terminal weather app with ascii animation",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Veirt/weathr",
-      "stargazersCount": 3099,
+      "stargazersCount": 3104,
       "forksCount": 118,
       "language": "Rust",
       "topics": [
@@ -2029,15 +2029,15 @@
         "weather"
       ],
       "releasesUrl": "https://api.github.com/repos/Veirt/weathr/releases{/id}",
-      "updatedAt": "2026-12-02T19:28:00Z",
+      "updatedAt": "2026-12-04T01:47:34Z",
       "createdAt": "2026-02-08T17:52:29Z",
       "pushedAt": "2026-08-12T04:43:30Z",
-      "downloadCount": 8026,
+      "downloadCount": 8047,
       "openIssuesCount": 19,
       "archived": false,
       "latestReleaseDate": "2026-02-23T16:09:49Z",
-      "releaseRecency": 282,
-      "releaseRecencyText": "Released 282 days ago"
+      "releaseRecency": 283,
+      "releaseRecencyText": "Released 283 days ago"
     },
     {
       "id": 1191195886,
@@ -2050,8 +2050,8 @@
       "description": "Finance terminal, in your terminal.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/gloom-sh/gloomberb",
-      "stargazersCount": 2881,
-      "forksCount": 222,
+      "stargazersCount": 2889,
+      "forksCount": 225,
       "language": "TypeScript",
       "topics": [
         "bloomberg-terminal",
@@ -2064,15 +2064,15 @@
         "tui"
       ],
       "releasesUrl": "https://api.github.com/repos/gloom-sh/gloomberb/releases{/id}",
-      "updatedAt": "2026-12-02T23:01:46Z",
+      "updatedAt": "2026-12-04T01:59:02Z",
       "createdAt": "2026-03-25T02:22:53Z",
-      "pushedAt": "2026-12-02T23:11:50Z",
-      "downloadCount": 152531,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-04T03:21:52Z",
+      "downloadCount": 153463,
+      "openIssuesCount": 3,
       "archived": false,
       "latestReleaseDate": "2026-12-02T12:06:09Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 53134541,
@@ -2101,12 +2101,12 @@
       "updatedAt": "2026-12-02T10:48:15Z",
       "createdAt": "2016-03-04T12:39:59Z",
       "pushedAt": "2026-06-05T17:32:51Z",
-      "downloadCount": 162876,
+      "downloadCount": 162936,
       "openIssuesCount": 135,
       "archived": false,
       "latestReleaseDate": "2026-05-10T12:40:47Z",
-      "releaseRecency": 206,
-      "releaseRecencyText": "Released 206 days ago"
+      "releaseRecency": 207,
+      "releaseRecencyText": "Released 207 days ago"
     },
     {
       "id": 1222665950,
@@ -2119,7 +2119,7 @@
       "description": "A modern remote terminal workspace",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/nyakang/nyaterm",
-      "stargazersCount": 2759,
+      "stargazersCount": 2776,
       "forksCount": 261,
       "language": "Rust",
       "topics": [
@@ -2135,15 +2135,15 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/nyakang/nyaterm/releases{/id}",
-      "updatedAt": "2026-12-02T22:24:41Z",
+      "updatedAt": "2026-12-04T01:21:59Z",
       "createdAt": "2026-04-27T15:31:38Z",
-      "pushedAt": "2026-12-02T18:41:02Z",
-      "downloadCount": 45169,
-      "openIssuesCount": 29,
+      "pushedAt": "2026-12-04T02:40:38Z",
+      "downloadCount": 45638,
+      "openIssuesCount": 31,
       "archived": false,
       "latestReleaseDate": "2026-11-29T13:28:15Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 1377952273,
@@ -2156,7 +2156,7 @@
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sheprd-labs/sheprd",
-      "stargazersCount": 2409,
+      "stargazersCount": 2413,
       "forksCount": 221,
       "language": "Rust",
       "topics": [
@@ -2171,15 +2171,15 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/sheprd-labs/sheprd/releases{/id}",
-      "updatedAt": "2026-12-02T16:12:35Z",
+      "updatedAt": "2026-12-03T23:50:30Z",
       "createdAt": "2026-09-20T05:22:39Z",
-      "pushedAt": "2026-12-02T23:24:57Z",
-      "downloadCount": 1214150,
-      "openIssuesCount": 205,
+      "pushedAt": "2026-12-04T03:27:01Z",
+      "downloadCount": 1237264,
+      "openIssuesCount": 196,
       "archived": false,
       "latestReleaseDate": "2026-12-01T16:28:50Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 77235283,
@@ -2192,7 +2192,7 @@
       "description": "Git GUI Client",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/soramimi/Guitar",
-      "stargazersCount": 1716,
+      "stargazersCount": 1717,
       "forksCount": 145,
       "language": "C",
       "topics": [
@@ -2210,15 +2210,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/soramimi/Guitar/releases{/id}",
-      "updatedAt": "2026-11-30T09:36:02Z",
+      "updatedAt": "2026-12-03T04:44:27Z",
       "createdAt": "2016-12-23T15:48:31Z",
       "pushedAt": "2026-12-02T13:44:13Z",
-      "downloadCount": 8778,
+      "downloadCount": 8791,
       "openIssuesCount": 86,
       "archived": false,
       "latestReleaseDate": "2026-07-09T23:08:02Z",
-      "releaseRecency": 146,
-      "releaseRecencyText": "Released 146 days ago"
+      "releaseRecency": 147,
+      "releaseRecencyText": "Released 147 days ago"
     },
     {
       "id": 157299107,
@@ -2254,12 +2254,12 @@
       "updatedAt": "2026-11-29T07:40:42Z",
       "createdAt": "2018-11-13T01:01:39Z",
       "pushedAt": "2026-10-15T18:12:06Z",
-      "downloadCount": 15388,
+      "downloadCount": 15424,
       "openIssuesCount": 10,
       "archived": false,
       "latestReleaseDate": "2025-02-14T19:29:21Z",
-      "releaseRecency": 656,
-      "releaseRecencyText": "Released 656 days ago"
+      "releaseRecency": 657,
+      "releaseRecencyText": "Released 657 days ago"
     },
     {
       "id": 183374118,
@@ -2299,12 +2299,12 @@
       "updatedAt": "2026-12-01T10:36:42Z",
       "createdAt": "2019-04-25T06:50:52Z",
       "pushedAt": "2026-10-06T07:25:34Z",
-      "downloadCount": 6612,
+      "downloadCount": 6757,
       "openIssuesCount": 16,
       "archived": false,
       "latestReleaseDate": "2026-10-06T07:25:34Z",
-      "releaseRecency": 57,
-      "releaseRecencyText": "Released 57 days ago"
+      "releaseRecency": 58,
+      "releaseRecencyText": "Released 58 days ago"
     },
     {
       "id": 1161409602,
@@ -2334,13 +2334,13 @@
       "releasesUrl": "https://api.github.com/repos/OpenSource03/harnss/releases{/id}",
       "updatedAt": "2026-12-01T10:56:02Z",
       "createdAt": "2026-02-19T04:25:02Z",
-      "pushedAt": "2026-12-02T07:05:50Z",
-      "downloadCount": 24031,
+      "pushedAt": "2026-12-03T07:07:18Z",
+      "downloadCount": 24048,
       "openIssuesCount": 23,
       "archived": false,
       "latestReleaseDate": "2026-03-19T01:31:49Z",
-      "releaseRecency": 258,
-      "releaseRecencyText": "Released 258 days ago"
+      "releaseRecency": 260,
+      "releaseRecencyText": "Released 260 days ago"
     },
     {
       "id": 546103424,
@@ -2382,12 +2382,12 @@
       "updatedAt": "2026-11-19T22:42:35Z",
       "createdAt": "2022-10-05T14:27:29Z",
       "pushedAt": "2026-11-08T07:46:17Z",
-      "downloadCount": 1249,
+      "downloadCount": 1250,
       "openIssuesCount": 13,
       "archived": false,
       "latestReleaseDate": "2026-07-10T18:29:24Z",
-      "releaseRecency": 145,
-      "releaseRecencyText": "Released 145 days ago"
+      "releaseRecency": 146,
+      "releaseRecencyText": "Released 146 days ago"
     },
     {
       "id": 944922104,
@@ -2427,8 +2427,8 @@
       "openIssuesCount": 19,
       "archived": false,
       "latestReleaseDate": "2026-01-18T07:55:48Z",
-      "releaseRecency": 318,
-      "releaseRecencyText": "Released 318 days ago"
+      "releaseRecency": 319,
+      "releaseRecencyText": "Released 319 days ago"
     },
     {
       "id": 1436184760,
@@ -2441,20 +2441,20 @@
       "description": "A visual git client, simple to use yet powerful. Light, fast and debloated.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Vancete/gitcraft",
-      "stargazersCount": 339,
+      "stargazersCount": 340,
       "forksCount": 38,
       "language": "Rust",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Vancete/gitcraft/releases{/id}",
-      "updatedAt": "2026-12-02T12:51:55Z",
+      "updatedAt": "2026-12-03T18:57:57Z",
       "createdAt": "2026-10-27T19:27:01Z",
       "pushedAt": "2026-11-26T12:42:06Z",
-      "downloadCount": 1565,
+      "downloadCount": 1596,
       "openIssuesCount": 20,
       "archived": false,
       "latestReleaseDate": "2026-11-26T13:02:17Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
       "id": 1301251513,
@@ -2468,7 +2468,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/inbjo/MirrorProxy",
       "stargazersCount": 331,
-      "forksCount": 32,
+      "forksCount": 33,
       "language": "Rust",
       "topics": [
         "mirror",
@@ -2479,13 +2479,13 @@
       "releasesUrl": "https://api.github.com/repos/inbjo/MirrorProxy/releases{/id}",
       "updatedAt": "2026-12-01T08:25:25Z",
       "createdAt": "2026-07-15T05:51:24Z",
-      "pushedAt": "2026-12-01T09:17:33Z",
-      "downloadCount": 4384,
-      "openIssuesCount": 0,
+      "pushedAt": "2026-12-04T03:27:05Z",
+      "downloadCount": 4495,
+      "openIssuesCount": 2,
       "archived": false,
       "latestReleaseDate": "2026-12-01T09:17:05Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 492733502,
@@ -2514,8 +2514,8 @@
       "openIssuesCount": 15,
       "archived": false,
       "latestReleaseDate": "2022-06-24T04:14:07Z",
-      "releaseRecency": 1622,
-      "releaseRecencyText": "Released 1622 days ago"
+      "releaseRecency": 1623,
+      "releaseRecencyText": "Released 1623 days ago"
     },
     {
       "id": 1274107935,
@@ -2529,7 +2529,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/theBGuy/GitDesktop",
       "stargazersCount": 256,
-      "forksCount": 35,
+      "forksCount": 36,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -2545,13 +2545,13 @@
       "releasesUrl": "https://api.github.com/repos/theBGuy/GitDesktop/releases{/id}",
       "updatedAt": "2026-12-02T18:17:04Z",
       "createdAt": "2026-06-19T07:24:46Z",
-      "pushedAt": "2026-12-02T23:56:29Z",
-      "downloadCount": 37023,
-      "openIssuesCount": 18,
+      "pushedAt": "2026-12-04T01:54:44Z",
+      "downloadCount": 37580,
+      "openIssuesCount": 17,
       "archived": false,
       "latestReleaseDate": "2026-11-22T17:50:49Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
     },
     {
       "id": 1195674112,
@@ -2583,13 +2583,13 @@
       "releasesUrl": "https://api.github.com/repos/hadziqmtqn/erd-builder-pro/releases{/id}",
       "updatedAt": "2026-11-22T11:26:00Z",
       "createdAt": "2026-03-30T00:18:38Z",
-      "pushedAt": "2026-12-02T04:13:34Z",
-      "downloadCount": 4887,
-      "openIssuesCount": 16,
+      "pushedAt": "2026-12-03T14:04:08Z",
+      "downloadCount": 4891,
+      "openIssuesCount": 12,
       "archived": false,
       "latestReleaseDate": "2026-11-29T10:25:18Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 1211796176,
@@ -2620,12 +2620,12 @@
       "updatedAt": "2026-11-22T14:28:27Z",
       "createdAt": "2026-04-15T18:55:10Z",
       "pushedAt": "2026-11-30T11:29:36Z",
-      "downloadCount": 7023,
+      "downloadCount": 7040,
       "openIssuesCount": 175,
       "archived": false,
       "latestReleaseDate": "2026-09-14T11:29:47Z",
-      "releaseRecency": 79,
-      "releaseRecencyText": "Released 79 days ago"
+      "releaseRecency": 80,
+      "releaseRecencyText": "Released 80 days ago"
     },
     {
       "id": 1200271590,
@@ -2666,13 +2666,13 @@
       "releasesUrl": "https://api.github.com/repos/devlint/GitWand/releases{/id}",
       "updatedAt": "2026-11-30T11:03:54Z",
       "createdAt": "2026-04-03T08:11:05Z",
-      "pushedAt": "2026-12-02T09:15:58Z",
-      "downloadCount": 20351,
-      "openIssuesCount": 3,
+      "pushedAt": "2026-12-03T09:02:43Z",
+      "downloadCount": 20578,
+      "openIssuesCount": 1,
       "archived": false,
       "latestReleaseDate": "2026-12-01T00:25:47Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 1436539221,
@@ -2685,7 +2685,7 @@
       "description": "A native, lightweight Git client for macOS. Manage repositories and worktrees, review diffs, and commit changes in one window.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dufu1991/foldgit",
-      "stargazersCount": 194,
+      "stargazersCount": 195,
       "forksCount": 14,
       "language": "Swift",
       "topics": [
@@ -2699,15 +2699,15 @@
         "swiftui"
       ],
       "releasesUrl": "https://api.github.com/repos/dufu1991/foldgit/releases{/id}",
-      "updatedAt": "2026-12-02T08:04:20Z",
+      "updatedAt": "2026-12-04T03:14:30Z",
       "createdAt": "2026-10-28T03:07:24Z",
       "pushedAt": "2026-11-25T08:27:33Z",
-      "downloadCount": 3662,
+      "downloadCount": 3766,
       "openIssuesCount": 3,
       "archived": false,
       "latestReleaseDate": "2026-11-25T08:27:34Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
     },
     {
       "id": 1220029966,
@@ -2731,12 +2731,12 @@
       "updatedAt": "2026-12-02T10:59:38Z",
       "createdAt": "2026-04-24T13:23:33Z",
       "pushedAt": "2026-07-14T04:42:59Z",
-      "downloadCount": 136,
+      "downloadCount": 139,
       "openIssuesCount": 2,
       "archived": false,
       "latestReleaseDate": "2026-07-01T16:38:24Z",
-      "releaseRecency": 154,
-      "releaseRecencyText": "Released 154 days ago"
+      "releaseRecency": 155,
+      "releaseRecencyText": "Released 155 days ago"
     },
     {
       "id": 1070048491,
@@ -2749,20 +2749,20 @@
       "description": "A terminal based git client with fast topological & chronological graph rendering",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/asinglebit/guitar",
-      "stargazersCount": 191,
+      "stargazersCount": 192,
       "forksCount": 16,
       "language": "Rust",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/asinglebit/guitar/releases{/id}",
-      "updatedAt": "2026-09-23T00:56:55Z",
+      "updatedAt": "2026-12-03T18:55:48Z",
       "createdAt": "2025-10-05T06:39:02Z",
       "pushedAt": "2026-09-21T19:14:15Z",
       "downloadCount": 773,
       "openIssuesCount": 22,
       "archived": false,
       "latestReleaseDate": "2026-06-21T11:31:28Z",
-      "releaseRecency": 164,
-      "releaseRecencyText": "Released 164 days ago"
+      "releaseRecency": 165,
+      "releaseRecencyText": "Released 165 days ago"
     },
     {
       "id": 1448474828,
@@ -2775,20 +2775,20 @@
       "description": "A fast, friendly git client for macOS, Windows and Linux, with first-class Git LFS, locks and art diffs.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/shikoko/tributary",
-      "stargazersCount": 144,
-      "forksCount": 6,
+      "stargazersCount": 146,
+      "forksCount": 7,
       "language": "TypeScript",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/shikoko/tributary/releases{/id}",
-      "updatedAt": "2026-12-01T14:53:09Z",
+      "updatedAt": "2026-12-03T19:10:48Z",
       "createdAt": "2026-11-06T16:14:14Z",
       "pushedAt": "2026-12-02T00:07:56Z",
-      "downloadCount": 3735,
-      "openIssuesCount": 2,
+      "downloadCount": 3914,
+      "openIssuesCount": 6,
       "archived": false,
       "latestReleaseDate": "2026-11-25T19:41:32Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
     },
     {
       "id": 1445485047,
@@ -2801,7 +2801,7 @@
       "description": "A lightweight native Git desktop client built with Go and Viva. No Electron, no WebView.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/1lck/viff",
-      "stargazersCount": 128,
+      "stargazersCount": 127,
       "forksCount": 19,
       "language": "Go",
       "topics": [
@@ -2816,15 +2816,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/1lck/viff/releases{/id}",
-      "updatedAt": "2026-12-02T09:37:04Z",
+      "updatedAt": "2026-12-03T15:23:26Z",
       "createdAt": "2026-11-04T10:20:39Z",
-      "pushedAt": "2026-12-02T22:42:29Z",
-      "downloadCount": 2213,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-04T01:58:35Z",
+      "downloadCount": 2323,
+      "openIssuesCount": 4,
       "archived": false,
       "latestReleaseDate": "2026-12-02T11:43:54Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 65637107,
@@ -2857,8 +2857,8 @@
       "openIssuesCount": 2,
       "archived": false,
       "latestReleaseDate": "2023-07-13T01:10:10Z",
-      "releaseRecency": 1238,
-      "releaseRecencyText": "Released 1238 days ago"
+      "releaseRecency": 1240,
+      "releaseRecencyText": "Released 1240 days ago"
     },
     {
       "id": 1094208943,
@@ -2879,12 +2879,12 @@
       "updatedAt": "2026-11-29T07:11:00Z",
       "createdAt": "2025-11-11T12:04:40Z",
       "pushedAt": "2026-12-02T07:28:47Z",
-      "downloadCount": 118698,
+      "downloadCount": 120763,
       "openIssuesCount": 1,
       "archived": false,
       "latestReleaseDate": "2026-11-29T06:01:24Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 1261519189,
@@ -2898,7 +2898,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/gluonfield/jaz",
       "stargazersCount": 111,
-      "forksCount": 13,
+      "forksCount": 14,
       "language": "Go",
       "topics": [
         "agents",
@@ -2911,13 +2911,13 @@
       "releasesUrl": "https://api.github.com/repos/gluonfield/jaz/releases{/id}",
       "updatedAt": "2026-11-29T03:34:13Z",
       "createdAt": "2026-06-06T19:53:23Z",
-      "pushedAt": "2026-12-02T04:00:31Z",
-      "downloadCount": 71508,
+      "pushedAt": "2026-12-03T13:35:38Z",
+      "downloadCount": 73759,
       "openIssuesCount": 15,
       "archived": false,
       "latestReleaseDate": "2026-12-01T05:12:37Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 1265408665,
@@ -2959,12 +2959,12 @@
       "updatedAt": "2026-12-02T15:13:53Z",
       "createdAt": "2026-06-10T18:44:23Z",
       "pushedAt": "2026-11-17T17:07:19Z",
-      "downloadCount": 1229,
+      "downloadCount": 1307,
       "openIssuesCount": 3,
       "archived": false,
       "latestReleaseDate": "2026-11-11T08:41:54Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago"
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago"
     },
     {
       "id": 1429070375,
@@ -2995,12 +2995,12 @@
       "updatedAt": "2026-11-30T20:44:34Z",
       "createdAt": "2026-10-22T00:30:08Z",
       "pushedAt": "2026-12-01T06:27:11Z",
-      "downloadCount": 2444,
+      "downloadCount": 2501,
       "openIssuesCount": 4,
       "archived": false,
       "latestReleaseDate": "2026-12-01T06:27:12Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     }
   ]
 }
