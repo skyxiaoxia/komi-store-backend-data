@@ -1,7 +1,7 @@
 {
   "category": "topics/dev-tools",
   "platform": "android",
-  "lastUpdated": "2026-12-05T10:21:01.001072Z",
+  "lastUpdated": "2026-12-06T10:01:10.231156Z",
   "totalCount": 11,
   "repositories": [
     {
@@ -12,11 +12,11 @@
         "login": "antigem",
         "avatarUrl": "https://avatars.githubusercontent.com/u/361822076?v=4"
       },
-      "description": "A mobile IDE wrapping antigravity cli, opencode , codex and claude cli to provide a full Android coding environment. Features an advanced code editor, integrated AI chat, built-in Git client, and full Termux terminal access for on-the-go development.",
+      "description": "A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding environment. Features an advanced code editor, integrated AI chat, built-in Git client, and full Termux terminal access for on-the-go development.",
       "defaultBranch": "standalone",
       "htmlUrl": "https://github.com/antigem/antigem",
-      "stargazersCount": 573,
-      "forksCount": 178,
+      "stargazersCount": 594,
+      "forksCount": 188,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -32,15 +32,15 @@
         "opencode"
       ],
       "releasesUrl": "https://api.github.com/repos/antigem/antigem/releases{/id}",
-      "updatedAt": "2026-12-05T10:11:16Z",
+      "updatedAt": "2026-12-06T09:03:00Z",
       "createdAt": "2026-08-25T11:38:00Z",
-      "pushedAt": "2026-12-05T10:45:53Z",
-      "downloadCount": 93355,
-      "openIssuesCount": 1,
+      "pushedAt": "2026-12-06T10:10:16Z",
+      "downloadCount": 103207,
+      "openIssuesCount": 3,
       "archived": false,
       "latestReleaseDate": "2026-12-01T17:33:02Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 44804216,
@@ -53,8 +53,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/termux/termux-app",
-      "stargazersCount": 66352,
-      "forksCount": 8601,
+      "stargazersCount": 66423,
+      "forksCount": 8612,
       "language": "Java",
       "topics": [
         "android",
@@ -64,15 +64,15 @@
         "termux"
       ],
       "releasesUrl": "https://api.github.com/repos/termux/termux-app/releases{/id}",
-      "updatedAt": "2026-12-05T10:36:20Z",
+      "updatedAt": "2026-12-06T10:16:38Z",
       "createdAt": "2015-10-23T09:42:46Z",
       "pushedAt": "2026-11-05T09:38:22Z",
-      "downloadCount": 11689834,
-      "openIssuesCount": 666,
+      "downloadCount": 11711861,
+      "openIssuesCount": 667,
       "archived": false,
       "latestReleaseDate": "2025-05-22T22:47:26Z",
-      "releaseRecency": 561,
-      "releaseRecencyText": "Released 561 days ago"
+      "releaseRecency": 562,
+      "releaseRecencyText": "Released 562 days ago"
     },
     {
       "id": 632255125,
@@ -85,8 +85,8 @@
       "description": "Turn your Android device into a powerful game streaming terminal! Gawr! ✨",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/qiin2333/moonlight-vplus",
-      "stargazersCount": 4967,
-      "forksCount": 144,
+      "stargazersCount": 4993,
+      "forksCount": 146,
       "language": "Kotlin",
       "topics": [
         "cloudgaming",
@@ -95,15 +95,15 @@
         "sunshine"
       ],
       "releasesUrl": "https://api.github.com/repos/qiin2333/moonlight-vplus/releases{/id}",
-      "updatedAt": "2026-12-05T10:18:22Z",
+      "updatedAt": "2026-12-06T09:58:20Z",
       "createdAt": "2023-04-25T03:14:39Z",
-      "pushedAt": "2026-12-05T10:41:55Z",
-      "downloadCount": 424981,
-      "openIssuesCount": 102,
+      "pushedAt": "2026-12-06T10:01:27Z",
+      "downloadCount": 427303,
+      "openIssuesCount": 106,
       "archived": false,
       "latestReleaseDate": "2026-12-04T08:54:11Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 32483164,
@@ -137,13 +137,13 @@
       "releasesUrl": "https://api.github.com/repos/clangen/musikcube/releases{/id}",
       "updatedAt": "2026-12-05T10:26:36Z",
       "createdAt": "2015-03-18T20:41:57Z",
-      "pushedAt": "2026-12-05T09:17:18Z",
-      "downloadCount": 152997,
+      "pushedAt": "2026-12-06T09:37:33Z",
+      "downloadCount": 153116,
       "openIssuesCount": 124,
       "archived": false,
       "latestReleaseDate": "2025-09-21T07:16:59Z",
-      "releaseRecency": 440,
-      "releaseRecencyText": "Released 440 days ago"
+      "releaseRecency": 441,
+      "releaseRecencyText": "Released 441 days ago"
     },
     {
       "id": 880108124,
@@ -156,7 +156,7 @@
       "description": "An android git client",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/catpuppyapp/PuppyGit",
-      "stargazersCount": 931,
+      "stargazersCount": 932,
       "forksCount": 165,
       "language": "Kotlin",
       "topics": [
@@ -169,15 +169,15 @@
         "obsidian-sync"
       ],
       "releasesUrl": "https://api.github.com/repos/catpuppyapp/PuppyGit/releases{/id}",
-      "updatedAt": "2026-12-04T19:17:31Z",
+      "updatedAt": "2026-12-05T12:58:19Z",
       "createdAt": "2024-10-29T06:02:22Z",
-      "pushedAt": "2026-12-05T03:07:04Z",
-      "downloadCount": 19254,
-      "openIssuesCount": 18,
+      "pushedAt": "2026-12-06T05:11:11Z",
+      "downloadCount": 19293,
+      "openIssuesCount": 17,
       "archived": false,
       "latestReleaseDate": "2026-11-17T01:07:47Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago"
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago"
     },
     {
       "id": 812362660,
@@ -190,7 +190,7 @@
       "description": "Mobile Git client for syncing a repository between remote and a local directory",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ViscousPot/GitSync",
-      "stargazersCount": 2576,
+      "stargazersCount": 2579,
       "forksCount": 215,
       "language": "Dart",
       "topics": [
@@ -200,41 +200,15 @@
         "sync"
       ],
       "releasesUrl": "https://api.github.com/repos/ViscousPot/GitSync/releases{/id}",
-      "updatedAt": "2026-12-05T08:33:28Z",
+      "updatedAt": "2026-12-06T10:07:44Z",
       "createdAt": "2024-06-08T17:10:16Z",
       "pushedAt": "2026-11-20T20:39:53Z",
-      "downloadCount": 20522,
-      "openIssuesCount": 206,
+      "downloadCount": 20587,
+      "openIssuesCount": 208,
       "archived": false,
       "latestReleaseDate": "2026-11-18T02:21:21Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago"
-    },
-    {
-      "id": 741230168,
-      "name": "freeze",
-      "fullName": "charmbracelet/freeze",
-      "owner": {
-        "login": "charmbracelet",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/57376114?v=4"
-      },
-      "description": "Generate images of code and terminal output 📸",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/charmbracelet/freeze",
-      "stargazersCount": 4933,
-      "forksCount": 113,
-      "language": "Go",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/charmbracelet/freeze/releases{/id}",
-      "updatedAt": "2026-12-05T08:48:33Z",
-      "createdAt": "2024-01-10T00:51:47Z",
-      "pushedAt": "2026-09-16T14:00:08Z",
-      "downloadCount": 93384,
-      "openIssuesCount": 81,
-      "archived": false,
-      "latestReleaseDate": "2025-04-01T23:42:28Z",
-      "releaseRecency": 612,
-      "releaseRecencyText": "Released 612 days ago"
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago"
     },
     {
       "id": 1191052193,
@@ -247,8 +221,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "stargazersCount": 4918,
-      "forksCount": 794,
+      "stargazersCount": 4979,
+      "forksCount": 809,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -273,15 +247,41 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/PurpleDoubleD/locally-uncensored/releases{/id}",
-      "updatedAt": "2026-12-05T10:15:33Z",
+      "updatedAt": "2026-12-06T10:15:12Z",
       "createdAt": "2026-03-24T21:52:47Z",
       "pushedAt": "2026-12-02T08:25:17Z",
-      "downloadCount": 1201758,
-      "openIssuesCount": 37,
+      "downloadCount": 1217170,
+      "openIssuesCount": 40,
       "archived": false,
       "latestReleaseDate": "2026-12-02T04:23:00Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
+    },
+    {
+      "id": 741230168,
+      "name": "freeze",
+      "fullName": "charmbracelet/freeze",
+      "owner": {
+        "login": "charmbracelet",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/57376114?v=4"
+      },
+      "description": "Generate images of code and terminal output 📸",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/charmbracelet/freeze",
+      "stargazersCount": 4934,
+      "forksCount": 114,
+      "language": "Go",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/charmbracelet/freeze/releases{/id}",
+      "updatedAt": "2026-12-06T01:16:48Z",
+      "createdAt": "2024-01-10T00:51:47Z",
+      "pushedAt": "2026-09-16T14:00:08Z",
+      "downloadCount": 93698,
+      "openIssuesCount": 81,
+      "archived": false,
+      "latestReleaseDate": "2025-04-01T23:42:28Z",
+      "releaseRecency": 613,
+      "releaseRecencyText": "Released 613 days ago"
     },
     {
       "id": 618514446,
@@ -294,8 +294,8 @@
       "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gptme/gptme",
-      "stargazersCount": 4504,
-      "forksCount": 499,
+      "stargazersCount": 4506,
+      "forksCount": 497,
       "language": "Python",
       "topics": [
         "agent",
@@ -320,15 +320,15 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/gptme/gptme/releases{/id}",
-      "updatedAt": "2026-12-05T02:07:01Z",
+      "updatedAt": "2026-12-06T08:12:20Z",
       "createdAt": "2023-03-24T16:25:01Z",
-      "pushedAt": "2026-12-05T10:04:59Z",
-      "downloadCount": 13001,
-      "openIssuesCount": 70,
+      "pushedAt": "2026-12-06T09:48:10Z",
+      "downloadCount": 13138,
+      "openIssuesCount": 65,
       "archived": false,
       "latestReleaseDate": "2026-12-02T14:01:08Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 1289958986,
@@ -341,7 +341,7 @@
       "description": "AI-native, GPU-accelerated terminal emulator for Windows with SSH, persistent sessions, split panes, and first-class AI CLI workflows.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kuddev/pebrel",
-      "stargazersCount": 4028,
+      "stargazersCount": 4031,
       "forksCount": 230,
       "language": "Rust",
       "topics": [
@@ -364,15 +364,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Kuddev/pebrel/releases{/id}",
-      "updatedAt": "2026-12-05T10:06:32Z",
+      "updatedAt": "2026-12-06T00:00:43Z",
       "createdAt": "2026-07-05T12:17:36Z",
-      "pushedAt": "2026-12-04T00:50:30Z",
-      "downloadCount": 76247,
+      "pushedAt": "2026-12-06T08:53:39Z",
+      "downloadCount": 76898,
       "openIssuesCount": 172,
       "archived": false,
       "latestReleaseDate": "2026-12-03T04:29:32Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 656839452,
@@ -393,12 +393,12 @@
       "updatedAt": "2026-12-04T11:11:40Z",
       "createdAt": "2023-06-21T18:45:38Z",
       "pushedAt": "2026-11-09T12:53:15Z",
-      "downloadCount": 26025,
+      "downloadCount": 26079,
       "openIssuesCount": 31,
       "archived": false,
       "latestReleaseDate": "2026-08-20T12:29:01Z",
-      "releaseRecency": 106,
-      "releaseRecencyText": "Released 106 days ago"
+      "releaseRecency": 107,
+      "releaseRecencyText": "Released 107 days ago"
     }
   ]
 }
