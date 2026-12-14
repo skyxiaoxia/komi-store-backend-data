@@ -1,8 +1,8 @@
 {
   "category": "topics/dev-tools",
   "platform": "android",
-  "lastUpdated": "2026-12-13T15:41:43.811929Z",
-  "totalCount": 9,
+  "lastUpdated": "2026-12-14T16:59:43.168370Z",
+  "totalCount": 10,
   "repositories": [
     {
       "id": 44804216,
@@ -15,8 +15,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/termux/termux-app",
-      "stargazersCount": 66945,
-      "forksCount": 8696,
+      "stargazersCount": 67027,
+      "forksCount": 8709,
       "language": "Java",
       "topics": [
         "android",
@@ -26,15 +26,15 @@
         "termux"
       ],
       "releasesUrl": "https://api.github.com/repos/termux/termux-app/releases{/id}",
-      "updatedAt": "2026-12-13T16:01:20Z",
+      "updatedAt": "2026-12-14T17:29:59Z",
       "createdAt": "2015-10-23T09:42:46Z",
       "pushedAt": "2026-12-11T13:05:10Z",
-      "downloadCount": 11860150,
+      "downloadCount": 11881742,
       "openIssuesCount": 662,
       "archived": false,
       "latestReleaseDate": "2025-05-22T22:47:26Z",
-      "releaseRecency": 569,
-      "releaseRecencyText": "Released 569 days ago"
+      "releaseRecency": 570,
+      "releaseRecencyText": "Released 570 days ago"
     },
     {
       "id": 1289958986,
@@ -47,8 +47,8 @@
       "description": "A fast, GPU-accelerated cross-platform terminal, SSH workspace, and native home for AI CLI workflows, written in Rust.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kuddev/pebrel",
-      "stargazersCount": 4115,
-      "forksCount": 236,
+      "stargazersCount": 4119,
+      "forksCount": 237,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -73,13 +73,13 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Kuddev/pebrel/releases{/id}",
-      "updatedAt": "2026-12-13T10:58:30Z",
+      "updatedAt": "2026-12-14T13:24:19Z",
       "createdAt": "2026-07-05T12:17:36Z",
-      "pushedAt": "2026-12-13T15:16:03Z",
-      "downloadCount": 83389,
-      "openIssuesCount": 176,
+      "pushedAt": "2026-12-14T17:19:40Z",
+      "downloadCount": 84452,
+      "openIssuesCount": 167,
       "archived": false,
-      "latestReleaseDate": "2026-12-13T14:20:47Z",
+      "latestReleaseDate": "2026-12-14T08:03:58Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -94,8 +94,8 @@
       "description": "Turn your Android device into a powerful game streaming terminal! Gawr! ✨",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/qiin2333/moonlight-vplus",
-      "stargazersCount": 5138,
-      "forksCount": 153,
+      "stargazersCount": 5154,
+      "forksCount": 155,
       "language": "Kotlin",
       "topics": [
         "cloudgaming",
@@ -104,15 +104,15 @@
         "sunshine"
       ],
       "releasesUrl": "https://api.github.com/repos/qiin2333/moonlight-vplus/releases{/id}",
-      "updatedAt": "2026-12-13T15:15:48Z",
+      "updatedAt": "2026-12-14T13:53:38Z",
       "createdAt": "2023-04-25T03:14:39Z",
-      "pushedAt": "2026-12-13T16:03:05Z",
-      "downloadCount": 439944,
-      "openIssuesCount": 118,
+      "pushedAt": "2026-12-14T17:26:37Z",
+      "downloadCount": 441965,
+      "openIssuesCount": 120,
       "archived": false,
-      "latestReleaseDate": "2026-12-11T09:16:33Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "latestReleaseDate": "2026-12-14T06:41:32Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 32483164,
@@ -146,13 +146,47 @@
       "releasesUrl": "https://api.github.com/repos/clangen/musikcube/releases{/id}",
       "updatedAt": "2026-12-12T18:21:20Z",
       "createdAt": "2015-03-18T20:41:57Z",
-      "pushedAt": "2026-12-13T07:15:41Z",
-      "downloadCount": 153759,
+      "pushedAt": "2026-12-13T19:36:40Z",
+      "downloadCount": 153932,
       "openIssuesCount": 114,
       "archived": false,
       "latestReleaseDate": "2025-09-21T07:16:59Z",
-      "releaseRecency": 448,
-      "releaseRecencyText": "Released 448 days ago"
+      "releaseRecency": 449,
+      "releaseRecencyText": "Released 449 days ago"
+    },
+    {
+      "id": 880108124,
+      "name": "PuppyGit",
+      "fullName": "catpuppyapp/PuppyGit",
+      "owner": {
+        "login": "catpuppyapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/186668786?v=4"
+      },
+      "description": "An android git client",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/catpuppyapp/PuppyGit",
+      "stargazersCount": 940,
+      "forksCount": 164,
+      "language": "Kotlin",
+      "topics": [
+        "android-git-client",
+        "android-obsidian-git",
+        "git-client",
+        "git-gui",
+        "markor-sync",
+        "obsidian",
+        "obsidian-sync"
+      ],
+      "releasesUrl": "https://api.github.com/repos/catpuppyapp/PuppyGit/releases{/id}",
+      "updatedAt": "2026-12-13T15:50:42Z",
+      "createdAt": "2024-10-29T06:02:22Z",
+      "pushedAt": "2026-12-10T00:01:03Z",
+      "downloadCount": 19768,
+      "openIssuesCount": 17,
+      "archived": false,
+      "latestReleaseDate": "2026-12-10T00:01:04Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 812362660,
@@ -165,8 +199,8 @@
       "description": "Mobile Git client for syncing a repository between remote and a local directory",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ViscousPot/GitSync",
-      "stargazersCount": 2601,
-      "forksCount": 218,
+      "stargazersCount": 2606,
+      "forksCount": 217,
       "language": "Dart",
       "topics": [
         "git",
@@ -175,15 +209,15 @@
         "sync"
       ],
       "releasesUrl": "https://api.github.com/repos/ViscousPot/GitSync/releases{/id}",
-      "updatedAt": "2026-12-13T04:08:20Z",
+      "updatedAt": "2026-12-14T13:20:20Z",
       "createdAt": "2024-06-08T17:10:16Z",
       "pushedAt": "2026-11-20T20:39:53Z",
-      "downloadCount": 20901,
+      "downloadCount": 20938,
       "openIssuesCount": 216,
       "archived": false,
       "latestReleaseDate": "2026-11-18T02:21:21Z",
-      "releaseRecency": 25,
-      "releaseRecencyText": "Released 25 days ago"
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago"
     },
     {
       "id": 1191052193,
@@ -196,8 +230,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "stargazersCount": 8413,
-      "forksCount": 1151,
+      "stargazersCount": 8981,
+      "forksCount": 1196,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -222,15 +256,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/PurpleDoubleD/locally-uncensored/releases{/id}",
-      "updatedAt": "2026-12-13T16:07:31Z",
+      "updatedAt": "2026-12-14T17:26:09Z",
       "createdAt": "2026-03-24T21:52:47Z",
-      "pushedAt": "2026-12-13T13:04:21Z",
-      "downloadCount": 1371483,
-      "openIssuesCount": 48,
+      "pushedAt": "2026-12-14T17:22:07Z",
+      "downloadCount": 1393869,
+      "openIssuesCount": 56,
       "archived": false,
       "latestReleaseDate": "2026-12-08T18:47:19Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago"
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago"
     },
     {
       "id": 741230168,
@@ -244,19 +278,19 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/charmbracelet/freeze",
       "stargazersCount": 4939,
-      "forksCount": 113,
+      "forksCount": 114,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/charmbracelet/freeze/releases{/id}",
-      "updatedAt": "2026-12-13T12:00:57Z",
+      "updatedAt": "2026-12-14T00:10:56Z",
       "createdAt": "2024-01-10T00:51:47Z",
       "pushedAt": "2026-09-16T14:00:08Z",
-      "downloadCount": 99676,
+      "downloadCount": 100496,
       "openIssuesCount": 81,
       "archived": false,
       "latestReleaseDate": "2025-04-01T23:42:28Z",
-      "releaseRecency": 620,
-      "releaseRecencyText": "Released 620 days ago"
+      "releaseRecency": 621,
+      "releaseRecencyText": "Released 621 days ago"
     },
     {
       "id": 618514446,
@@ -270,7 +304,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gptme/gptme",
       "stargazersCount": 4510,
-      "forksCount": 509,
+      "forksCount": 510,
       "language": "Python",
       "topics": [
         "agent",
@@ -295,15 +329,15 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/gptme/gptme/releases{/id}",
-      "updatedAt": "2026-12-12T01:53:29Z",
+      "updatedAt": "2026-12-14T06:27:30Z",
       "createdAt": "2023-03-24T16:25:01Z",
-      "pushedAt": "2026-12-13T15:25:20Z",
-      "downloadCount": 14187,
-      "openIssuesCount": 190,
+      "pushedAt": "2026-12-14T16:49:53Z",
+      "downloadCount": 14291,
+      "openIssuesCount": 177,
       "archived": false,
       "latestReleaseDate": "2026-12-02T14:01:08Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
     },
     {
       "id": 656839452,
@@ -324,12 +358,12 @@
       "updatedAt": "2026-12-12T21:51:30Z",
       "createdAt": "2023-06-21T18:45:38Z",
       "pushedAt": "2026-11-09T12:53:15Z",
-      "downloadCount": 27303,
+      "downloadCount": 27405,
       "openIssuesCount": 31,
       "archived": false,
       "latestReleaseDate": "2026-08-20T12:29:01Z",
-      "releaseRecency": 115,
-      "releaseRecencyText": "Released 115 days ago"
+      "releaseRecency": 116,
+      "releaseRecencyText": "Released 116 days ago"
     }
   ]
 }
