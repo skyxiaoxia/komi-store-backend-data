@@ -1,7 +1,7 @@
 {
   "category": "topics/networking",
   "platform": "android",
-  "lastUpdated": "2026-12-24T08:27:15.112403Z",
+  "lastUpdated": "2026-12-25T08:43:09.584102Z",
   "totalCount": 14,
   "repositories": [
     {
@@ -15,8 +15,8 @@
       "description": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/celzero/rethink-app",
-      "stargazersCount": 6176,
-      "forksCount": 414,
+      "stargazersCount": 6182,
+      "forksCount": 415,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -37,15 +37,15 @@
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/celzero/rethink-app/releases{/id}",
-      "updatedAt": "2026-12-24T07:46:05Z",
+      "updatedAt": "2026-12-25T07:53:15Z",
       "createdAt": "2020-06-08T13:41:18Z",
-      "pushedAt": "2026-12-23T18:27:34Z",
-      "downloadCount": 322759,
-      "openIssuesCount": 709,
+      "pushedAt": "2026-12-24T18:01:15Z",
+      "downloadCount": 326670,
+      "openIssuesCount": 697,
       "archived": false,
-      "latestReleaseDate": "2026-10-13T20:51:16Z",
-      "releaseRecency": 71,
-      "releaseRecencyText": "Released 71 days ago"
+      "latestReleaseDate": "2026-12-24T21:09:36Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 678716433,
@@ -58,8 +58,8 @@
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/concord-net/FlClash",
-      "stargazersCount": 72762,
-      "forksCount": 4858,
+      "stargazersCount": 73029,
+      "forksCount": 4876,
       "language": "Dart",
       "topics": [
         "clash",
@@ -73,15 +73,15 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/concord-net/FlClash/releases{/id}",
-      "updatedAt": "2026-12-24T08:54:57Z",
+      "updatedAt": "2026-12-25T09:10:48Z",
       "createdAt": "2023-08-15T07:47:22Z",
       "pushedAt": "2026-12-23T07:27:31Z",
-      "downloadCount": 22406894,
-      "openIssuesCount": 185,
+      "downloadCount": 22509577,
+      "openIssuesCount": 199,
       "archived": false,
       "latestReleaseDate": "2026-12-20T19:27:15Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago"
     },
     {
       "id": 643504282,
@@ -94,8 +94,8 @@
       "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/hiddify/hiddify-app",
-      "stargazersCount": 35363,
-      "forksCount": 3373,
+      "stargazersCount": 35401,
+      "forksCount": 3376,
       "language": "Dart",
       "topics": [
         "clash",
@@ -118,15 +118,15 @@
         "xray"
       ],
       "releasesUrl": "https://api.github.com/repos/hiddify/hiddify-app/releases{/id}",
-      "updatedAt": "2026-12-24T08:51:05Z",
+      "updatedAt": "2026-12-25T09:03:30Z",
       "createdAt": "2023-05-21T11:30:14Z",
-      "pushedAt": "2026-12-24T07:42:17Z",
-      "downloadCount": 25558194,
+      "pushedAt": "2026-12-24T21:19:39Z",
+      "downloadCount": 25586451,
       "openIssuesCount": 57,
       "archived": false,
       "latestReleaseDate": "2026-11-19T07:44:59Z",
-      "releaseRecency": 35,
-      "releaseRecencyText": "Released 35 days ago"
+      "releaseRecency": 36,
+      "releaseRecencyText": "Released 36 days ago"
     },
     {
       "id": 71009741,
@@ -140,19 +140,19 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/JZ-Darkal/AndroidHttpCapture",
       "stargazersCount": 4609,
-      "forksCount": 856,
+      "forksCount": 855,
       "language": "Java",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/JZ-Darkal/AndroidHttpCapture/releases{/id}",
       "updatedAt": "2026-12-24T03:48:34Z",
       "createdAt": "2016-10-15T19:48:00Z",
       "pushedAt": "2026-05-07T15:24:24Z",
-      "downloadCount": 11147,
+      "downloadCount": 11156,
       "openIssuesCount": 42,
       "archived": false,
       "latestReleaseDate": "2017-06-02T07:19:36Z",
-      "releaseRecency": 3492,
-      "releaseRecencyText": "Released 3492 days ago"
+      "releaseRecency": 3493,
+      "releaseRecencyText": "Released 3493 days ago"
     },
     {
       "id": 5057173,
@@ -165,8 +165,8 @@
       "description": "AdAway is a free and open source ad blocker for Android. ",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/AdAway/AdAway",
-      "stargazersCount": 9769,
-      "forksCount": 743,
+      "stargazersCount": 9771,
+      "forksCount": 741,
       "language": "C",
       "topics": [
         "ad-blocker",
@@ -176,15 +176,15 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/AdAway/AdAway/releases{/id}",
-      "updatedAt": "2026-12-24T05:27:58Z",
+      "updatedAt": "2026-12-25T07:42:53Z",
       "createdAt": "2012-07-15T15:34:47Z",
       "pushedAt": "2026-11-11T10:34:54Z",
-      "downloadCount": 2765030,
+      "downloadCount": 2765939,
       "openIssuesCount": 678,
       "archived": false,
       "latestReleaseDate": "2024-10-27T14:19:54Z",
-      "releaseRecency": 787,
-      "releaseRecencyText": "Released 787 days ago"
+      "releaseRecency": 788,
+      "releaseRecencyText": "Released 788 days ago"
     },
     {
       "id": 1217102150,
@@ -223,12 +223,12 @@
       "updatedAt": "2026-12-23T07:11:07Z",
       "createdAt": "2026-04-21T14:46:31Z",
       "pushedAt": "2026-10-12T18:35:32Z",
-      "downloadCount": 3659400,
+      "downloadCount": 3659672,
       "openIssuesCount": 184,
       "archived": false,
       "latestReleaseDate": "2026-10-12T18:33:58Z",
-      "releaseRecency": 72,
-      "releaseRecencyText": "Released 72 days ago"
+      "releaseRecency": 73,
+      "releaseRecencyText": "Released 73 days ago"
     },
     {
       "id": 714929749,
@@ -241,18 +241,18 @@
       "description": "Simple & Powerful proxy utility, Support routing rules for clash/sing-box",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/KaringX/karing",
-      "stargazersCount": 16774,
-      "forksCount": 1398,
+      "stargazersCount": 16799,
+      "forksCount": 1400,
       "language": "Dart",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/KaringX/karing/releases{/id}",
-      "updatedAt": "2026-12-24T08:25:14Z",
+      "updatedAt": "2026-12-25T09:01:12Z",
       "createdAt": "2023-11-06T06:16:18Z",
-      "pushedAt": "2026-12-24T03:40:07Z",
-      "downloadCount": 8721377,
-      "openIssuesCount": 81,
+      "pushedAt": "2026-12-25T03:17:42Z",
+      "downloadCount": 8878034,
+      "openIssuesCount": 80,
       "archived": false,
-      "latestReleaseDate": "2026-12-24T03:40:08Z",
+      "latestReleaseDate": "2026-12-24T10:20:18Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today"
     },
@@ -267,8 +267,8 @@
       "description": "Open source free capture HTTP(S) traffic  software ProxyPin, supporting full platform systems",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wanghongenpin/proxypin",
-      "stargazersCount": 14719,
-      "forksCount": 1332,
+      "stargazersCount": 14726,
+      "forksCount": 1331,
       "language": "Dart",
       "topics": [
         "capture-traffic",
@@ -279,15 +279,15 @@
         "zhuabao"
       ],
       "releasesUrl": "https://api.github.com/repos/wanghongenpin/proxypin/releases{/id}",
-      "updatedAt": "2026-12-24T08:42:17Z",
+      "updatedAt": "2026-12-25T08:10:27Z",
       "createdAt": "2023-06-05T11:16:00Z",
       "pushedAt": "2026-12-23T08:53:05Z",
-      "downloadCount": 267272,
-      "openIssuesCount": 73,
+      "downloadCount": 268041,
+      "openIssuesCount": 74,
       "archived": false,
       "latestReleaseDate": "2026-12-12T19:30:06Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
     },
     {
       "id": 257841809,
@@ -300,20 +300,20 @@
       "description": "Cromite a Bromite fork with ad blocking and privacy enhancements; take back your browser!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/uazo/cromite",
-      "stargazersCount": 8660,
-      "forksCount": 348,
+      "stargazersCount": 8664,
+      "forksCount": 349,
       "language": "C++",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/uazo/cromite/releases{/id}",
-      "updatedAt": "2026-12-24T08:22:42Z",
+      "updatedAt": "2026-12-25T09:02:02Z",
       "createdAt": "2020-04-22T08:38:25Z",
       "pushedAt": "2026-12-23T09:30:40Z",
-      "downloadCount": 4237605,
+      "downloadCount": 4242380,
       "openIssuesCount": 616,
       "archived": false,
       "latestReleaseDate": "2026-09-15T11:51:14Z",
-      "releaseRecency": 99,
-      "releaseRecencyText": "Released 99 days ago"
+      "releaseRecency": 100,
+      "releaseRecencyText": "Released 100 days ago"
     },
     {
       "id": 509091576,
@@ -326,20 +326,20 @@
       "description": "The universal proxy platform",
       "defaultBranch": "testing",
       "htmlUrl": "https://github.com/SagerNet/sing-box",
-      "stargazersCount": 41254,
-      "forksCount": 5149,
+      "stargazersCount": 41288,
+      "forksCount": 5145,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/SagerNet/sing-box/releases{/id}",
-      "updatedAt": "2026-12-24T08:51:29Z",
+      "updatedAt": "2026-12-25T08:46:13Z",
       "createdAt": "2022-06-30T13:27:22Z",
-      "pushedAt": "2026-12-24T08:38:07Z",
-      "downloadCount": 34092211,
-      "openIssuesCount": 405,
+      "pushedAt": "2026-12-24T11:45:54Z",
+      "downloadCount": 34238484,
+      "openIssuesCount": 404,
       "archived": false,
       "latestReleaseDate": "2026-12-23T10:07:38Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 216103835,
@@ -352,8 +352,8 @@
       "description": "A web client for its own Xray-based core with global transparent proxy on Linux, Windows and macOS.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/v2rayA/v2rayA",
-      "stargazersCount": 16000,
-      "forksCount": 1624,
+      "stargazersCount": 16004,
+      "forksCount": 1626,
       "language": "Go",
       "topics": [
         "gfw",
@@ -368,15 +368,15 @@
         "xray"
       ],
       "releasesUrl": "https://api.github.com/repos/v2rayA/v2rayA/releases{/id}",
-      "updatedAt": "2026-12-24T08:25:40Z",
+      "updatedAt": "2026-12-25T09:01:59Z",
       "createdAt": "2019-10-18T20:42:06Z",
       "pushedAt": "2026-12-23T11:28:57Z",
-      "downloadCount": 1806748,
+      "downloadCount": 1807737,
       "openIssuesCount": 19,
       "archived": false,
       "latestReleaseDate": "2026-12-17T12:18:11Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
       "id": 3784017,
@@ -389,7 +389,7 @@
       "description": "A high-performance web server and reverse proxy, 100% compatible with nginx.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/alibaba/tengine",
-      "stargazersCount": 13474,
+      "stargazersCount": 13475,
       "forksCount": 2504,
       "language": "C",
       "topics": [
@@ -410,15 +410,15 @@
         "web-server"
       ],
       "releasesUrl": "https://api.github.com/repos/alibaba/tengine/releases{/id}",
-      "updatedAt": "2026-12-24T05:38:39Z",
+      "updatedAt": "2026-12-25T05:58:03Z",
       "createdAt": "2012-03-21T06:34:37Z",
-      "pushedAt": "2026-12-21T13:35:53Z",
-      "downloadCount": 15271,
-      "openIssuesCount": 492,
+      "pushedAt": "2026-12-24T14:24:42Z",
+      "downloadCount": 15333,
+      "openIssuesCount": 489,
       "archived": false,
       "latestReleaseDate": "2026-12-12T07:54:58Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago"
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
     },
     {
       "id": 130578889,
@@ -431,7 +431,7 @@
       "description": "A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/pymumu/smartdns",
-      "stargazersCount": 11552,
+      "stargazersCount": 11550,
       "forksCount": 1256,
       "language": "C",
       "topics": [
@@ -453,15 +453,15 @@
         "stubby"
       ],
       "releasesUrl": "https://api.github.com/repos/pymumu/smartdns/releases{/id}",
-      "updatedAt": "2026-12-24T07:40:55Z",
+      "updatedAt": "2026-12-25T08:26:16Z",
       "createdAt": "2018-04-22T15:09:47Z",
-      "pushedAt": "2026-12-24T02:52:15Z",
-      "downloadCount": 615297,
-      "openIssuesCount": 357,
+      "pushedAt": "2026-12-25T08:01:22Z",
+      "downloadCount": 616462,
+      "openIssuesCount": 358,
       "archived": false,
       "latestReleaseDate": "2026-11-20T01:46:31Z",
-      "releaseRecency": 34,
-      "releaseRecencyText": "Released 34 days ago"
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago"
     },
     {
       "id": 466781739,
@@ -474,20 +474,20 @@
       "description": "A simple powerful OpenWrt LuCI proxy application.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
-      "stargazersCount": 3903,
-      "forksCount": 772,
+      "stargazersCount": 3909,
+      "forksCount": 775,
       "language": "Lua",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Openwrt-Passwall/openwrt-passwall2/releases{/id}",
-      "updatedAt": "2026-12-24T07:33:53Z",
+      "updatedAt": "2026-12-25T09:03:25Z",
       "createdAt": "2022-03-06T15:46:22Z",
-      "pushedAt": "2026-12-24T02:18:59Z",
-      "downloadCount": 688837,
+      "pushedAt": "2026-12-25T08:09:30Z",
+      "downloadCount": 690170,
       "openIssuesCount": 18,
       "archived": false,
       "latestReleaseDate": "2026-12-01T15:12:33Z",
-      "releaseRecency": 22,
-      "releaseRecencyText": "Released 22 days ago"
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago"
     }
   ]
 }
