@@ -1,8 +1,8 @@
 {
   "category": "topics/privacy",
   "platform": "linux",
-  "lastUpdated": "2026-12-29T09:14:06.177094Z",
-  "totalCount": 68,
+  "lastUpdated": "2026-12-30T09:04:34.614884Z",
+  "totalCount": 69,
   "repositories": [
     {
       "id": 1341997485,
@@ -15,8 +15,8 @@
       "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Mahmud0808/TeleDrive",
-      "stargazersCount": 1436,
-      "forksCount": 164,
+      "stargazersCount": 1446,
+      "forksCount": 166,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -34,15 +34,15 @@
         "windows-app"
       ],
       "releasesUrl": "https://api.github.com/repos/Mahmud0808/TeleDrive/releases{/id}",
-      "updatedAt": "2026-12-29T09:28:57Z",
+      "updatedAt": "2026-12-30T04:58:08Z",
       "createdAt": "2026-08-21T16:10:36Z",
-      "pushedAt": "2026-12-29T07:39:44Z",
-      "downloadCount": 48207,
-      "openIssuesCount": 55,
+      "pushedAt": "2026-12-29T14:03:00Z",
+      "downloadCount": 49497,
+      "openIssuesCount": 63,
       "archived": false,
       "latestReleaseDate": "2026-12-15T07:03:20Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago"
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago"
     },
     {
       "id": 632693436,
@@ -56,7 +56,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FriesI23/mhabit",
       "stargazersCount": 1782,
-      "forksCount": 106,
+      "forksCount": 107,
       "language": "Dart",
       "topics": [
         "android",
@@ -81,15 +81,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/FriesI23/mhabit/releases{/id}",
-      "updatedAt": "2026-12-29T07:30:47Z",
+      "updatedAt": "2026-12-29T21:04:47Z",
       "createdAt": "2023-04-26T00:03:15Z",
-      "pushedAt": "2026-12-27T19:02:03Z",
-      "downloadCount": 59025,
+      "pushedAt": "2026-12-30T07:37:04Z",
+      "downloadCount": 59177,
       "openIssuesCount": 106,
       "archived": false,
       "latestReleaseDate": "2026-12-23T01:02:59Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
       "id": 378396257,
@@ -102,8 +102,8 @@
       "description": "A modern, cross-platform OpenPGP tool with a unique dual-engine core: switch freely between the battle-tested GnuPG and a modern, memory-safe Rust rPGP backend. It makes encryption, signing, and key management easier and more trustworthy in everyday privacy workflows.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/saturneric/GpgFrontend",
-      "stargazersCount": 843,
-      "forksCount": 64,
+      "stargazersCount": 845,
+      "forksCount": 65,
       "language": "C++",
       "topics": [
         "cpp",
@@ -120,15 +120,15 @@
         "signature-verification"
       ],
       "releasesUrl": "https://api.github.com/repos/saturneric/GpgFrontend/releases{/id}",
-      "updatedAt": "2026-12-29T06:21:47Z",
+      "updatedAt": "2026-12-29T19:18:10Z",
       "createdAt": "2021-06-19T11:31:35Z",
       "pushedAt": "2026-12-27T20:38:58Z",
-      "downloadCount": 96414,
+      "downloadCount": 96580,
       "openIssuesCount": 10,
       "archived": false,
       "latestReleaseDate": "2026-12-27T20:45:36Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 16446099,
@@ -141,8 +141,8 @@
       "description": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/cryptomator/cryptomator",
-      "stargazersCount": 16795,
-      "forksCount": 1428,
+      "stargazersCount": 16799,
+      "forksCount": 1429,
       "language": "Java",
       "topics": [
         "cloud-storage",
@@ -155,15 +155,15 @@
         "security"
       ],
       "releasesUrl": "https://api.github.com/repos/cryptomator/cryptomator/releases{/id}",
-      "updatedAt": "2026-12-29T07:48:01Z",
+      "updatedAt": "2026-12-30T08:40:18Z",
       "createdAt": "2014-02-02T00:43:47Z",
       "pushedAt": "2026-12-23T10:38:31Z",
-      "downloadCount": 6291367,
-      "openIssuesCount": 268,
+      "downloadCount": 6301467,
+      "openIssuesCount": 267,
       "archived": false,
       "latestReleaseDate": "2026-12-17T11:33:48Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
     },
     {
       "id": 1425063138,
@@ -176,8 +176,8 @@
       "description": "Free and open-source web security testing suite: intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/open-web-security/open-suite",
-      "stargazersCount": 3360,
-      "forksCount": 387,
+      "stargazersCount": 3367,
+      "forksCount": 389,
       "language": "Java",
       "topics": [
         "application-security",
@@ -200,15 +200,15 @@
         "zap"
       ],
       "releasesUrl": "https://api.github.com/repos/open-web-security/open-suite/releases{/id}",
-      "updatedAt": "2026-12-29T08:58:29Z",
+      "updatedAt": "2026-12-30T05:07:17Z",
       "createdAt": "2026-10-19T03:29:08Z",
-      "pushedAt": "2026-12-28T12:15:17Z",
-      "downloadCount": 11591,
-      "openIssuesCount": 1,
+      "pushedAt": "2026-12-29T22:13:57Z",
+      "downloadCount": 12251,
+      "openIssuesCount": 2,
       "archived": false,
-      "latestReleaseDate": "2026-12-27T20:14:31Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-29T22:13:58Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 79162682,
@@ -221,8 +221,8 @@
       "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/laurent22/joplin",
-      "stargazersCount": 57876,
-      "forksCount": 6619,
+      "stargazersCount": 57884,
+      "forksCount": 6622,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -245,15 +245,56 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/laurent22/joplin/releases{/id}",
-      "updatedAt": "2026-12-29T09:18:40Z",
+      "updatedAt": "2026-12-30T09:10:36Z",
       "createdAt": "2017-01-16T21:49:41Z",
-      "pushedAt": "2026-12-29T01:45:18Z",
-      "downloadCount": 18681900,
-      "openIssuesCount": 685,
+      "pushedAt": "2026-12-30T00:29:54Z",
+      "downloadCount": 18697077,
+      "openIssuesCount": 683,
       "archived": false,
       "latestReleaseDate": "2026-12-20T20:51:45Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago"
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
+    },
+    {
+      "id": 1440888502,
+      "name": "airhand",
+      "fullName": "sqlpxc/airhand",
+      "owner": {
+        "login": "sqlpxc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38583139?v=4"
+      },
+      "description": "Low-latency remote desktop in Rust. Connect directly on your LAN or run your own relay. Stream at up to 120 fps over QUIC with end-to-end encryption. Native apps for Windows, macOS, Linux, Android and iOS, plus a web client.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sqlpxc/airhand",
+      "stargazersCount": 2632,
+      "forksCount": 281,
+      "language": "Rust",
+      "topics": [
+        "cross-platform",
+        "end-to-end-encryption",
+        "gpui",
+        "hardware-acceleration",
+        "low-latency",
+        "quic",
+        "remote-access",
+        "remote-control",
+        "remote-desktop",
+        "remote-terminal",
+        "rust",
+        "screen-sharing",
+        "self-hosted",
+        "virtual-display"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sqlpxc/airhand/releases{/id}",
+      "updatedAt": "2026-12-30T09:24:36Z",
+      "createdAt": "2026-10-31T13:33:04Z",
+      "pushedAt": "2026-12-30T09:27:57Z",
+      "downloadCount": 53601,
+      "openIssuesCount": 30,
+      "archived": false,
+      "latestReleaseDate": "2026-12-23T14:14:16Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
     },
     {
       "id": 249139477,
@@ -274,15 +315,15 @@
         "bitcoin-wallet"
       ],
       "releasesUrl": "https://api.github.com/repos/sparrowwallet/sparrow/releases{/id}",
-      "updatedAt": "2026-12-28T13:13:43Z",
+      "updatedAt": "2026-12-30T05:56:57Z",
       "createdAt": "2020-03-22T08:08:06Z",
       "pushedAt": "2026-12-28T12:19:45Z",
-      "downloadCount": 2844038,
+      "downloadCount": 2845906,
       "openIssuesCount": 246,
       "archived": false,
       "latestReleaseDate": "2026-11-25T09:22:16Z",
-      "releaseRecency": 34,
-      "releaseRecencyText": "Released 34 days ago"
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago"
     },
     {
       "id": 768431601,
@@ -295,7 +336,7 @@
       "description": "Materialious is a modern material design frontend for YouTube & Invidious, focused on a clean, privacy-friendly YouTube experience. It supports local video fallback when Invidious fails and is available on Web, Desktop, Android, and Android TV.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Materialious/Materialious",
-      "stargazersCount": 1271,
+      "stargazersCount": 1272,
       "forksCount": 83,
       "language": "TypeScript",
       "topics": [
@@ -320,15 +361,15 @@
         "youtube"
       ],
       "releasesUrl": "https://api.github.com/repos/Materialious/Materialious/releases{/id}",
-      "updatedAt": "2026-12-26T20:00:42Z",
+      "updatedAt": "2026-12-29T22:52:14Z",
       "createdAt": "2024-03-07T04:19:48Z",
-      "pushedAt": "2026-12-27T15:42:36Z",
-      "downloadCount": 528772,
-      "openIssuesCount": 15,
+      "pushedAt": "2026-12-30T09:19:45Z",
+      "downloadCount": 530395,
+      "openIssuesCount": 4,
       "archived": false,
       "latestReleaseDate": "2026-12-27T08:09:14Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 57224308,
@@ -341,8 +382,8 @@
       "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ActivityWatch/activitywatch",
-      "stargazersCount": 20272,
-      "forksCount": 1144,
+      "stargazersCount": 20283,
+      "forksCount": 1143,
       "language": "Python",
       "topics": [
         "activitywatch",
@@ -359,15 +400,15 @@
         "timetracking"
       ],
       "releasesUrl": "https://api.github.com/repos/ActivityWatch/activitywatch/releases{/id}",
-      "updatedAt": "2026-12-29T09:06:54Z",
+      "updatedAt": "2026-12-30T08:23:54Z",
       "createdAt": "2016-04-27T15:26:09Z",
-      "pushedAt": "2026-12-28T21:03:40Z",
-      "downloadCount": 1464218,
-      "openIssuesCount": 130,
+      "pushedAt": "2026-12-30T08:04:22Z",
+      "downloadCount": 1468210,
+      "openIssuesCount": 110,
       "archived": false,
       "latestReleaseDate": "2026-12-26T22:25:41Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 1380117,
@@ -380,8 +421,8 @@
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/getlantern/lantern",
-      "stargazersCount": 17401,
-      "forksCount": 11036,
+      "stargazersCount": 17406,
+      "forksCount": 11035,
       "language": "Dart",
       "topics": [
         "accelerator",
@@ -393,15 +434,15 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/getlantern/lantern/releases{/id}",
-      "updatedAt": "2026-12-29T08:03:24Z",
+      "updatedAt": "2026-12-30T08:59:48Z",
       "createdAt": "2011-02-17T22:12:29Z",
-      "pushedAt": "2026-12-28T19:52:20Z",
-      "downloadCount": 124966527,
-      "openIssuesCount": 32,
+      "pushedAt": "2026-12-30T00:21:03Z",
+      "downloadCount": 124972098,
+      "openIssuesCount": 36,
       "archived": false,
       "latestReleaseDate": "2026-12-17T21:10:11Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
     },
     {
       "id": 48299818,
@@ -414,8 +455,8 @@
       "description": "Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/kopia/kopia",
-      "stargazersCount": 15225,
-      "forksCount": 875,
+      "stargazersCount": 15231,
+      "forksCount": 876,
       "language": "Go",
       "topics": [
         "backup",
@@ -425,15 +466,15 @@
         "google-cloud-storage"
       ],
       "releasesUrl": "https://api.github.com/repos/kopia/kopia/releases{/id}",
-      "updatedAt": "2026-12-29T08:40:01Z",
+      "updatedAt": "2026-12-30T03:02:03Z",
       "createdAt": "2015-12-19T22:47:14Z",
-      "pushedAt": "2026-12-29T01:36:02Z",
-      "downloadCount": 10438350,
-      "openIssuesCount": 1009,
+      "pushedAt": "2026-12-30T00:15:30Z",
+      "downloadCount": 10458765,
+      "openIssuesCount": 1003,
       "archived": false,
       "latestReleaseDate": "2026-06-16T01:27:33Z",
-      "releaseRecency": 196,
-      "releaseRecencyText": "Released 196 days ago"
+      "releaseRecency": 197,
+      "releaseRecencyText": "Released 197 days ago"
     },
     {
       "id": 205326947,
@@ -446,7 +487,7 @@
       "description": "A Privacy-first, Cross-platform Text Expander written in Rust",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/espanso/espanso",
-      "stargazersCount": 15034,
+      "stargazersCount": 15037,
       "forksCount": 526,
       "language": "Rust",
       "topics": [
@@ -460,15 +501,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/espanso/espanso/releases{/id}",
-      "updatedAt": "2026-12-29T07:55:32Z",
+      "updatedAt": "2026-12-30T08:28:00Z",
       "createdAt": "2019-08-30T07:16:58Z",
       "pushedAt": "2026-12-27T12:24:33Z",
-      "downloadCount": 940952,
-      "openIssuesCount": 602,
+      "downloadCount": 942259,
+      "openIssuesCount": 603,
       "archived": false,
       "latestReleaseDate": "2026-09-02T17:17:57Z",
-      "releaseRecency": 117,
-      "releaseRecencyText": "Released 117 days ago"
+      "releaseRecency": 118,
+      "releaseRecencyText": "Released 118 days ago"
     },
     {
       "id": 1004647857,
@@ -481,8 +522,8 @@
       "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OpenWhispr/openwhispr",
-      "stargazersCount": 14354,
-      "forksCount": 1911,
+      "stargazersCount": 14410,
+      "forksCount": 1919,
       "language": "JavaScript",
       "topics": [
         "ai",
@@ -502,15 +543,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenWhispr/openwhispr/releases{/id}",
-      "updatedAt": "2026-12-29T09:26:47Z",
+      "updatedAt": "2026-12-30T09:21:31Z",
       "createdAt": "2025-06-19T00:58:14Z",
-      "pushedAt": "2026-12-28T19:16:57Z",
-      "downloadCount": 11213384,
-      "openIssuesCount": 301,
+      "pushedAt": "2026-12-30T00:48:57Z",
+      "downloadCount": 11284272,
+      "openIssuesCount": 310,
       "archived": false,
       "latestReleaseDate": "2026-12-24T12:35:26Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago"
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago"
     },
     {
       "id": 1076980,
@@ -523,8 +564,8 @@
       "description": "Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, compression, authenticated encryption. Supports 7Z, 7-Zip sfx, ACE, ARJ, Brotli, BZ2, CAB, CHM, CPIO, DEB, GZ, ISO, JAR, LHA/LZH, NSIS, OOo, PAQ/LPAQ, PEA, QUAD, RAR, RPM, split, TAR, Z, ZIP, ZIPX, Zstandard.",
       "defaultBranch": "sources",
       "htmlUrl": "https://github.com/peazip/PeaZip",
-      "stargazersCount": 8376,
-      "forksCount": 438,
+      "stargazersCount": 8386,
+      "forksCount": 439,
       "language": "Pascal",
       "topics": [
         "archiver",
@@ -539,15 +580,15 @@
         "zstandard"
       ],
       "releasesUrl": "https://api.github.com/repos/peazip/PeaZip/releases{/id}",
-      "updatedAt": "2026-12-29T09:09:31Z",
+      "updatedAt": "2026-12-30T07:58:04Z",
       "createdAt": "2010-11-13T08:47:03Z",
       "pushedAt": "2026-12-23T17:03:02Z",
-      "downloadCount": 16934654,
+      "downloadCount": 16944520,
       "openIssuesCount": 17,
       "archived": false,
       "latestReleaseDate": "2026-12-05T08:14:24Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago"
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
     },
     {
       "id": 993148803,
@@ -560,8 +601,8 @@
       "description": "Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/Dpro-at/Girru",
-      "stargazersCount": 3080,
-      "forksCount": 165,
+      "stargazersCount": 3083,
+      "forksCount": 169,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -581,15 +622,15 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/Dpro-at/Girru/releases{/id}",
-      "updatedAt": "2026-12-29T04:06:34Z",
+      "updatedAt": "2026-12-30T08:22:50Z",
       "createdAt": "2025-05-30T09:49:47Z",
-      "pushedAt": "2026-12-29T01:32:01Z",
-      "downloadCount": 2569,
-      "openIssuesCount": 46,
+      "pushedAt": "2026-12-30T01:41:50Z",
+      "downloadCount": 2636,
+      "openIssuesCount": 52,
       "archived": false,
       "latestReleaseDate": "2026-12-21T09:11:18Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago"
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago"
     },
     {
       "id": 55341469,
@@ -602,7 +643,7 @@
       "description": "Open-source, non-custodial, privacy preserving Bitcoin wallet for Windows, Linux, and Mac.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/WalletWasabi/WalletWasabi",
-      "stargazersCount": 2646,
+      "stargazersCount": 2648,
       "forksCount": 589,
       "language": "C#",
       "topics": [
@@ -621,15 +662,15 @@
         "wasabi-wallet"
       ],
       "releasesUrl": "https://api.github.com/repos/WalletWasabi/WalletWasabi/releases{/id}",
-      "updatedAt": "2026-12-28T04:36:45Z",
+      "updatedAt": "2026-12-30T01:23:01Z",
       "createdAt": "2016-04-03T10:38:02Z",
       "pushedAt": "2026-12-22T04:27:05Z",
-      "downloadCount": 9925538,
+      "downloadCount": 9928880,
       "openIssuesCount": 340,
       "archived": false,
       "latestReleaseDate": "2026-10-27T00:34:34Z",
-      "releaseRecency": 63,
-      "releaseRecencyText": "Released 63 days ago"
+      "releaseRecency": 64,
+      "releaseRecencyText": "Released 64 days ago"
     },
     {
       "id": 776190936,
@@ -643,7 +684,7 @@
       "defaultBranch": "trunk",
       "htmlUrl": "https://github.com/danirod/cartero",
       "stargazersCount": 1076,
-      "forksCount": 61,
+      "forksCount": 60,
       "language": "Rust",
       "topics": [
         "adwaita",
@@ -659,12 +700,12 @@
       "updatedAt": "2026-12-27T02:10:27Z",
       "createdAt": "2024-03-22T21:37:46Z",
       "pushedAt": "2026-12-13T09:37:53Z",
-      "downloadCount": 18538,
+      "downloadCount": 18675,
       "openIssuesCount": 34,
       "archived": false,
       "latestReleaseDate": "2026-01-25T18:16:54Z",
-      "releaseRecency": 337,
-      "releaseRecencyText": "Released 337 days ago"
+      "releaseRecency": 338,
+      "releaseRecencyText": "Released 338 days ago"
     },
     {
       "id": 1124960339,
@@ -677,8 +718,8 @@
       "description": "📺 Highly customizable, privacy-focused YouTube client for power users. Also follows Twitch, SoundCloud, PeerTube, podcasts, RSS, and anything yt-dlp can play.",
       "defaultBranch": "development",
       "htmlUrl": "https://github.com/OpenTubeX/OpenTubeX",
-      "stargazersCount": 1007,
-      "forksCount": 62,
+      "stargazersCount": 1023,
+      "forksCount": 64,
       "language": "JavaScript",
       "topics": [
         "ad-free",
@@ -703,15 +744,15 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenTubeX/OpenTubeX/releases{/id}",
-      "updatedAt": "2026-12-29T07:31:51Z",
+      "updatedAt": "2026-12-30T08:18:03Z",
       "createdAt": "2025-12-29T23:15:50Z",
-      "pushedAt": "2026-12-29T09:30:52Z",
-      "downloadCount": 190757,
-      "openIssuesCount": 72,
+      "pushedAt": "2026-12-30T09:23:00Z",
+      "downloadCount": 198208,
+      "openIssuesCount": 70,
       "archived": false,
-      "latestReleaseDate": "2026-12-23T03:20:25Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "latestReleaseDate": "2026-12-29T22:29:49Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 191083066,
@@ -741,12 +782,12 @@
       "updatedAt": "2026-12-11T21:12:24Z",
       "createdAt": "2019-06-10T02:31:56Z",
       "pushedAt": "2026-11-02T03:44:42Z",
-      "downloadCount": 9537,
+      "downloadCount": 9540,
       "openIssuesCount": 2,
       "archived": false,
       "latestReleaseDate": "2026-11-02T03:44:42Z",
-      "releaseRecency": 57,
-      "releaseRecencyText": "Released 57 days ago"
+      "releaseRecency": 58,
+      "releaseRecencyText": "Released 58 days ago"
     },
     {
       "id": 1004328846,
@@ -759,7 +800,7 @@
       "description": "A modern, secure VPN application built with Flutter that provides internet freedom and privacy protection.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/UnboundTechCo/defyxVPN",
-      "stargazersCount": 1037,
+      "stargazersCount": 1043,
       "forksCount": 97,
       "language": "Dart",
       "topics": [
@@ -774,15 +815,15 @@
         "xray"
       ],
       "releasesUrl": "https://api.github.com/repos/UnboundTechCo/defyxVPN/releases{/id}",
-      "updatedAt": "2026-12-29T07:10:18Z",
+      "updatedAt": "2026-12-30T09:03:44Z",
       "createdAt": "2025-06-18T13:07:54Z",
-      "pushedAt": "2026-12-29T09:31:01Z",
-      "downloadCount": 406786,
-      "openIssuesCount": 40,
+      "pushedAt": "2026-12-30T09:27:13Z",
+      "downloadCount": 408313,
+      "openIssuesCount": 37,
       "archived": false,
       "latestReleaseDate": "2026-12-27T05:18:00Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 1227817920,
@@ -795,8 +836,8 @@
       "description": "End-to-end encrypted notes, tasks, files, passwords, journal and bookmarks. Keyed by a 12-word BIP-39 phrase: no email, no password, no account to leak. The full client source for web, desktop and mobile is published, along with the encryption (XChaCha20-Poly1305, HKDF-SHA256, Ed25519) and the threat model, so the privacy claims are falsifiable.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LifetimeLabsHQ/PrivacyNotes.app",
-      "stargazersCount": 843,
-      "forksCount": 61,
+      "stargazersCount": 850,
+      "forksCount": 62,
       "language": "TypeScript",
       "topics": [
         "client-side-encryption",
@@ -821,15 +862,15 @@
         "zero-knowledge-encryption"
       ],
       "releasesUrl": "https://api.github.com/repos/LifetimeLabsHQ/PrivacyNotes.app/releases{/id}",
-      "updatedAt": "2026-12-29T07:58:54Z",
+      "updatedAt": "2026-12-30T04:49:02Z",
       "createdAt": "2026-05-03T07:49:36Z",
-      "pushedAt": "2026-12-28T14:17:17Z",
-      "downloadCount": 24514,
-      "openIssuesCount": 8,
+      "pushedAt": "2026-12-29T16:02:35Z",
+      "downloadCount": 24695,
+      "openIssuesCount": 18,
       "archived": false,
       "latestReleaseDate": "2026-12-27T14:27:34Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 519859998,
@@ -842,7 +883,7 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
       "defaultBranch": "canary",
       "htmlUrl": "https://github.com/toeverything/AFFiNE",
-      "stargazersCount": 83438,
+      "stargazersCount": 83464,
       "forksCount": 6042,
       "language": "TypeScript",
       "topics": [
@@ -866,15 +907,15 @@
         "workspace"
       ],
       "releasesUrl": "https://api.github.com/repos/toeverything/AFFiNE/releases{/id}",
-      "updatedAt": "2026-12-29T09:27:53Z",
+      "updatedAt": "2026-12-30T09:28:26Z",
       "createdAt": "2022-07-31T18:45:21Z",
-      "pushedAt": "2026-12-29T04:56:41Z",
-      "downloadCount": 9045958,
+      "pushedAt": "2026-12-29T23:12:03Z",
+      "downloadCount": 9064187,
       "openIssuesCount": 666,
       "archived": false,
       "latestReleaseDate": "2026-12-26T16:27:54Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago"
     },
     {
       "id": 291438522,
@@ -887,8 +928,8 @@
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/siyuan-note/siyuan",
-      "stargazersCount": 47899,
-      "forksCount": 3196,
+      "stargazersCount": 47905,
+      "forksCount": 3198,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -903,15 +944,15 @@
         "workspace"
       ],
       "releasesUrl": "https://api.github.com/repos/siyuan-note/siyuan/releases{/id}",
-      "updatedAt": "2026-12-29T09:17:50Z",
+      "updatedAt": "2026-12-30T08:07:41Z",
       "createdAt": "2020-08-30T09:21:35Z",
-      "pushedAt": "2026-12-29T09:06:58Z",
-      "downloadCount": 4563642,
-      "openIssuesCount": 5,
+      "pushedAt": "2026-12-30T02:09:20Z",
+      "downloadCount": 4585227,
+      "openIssuesCount": 10,
       "archived": false,
       "latestReleaseDate": "2026-12-24T16:55:38Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago"
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago"
     },
     {
       "id": 266231149,
@@ -924,8 +965,8 @@
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/logseq/logseq",
-      "stargazersCount": 46117,
-      "forksCount": 2945,
+      "stargazersCount": 46103,
+      "forksCount": 2942,
       "language": "Clojure",
       "topics": [
         "clojure",
@@ -941,15 +982,15 @@
         "pkm"
       ],
       "releasesUrl": "https://api.github.com/repos/logseq/logseq/releases{/id}",
-      "updatedAt": "2026-12-29T09:19:19Z",
+      "updatedAt": "2026-12-30T09:10:14Z",
       "createdAt": "2020-05-23T00:06:06Z",
-      "pushedAt": "2026-12-29T09:26:24Z",
-      "downloadCount": 102386846,
-      "openIssuesCount": 942,
+      "pushedAt": "2026-12-30T09:27:41Z",
+      "downloadCount": 102511909,
+      "openIssuesCount": 953,
       "archived": false,
       "latestReleaseDate": "2026-12-04T15:04:03Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago"
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago"
     },
     {
       "id": 908589694,
@@ -962,8 +1003,8 @@
       "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Zackriya-Solutions/meetily",
-      "stargazersCount": 33821,
-      "forksCount": 3741,
+      "stargazersCount": 33858,
+      "forksCount": 3744,
       "language": "Rust",
       "topics": [
         "ai",
@@ -988,15 +1029,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Zackriya-Solutions/meetily/releases{/id}",
-      "updatedAt": "2026-12-29T08:57:23Z",
+      "updatedAt": "2026-12-30T09:24:44Z",
       "createdAt": "2024-12-26T12:52:14Z",
       "pushedAt": "2026-12-25T13:48:38Z",
-      "downloadCount": 975250,
-      "openIssuesCount": 455,
+      "downloadCount": 978546,
+      "openIssuesCount": 456,
       "archived": false,
       "latestReleaseDate": "2026-12-17T15:11:25Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
     },
     {
       "id": 26376490,
@@ -1009,8 +1050,8 @@
       "description": "Disk encryption with strong security based on TrueCrypt",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/veracrypt/VeraCrypt",
-      "stargazersCount": 12508,
-      "forksCount": 1450,
+      "stargazersCount": 12513,
+      "forksCount": 1453,
       "language": "C",
       "topics": [
         "encryption",
@@ -1021,15 +1062,15 @@
         "veracrypt-source"
       ],
       "releasesUrl": "https://api.github.com/repos/veracrypt/VeraCrypt/releases{/id}",
-      "updatedAt": "2026-12-29T09:27:06Z",
+      "updatedAt": "2026-12-30T09:05:37Z",
       "createdAt": "2014-11-08T22:12:36Z",
       "pushedAt": "2026-12-14T00:18:09Z",
-      "downloadCount": 3009757,
-      "openIssuesCount": 551,
+      "downloadCount": 3032214,
+      "openIssuesCount": 555,
       "archived": false,
       "latestReleaseDate": "2026-11-02T15:17:15Z",
-      "releaseRecency": 56,
-      "releaseRecencyText": "Released 56 days ago"
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago"
     },
     {
       "id": 395283401,
@@ -1042,8 +1083,8 @@
       "description": "Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/kubescape/kubescape",
-      "stargazersCount": 12090,
-      "forksCount": 1217,
+      "stargazersCount": 12092,
+      "forksCount": 1220,
       "language": "Go",
       "topics": [
         "best-practice",
@@ -1055,15 +1096,15 @@
         "vulnerability-detection"
       ],
       "releasesUrl": "https://api.github.com/repos/kubescape/kubescape/releases{/id}",
-      "updatedAt": "2026-12-29T01:40:36Z",
+      "updatedAt": "2026-12-30T03:12:35Z",
       "createdAt": "2021-08-12T10:39:29Z",
-      "pushedAt": "2026-12-28T22:39:48Z",
-      "downloadCount": 2304651,
-      "openIssuesCount": 320,
+      "pushedAt": "2026-12-29T14:59:24Z",
+      "downloadCount": 2310838,
+      "openIssuesCount": 352,
       "archived": false,
       "latestReleaseDate": "2026-12-17T14:49:26Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
     },
     {
       "id": 877230294,
@@ -1076,8 +1117,8 @@
       "description": "An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/blinkospace/blinko",
-      "stargazersCount": 11321,
-      "forksCount": 815,
+      "stargazersCount": 11326,
+      "forksCount": 818,
       "language": "TypeScript",
       "topics": [
         "markdown",
@@ -1090,15 +1131,15 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/blinkospace/blinko/releases{/id}",
-      "updatedAt": "2026-12-29T09:21:58Z",
+      "updatedAt": "2026-12-30T07:12:47Z",
       "createdAt": "2024-10-23T10:04:59Z",
       "pushedAt": "2026-12-08T14:05:26Z",
-      "downloadCount": 41783,
-      "openIssuesCount": 471,
+      "downloadCount": 41831,
+      "openIssuesCount": 473,
       "archived": false,
       "latestReleaseDate": "2026-11-05T02:51:35Z",
-      "releaseRecency": 54,
-      "releaseRecencyText": "Released 54 days ago"
+      "releaseRecency": 55,
+      "releaseRecencyText": "Released 55 days ago"
     },
     {
       "id": 1127001921,
@@ -1111,20 +1152,20 @@
       "description": "PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split, and secure your PDF files without ever uploading them to a server.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/PDFCraftTool/pdfcraft",
-      "stargazersCount": 10060,
-      "forksCount": 2169,
+      "stargazersCount": 10067,
+      "forksCount": 2172,
       "language": "TypeScript",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/PDFCraftTool/pdfcraft/releases{/id}",
-      "updatedAt": "2026-12-29T08:27:39Z",
+      "updatedAt": "2026-12-30T08:51:05Z",
       "createdAt": "2026-01-03T01:14:49Z",
       "pushedAt": "2026-12-28T10:49:40Z",
-      "downloadCount": 83058,
-      "openIssuesCount": 128,
+      "downloadCount": 83377,
+      "openIssuesCount": 132,
       "archived": false,
       "latestReleaseDate": "2026-12-23T01:56:39Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
       "id": 45319761,
@@ -1138,19 +1179,19 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/minbrowser/min",
       "stargazersCount": 9307,
-      "forksCount": 886,
+      "forksCount": 885,
       "language": "JavaScript",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/minbrowser/min/releases{/id}",
       "updatedAt": "2026-12-29T03:06:25Z",
       "createdAt": "2015-10-31T21:59:49Z",
       "pushedAt": "2026-12-13T20:34:25Z",
-      "downloadCount": 1619016,
-      "openIssuesCount": 622,
+      "downloadCount": 1622286,
+      "openIssuesCount": 623,
       "archived": false,
       "latestReleaseDate": "2026-11-16T00:14:53Z",
-      "releaseRecency": 43,
-      "releaseRecencyText": "Released 43 days ago"
+      "releaseRecency": 44,
+      "releaseRecencyText": "Released 44 days ago"
     },
     {
       "id": 94779471,
@@ -1177,15 +1218,15 @@
         "openshift"
       ],
       "releasesUrl": "https://api.github.com/repos/aquasecurity/kube-bench/releases{/id}",
-      "updatedAt": "2026-12-28T17:15:09Z",
+      "updatedAt": "2026-12-29T22:22:03Z",
       "createdAt": "2017-06-19T13:27:02Z",
       "pushedAt": "2026-12-14T19:31:31Z",
-      "downloadCount": 6673233,
+      "downloadCount": 6679272,
       "openIssuesCount": 121,
       "archived": false,
       "latestReleaseDate": "2026-11-30T13:22:51Z",
-      "releaseRecency": 28,
-      "releaseRecencyText": "Released 28 days ago"
+      "releaseRecency": 29,
+      "releaseRecencyText": "Released 29 days ago"
     },
     {
       "id": 543516398,
@@ -1198,8 +1239,8 @@
       "description": "A WiFi security auditing software",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/martin-olivier/airgorah",
-      "stargazersCount": 7986,
-      "forksCount": 1181,
+      "stargazersCount": 7994,
+      "forksCount": 1182,
       "language": "Rust",
       "topics": [
         "gui",
@@ -1212,15 +1253,15 @@
         "wireless"
       ],
       "releasesUrl": "https://api.github.com/repos/martin-olivier/airgorah/releases{/id}",
-      "updatedAt": "2026-12-29T09:22:49Z",
+      "updatedAt": "2026-12-30T09:10:52Z",
       "createdAt": "2022-09-30T09:06:45Z",
       "pushedAt": "2026-12-28T19:32:18Z",
-      "downloadCount": 62463,
+      "downloadCount": 62729,
       "openIssuesCount": 19,
       "archived": false,
       "latestReleaseDate": "2026-09-26T21:33:43Z",
-      "releaseRecency": 93,
-      "releaseRecencyText": "Released 93 days ago"
+      "releaseRecency": 94,
+      "releaseRecencyText": "Released 94 days ago"
     },
     {
       "id": 416151847,
@@ -1233,8 +1274,8 @@
       "description": "Cyber Security ALL-IN-ONE Platform",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/yaklang/yakit",
-      "stargazersCount": 7977,
-      "forksCount": 852,
+      "stargazersCount": 7978,
+      "forksCount": 853,
       "language": "TypeScript",
       "topics": [
         "blueteam",
@@ -1250,15 +1291,15 @@
         "security"
       ],
       "releasesUrl": "https://api.github.com/repos/yaklang/yakit/releases{/id}",
-      "updatedAt": "2026-12-29T09:01:19Z",
+      "updatedAt": "2026-12-30T06:11:26Z",
       "createdAt": "2021-10-12T02:15:42Z",
-      "pushedAt": "2026-12-29T08:55:37Z",
-      "downloadCount": 191714,
-      "openIssuesCount": 121,
+      "pushedAt": "2026-12-30T09:25:05Z",
+      "downloadCount": 191857,
+      "openIssuesCount": 119,
       "archived": false,
       "latestReleaseDate": "2026-12-11T11:42:55Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago"
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago"
     },
     {
       "id": 14160461,
@@ -1271,7 +1312,7 @@
       "description": "Open-source and AI-powered cybersecurity tools for offensive security, vulnerability management, and autonomous pentesting. Built by hackers in Latin America, used worldwide.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/infobyte/faraday",
-      "stargazersCount": 7094,
+      "stargazersCount": 7096,
       "forksCount": 1107,
       "language": "Python",
       "topics": [
@@ -1297,15 +1338,15 @@
         "vulnerability-scanners"
       ],
       "releasesUrl": "https://api.github.com/repos/infobyte/faraday/releases{/id}",
-      "updatedAt": "2026-12-28T22:52:32Z",
+      "updatedAt": "2026-12-30T08:57:06Z",
       "createdAt": "2013-11-06T02:07:23Z",
       "pushedAt": "2026-12-16T13:03:36Z",
-      "downloadCount": 25692,
+      "downloadCount": 25701,
       "openIssuesCount": 18,
       "archived": false,
       "latestReleaseDate": "2026-12-15T21:31:32Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago"
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago"
     },
     {
       "id": 119336293,
@@ -1319,7 +1360,7 @@
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/purocean/yn",
       "stargazersCount": 6794,
-      "forksCount": 917,
+      "forksCount": 916,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1344,15 +1385,15 @@
         "vue"
       ],
       "releasesUrl": "https://api.github.com/repos/purocean/yn/releases{/id}",
-      "updatedAt": "2026-12-29T08:49:00Z",
+      "updatedAt": "2026-12-30T01:44:29Z",
       "createdAt": "2018-01-29T05:30:00Z",
-      "pushedAt": "2026-12-23T03:39:46Z",
-      "downloadCount": 614891,
-      "openIssuesCount": 91,
+      "pushedAt": "2026-12-30T01:38:55Z",
+      "downloadCount": 615164,
+      "openIssuesCount": 92,
       "archived": false,
       "latestReleaseDate": "2026-10-17T04:43:07Z",
-      "releaseRecency": 73,
-      "releaseRecencyText": "Released 73 days ago"
+      "releaseRecency": 74,
+      "releaseRecencyText": "Released 74 days ago"
     },
     {
       "id": 1146550474,
@@ -1365,8 +1406,8 @@
       "description": "agent runtime security - zero trust, zero setup, zero latency agent sandboxing",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/nolabs-ai/nono",
-      "stargazersCount": 5649,
-      "forksCount": 381,
+      "stargazersCount": 5660,
+      "forksCount": 382,
       "language": "Rust",
       "topics": [
         "agent-runtime-security",
@@ -1385,15 +1426,15 @@
         "zero-trust"
       ],
       "releasesUrl": "https://api.github.com/repos/nolabs-ai/nono/releases{/id}",
-      "updatedAt": "2026-12-29T07:19:33Z",
+      "updatedAt": "2026-12-30T09:20:48Z",
       "createdAt": "2026-01-31T09:25:45Z",
       "pushedAt": "2026-12-28T14:34:50Z",
-      "downloadCount": 515924,
-      "openIssuesCount": 377,
+      "downloadCount": 520059,
+      "openIssuesCount": 379,
       "archived": false,
       "latestReleaseDate": "2026-12-16T12:47:53Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago"
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago"
     },
     {
       "id": 8411137,
@@ -1406,8 +1447,8 @@
       "description": "Privacy enhanced BitTorrent client with P2P content discovery",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Tribler/tribler",
-      "stargazersCount": 5375,
-      "forksCount": 479,
+      "stargazersCount": 5376,
+      "forksCount": 480,
       "language": "Python",
       "topics": [
         "bittorrent",
@@ -1421,15 +1462,15 @@
         "torrent-client"
       ],
       "releasesUrl": "https://api.github.com/repos/Tribler/tribler/releases{/id}",
-      "updatedAt": "2026-12-26T15:09:43Z",
+      "updatedAt": "2026-12-30T02:08:16Z",
       "createdAt": "2013-02-25T14:51:58Z",
       "pushedAt": "2026-12-15T10:30:35Z",
-      "downloadCount": 3290655,
-      "openIssuesCount": 61,
+      "downloadCount": 3291880,
+      "openIssuesCount": 63,
       "archived": false,
       "latestReleaseDate": "2026-06-18T09:19:22Z",
-      "releaseRecency": 194,
-      "releaseRecencyText": "Released 194 days ago"
+      "releaseRecency": 195,
+      "releaseRecencyText": "Released 195 days ago"
     },
     {
       "id": 1026983526,
@@ -1456,15 +1497,15 @@
         "rust"
       ],
       "releasesUrl": "https://api.github.com/repos/iDescriptor/iDescriptor/releases{/id}",
-      "updatedAt": "2026-12-29T08:33:43Z",
+      "updatedAt": "2026-12-30T08:57:42Z",
       "createdAt": "2025-07-27T03:59:37Z",
       "pushedAt": "2026-12-20T14:32:57Z",
-      "downloadCount": 100929,
+      "downloadCount": 101141,
       "openIssuesCount": 168,
       "archived": false,
       "latestReleaseDate": "2026-08-21T00:20:35Z",
-      "releaseRecency": 130,
-      "releaseRecencyText": "Released 130 days ago"
+      "releaseRecency": 131,
+      "releaseRecencyText": "Released 131 days ago"
     },
     {
       "id": 123909654,
@@ -1478,7 +1519,7 @@
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/rotki/rotki",
       "stargazersCount": 4121,
-      "forksCount": 799,
+      "forksCount": 798,
       "language": "Python",
       "topics": [
         "accounting",
@@ -1499,13 +1540,13 @@
       "releasesUrl": "https://api.github.com/repos/rotki/rotki/releases{/id}",
       "updatedAt": "2026-12-28T20:48:33Z",
       "createdAt": "2018-03-05T11:26:09Z",
-      "pushedAt": "2026-12-29T08:42:33Z",
-      "downloadCount": 508276,
-      "openIssuesCount": 319,
+      "pushedAt": "2026-12-30T09:18:38Z",
+      "downloadCount": 508519,
+      "openIssuesCount": 320,
       "archived": false,
       "latestReleaseDate": "2026-11-11T16:49:26Z",
-      "releaseRecency": 47,
-      "releaseRecencyText": "Released 47 days ago"
+      "releaseRecency": 48,
+      "releaseRecencyText": "Released 48 days ago"
     },
     {
       "id": 213749542,
@@ -1518,7 +1559,7 @@
       "description": "A simple, secure and modern file encryption tool (and Rust library) with small explicit keys, no config options, and UNIX-style composability.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/str4d/rage",
-      "stargazersCount": 3837,
+      "stargazersCount": 3840,
       "forksCount": 176,
       "language": "Rust",
       "topics": [
@@ -1535,15 +1576,15 @@
         "zero-configuration"
       ],
       "releasesUrl": "https://api.github.com/repos/str4d/rage/releases{/id}",
-      "updatedAt": "2026-12-29T00:32:40Z",
+      "updatedAt": "2026-12-30T08:22:52Z",
       "createdAt": "2019-10-08T20:40:49Z",
       "pushedAt": "2026-12-02T23:28:52Z",
-      "downloadCount": 549985,
+      "downloadCount": 550345,
       "openIssuesCount": 69,
       "archived": false,
       "latestReleaseDate": "2026-12-01T18:56:05Z",
-      "releaseRecency": 27,
-      "releaseRecencyText": "Released 27 days ago"
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago"
     },
     {
       "id": 188247623,
@@ -1556,7 +1597,7 @@
       "description": "Container Image Linter for Security, Helping build the Best-Practice Docker Image, Easy to start",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/goodwithtech/dockle",
-      "stargazersCount": 3309,
+      "stargazersCount": 3310,
       "forksCount": 172,
       "language": "Go",
       "topics": [
@@ -1572,15 +1613,15 @@
         "vulnerability"
       ],
       "releasesUrl": "https://api.github.com/repos/goodwithtech/dockle/releases{/id}",
-      "updatedAt": "2026-12-25T08:00:17Z",
+      "updatedAt": "2026-12-30T06:57:13Z",
       "createdAt": "2019-05-23T14:14:05Z",
       "pushedAt": "2026-12-01T08:49:25Z",
-      "downloadCount": 4286647,
+      "downloadCount": 4291185,
       "openIssuesCount": 50,
       "archived": false,
       "latestReleaseDate": "2025-01-06T06:08:16Z",
-      "releaseRecency": 722,
-      "releaseRecencyText": "Released 722 days ago"
+      "releaseRecency": 723,
+      "releaseRecencyText": "Released 723 days ago"
     },
     {
       "id": 542197924,
@@ -1593,7 +1634,7 @@
       "description": "Code security scanning tool (SAST) to discover, filter and prioritize security and privacy risks.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Bearer/bearer",
-      "stargazersCount": 2823,
+      "stargazersCount": 2824,
       "forksCount": 160,
       "language": "Go",
       "topics": [
@@ -1618,15 +1659,15 @@
         "vulnerability"
       ],
       "releasesUrl": "https://api.github.com/repos/Bearer/bearer/releases{/id}",
-      "updatedAt": "2026-12-29T02:46:36Z",
+      "updatedAt": "2026-12-29T11:01:30Z",
       "createdAt": "2022-09-27T17:02:45Z",
       "pushedAt": "2026-12-28T02:32:07Z",
-      "downloadCount": 8923939,
+      "downloadCount": 8944386,
       "openIssuesCount": 28,
       "archived": false,
       "latestReleaseDate": "2026-10-28T14:31:00Z",
-      "releaseRecency": 61,
-      "releaseRecencyText": "Released 61 days ago"
+      "releaseRecency": 62,
+      "releaseRecencyText": "Released 62 days ago"
     },
     {
       "id": 539497279,
@@ -1639,20 +1680,20 @@
       "description": "Privacy-focused browser for Linux, macOS and Windows. Made in collaboration between @torproject and @mullvad",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mullvad/mullvad-browser",
-      "stargazersCount": 2740,
+      "stargazersCount": 2746,
       "forksCount": 79,
       "language": "Shell",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/mullvad/mullvad-browser/releases{/id}",
-      "updatedAt": "2026-12-29T08:41:54Z",
+      "updatedAt": "2026-12-30T09:04:53Z",
       "createdAt": "2022-09-21T13:16:25Z",
       "pushedAt": "2026-12-16T18:06:06Z",
-      "downloadCount": 935195,
+      "downloadCount": 936278,
       "openIssuesCount": 184,
       "archived": false,
       "latestReleaseDate": "2026-12-08T12:35:58Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago"
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago"
     },
     {
       "id": 854084975,
@@ -1665,7 +1706,7 @@
       "description": "Advanced Privacy Browser Core with Unified Fingerprint Defense: Cloudflare, Akamai, Kasada, Shape, DataDome, PerimeterX, hCaptcha, FunCaptcha, Imperva, reCAPTCHA, ThreatMetrix, Adscore",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/botswin/BotBrowser",
-      "stargazersCount": 2696,
+      "stargazersCount": 2697,
       "forksCount": 288,
       "language": "TypeScript",
       "topics": [
@@ -1687,15 +1728,15 @@
         "webdriver"
       ],
       "releasesUrl": "https://api.github.com/repos/botswin/BotBrowser/releases{/id}",
-      "updatedAt": "2026-12-29T03:28:30Z",
+      "updatedAt": "2026-12-30T05:20:05Z",
       "createdAt": "2024-09-08T11:24:03Z",
       "pushedAt": "2026-12-28T15:58:59Z",
-      "downloadCount": 42205,
+      "downloadCount": 42333,
       "openIssuesCount": 3,
       "archived": false,
       "latestReleaseDate": "2026-12-28T15:59:00Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 271984275,
@@ -1736,13 +1777,13 @@
       "releasesUrl": "https://api.github.com/repos/wabarc/wayback/releases{/id}",
       "updatedAt": "2026-12-28T22:31:43Z",
       "createdAt": "2020-06-13T10:08:05Z",
-      "pushedAt": "2026-12-24T04:48:56Z",
-      "downloadCount": 107900,
-      "openIssuesCount": 65,
+      "pushedAt": "2026-12-30T06:47:11Z",
+      "downloadCount": 107919,
+      "openIssuesCount": 66,
       "archived": false,
       "latestReleaseDate": "2026-07-05T08:25:09Z",
-      "releaseRecency": 177,
-      "releaseRecencyText": "Released 177 days ago"
+      "releaseRecency": 178,
+      "releaseRecencyText": "Released 178 days ago"
     },
     {
       "id": 353886295,
@@ -1755,8 +1796,8 @@
       "description": "WeekToDo is a Free and Open Source Minimalist Weekly Planner and To Do list App focused on privacy.  Available for Windows, Mac, Linux or online.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/manuelernestog/weektodo",
-      "stargazersCount": 2219,
-      "forksCount": 252,
+      "stargazersCount": 2221,
+      "forksCount": 256,
       "language": "TypeScript",
       "topics": [
         "calendar",
@@ -1773,15 +1814,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/manuelernestog/weektodo/releases{/id}",
-      "updatedAt": "2026-12-29T03:04:50Z",
+      "updatedAt": "2026-12-29T10:18:09Z",
       "createdAt": "2021-04-02T02:50:42Z",
       "pushedAt": "2026-12-27T17:16:58Z",
-      "downloadCount": 151998,
-      "openIssuesCount": 0,
+      "downloadCount": 152331,
+      "openIssuesCount": 2,
       "archived": false,
       "latestReleaseDate": "2026-12-28T03:09:28Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 271776886,
@@ -1822,13 +1863,13 @@
       "releasesUrl": "https://api.github.com/repos/tiddly-gittly/TidGi-Desktop/releases{/id}",
       "updatedAt": "2026-12-27T21:46:02Z",
       "createdAt": "2020-06-12T10:59:18Z",
-      "pushedAt": "2026-12-28T19:35:43Z",
-      "downloadCount": 98770,
-      "openIssuesCount": 22,
+      "pushedAt": "2026-12-29T18:31:09Z",
+      "downloadCount": 98897,
+      "openIssuesCount": 23,
       "archived": false,
       "latestReleaseDate": "2026-12-28T20:30:54Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 1164313795,
@@ -1849,12 +1890,12 @@
       "updatedAt": "2026-12-27T22:42:38Z",
       "createdAt": "2026-02-22T23:45:27Z",
       "pushedAt": "2026-12-28T16:46:50Z",
-      "downloadCount": 6407,
+      "downloadCount": 6438,
       "openIssuesCount": 0,
       "archived": false,
       "latestReleaseDate": "2026-12-21T11:09:15Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
     },
     {
       "id": 894270616,
@@ -1896,12 +1937,12 @@
       "updatedAt": "2026-12-27T12:35:16Z",
       "createdAt": "2024-11-26T04:02:05Z",
       "pushedAt": "2026-09-27T14:29:33Z",
-      "downloadCount": 2590,
+      "downloadCount": 2596,
       "openIssuesCount": 34,
       "archived": false,
       "latestReleaseDate": "2026-05-21T20:45:43Z",
-      "releaseRecency": 221,
-      "releaseRecencyText": "Released 221 days ago"
+      "releaseRecency": 222,
+      "releaseRecencyText": "Released 222 days ago"
     },
     {
       "id": 19246943,
@@ -1914,20 +1955,20 @@
       "description": "EJSON is a small library to manage encrypted secrets using asymmetric encryption.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Shopify/ejson",
-      "stargazersCount": 1488,
+      "stargazersCount": 1489,
       "forksCount": 77,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Shopify/ejson/releases{/id}",
-      "updatedAt": "2026-12-28T19:15:21Z",
+      "updatedAt": "2026-12-29T16:53:04Z",
       "createdAt": "2014-04-28T17:12:08Z",
-      "pushedAt": "2026-12-17T19:53:29Z",
-      "downloadCount": 2295711,
-      "openIssuesCount": 5,
+      "pushedAt": "2026-12-29T16:52:01Z",
+      "downloadCount": 2296503,
+      "openIssuesCount": 6,
       "archived": false,
       "latestReleaseDate": "2026-12-17T19:56:49Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago"
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago"
     },
     {
       "id": 24957315,
@@ -1940,7 +1981,7 @@
       "description": "Native Go client and CLI for HDFS — no JVM or Hadoop install required. Kerberos, delegation tokens, encryption, snapshots. Works with Hadoop 2.2.x–3.x.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/wgzhao/hdfs",
-      "stargazersCount": 1412,
+      "stargazersCount": 1411,
       "forksCount": 364,
       "language": "Go",
       "topics": [
@@ -1961,15 +2002,15 @@
         "storage"
       ],
       "releasesUrl": "https://api.github.com/repos/wgzhao/hdfs/releases{/id}",
-      "updatedAt": "2026-12-28T21:45:07Z",
+      "updatedAt": "2026-12-30T03:13:45Z",
       "createdAt": "2014-10-08T19:37:57Z",
       "pushedAt": "2026-12-28T03:55:14Z",
-      "downloadCount": 12442,
+      "downloadCount": 12457,
       "openIssuesCount": 1,
       "archived": false,
       "latestReleaseDate": "2026-12-28T03:55:25Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 1040968879,
@@ -1983,7 +2024,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/stenolabs/stenoai",
       "stargazersCount": 1409,
-      "forksCount": 191,
+      "forksCount": 192,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -2003,13 +2044,13 @@
       "releasesUrl": "https://api.github.com/repos/stenolabs/stenoai/releases{/id}",
       "updatedAt": "2026-12-28T16:59:07Z",
       "createdAt": "2025-08-19T19:26:28Z",
-      "pushedAt": "2026-12-29T07:08:01Z",
-      "downloadCount": 687006,
-      "openIssuesCount": 45,
+      "pushedAt": "2026-12-29T22:51:30Z",
+      "downloadCount": 690290,
+      "openIssuesCount": 29,
       "archived": false,
       "latestReleaseDate": "2026-11-27T07:56:46Z",
-      "releaseRecency": 32,
-      "releaseRecencyText": "Released 32 days ago"
+      "releaseRecency": 33,
+      "releaseRecencyText": "Released 33 days ago"
     },
     {
       "id": 1283007956,
@@ -2022,7 +2063,7 @@
       "description": "Local-first privacy guard: anonymize your documents before sharing with LLMs.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Rizzo-AI-Academy/rizzo-pii",
-      "stargazersCount": 1377,
+      "stargazersCount": 1380,
       "forksCount": 113,
       "language": "Python",
       "topics": [
@@ -2040,15 +2081,15 @@
         "transformers"
       ],
       "releasesUrl": "https://api.github.com/repos/Rizzo-AI-Academy/rizzo-pii/releases{/id}",
-      "updatedAt": "2026-12-28T19:47:14Z",
+      "updatedAt": "2026-12-30T09:24:58Z",
       "createdAt": "2026-06-28T12:54:44Z",
       "pushedAt": "2026-11-16T14:38:21Z",
-      "downloadCount": 15680,
+      "downloadCount": 15744,
       "openIssuesCount": 110,
       "archived": false,
       "latestReleaseDate": "2026-11-16T14:05:49Z",
-      "releaseRecency": 42,
-      "releaseRecencyText": "Released 42 days ago"
+      "releaseRecency": 43,
+      "releaseRecencyText": "Released 43 days ago"
     },
     {
       "id": 1314868034,
@@ -2061,20 +2102,20 @@
       "description": "PicLite 图轻 — 本地优先的跨平台图片与 GIF 压缩工具，支持悬浮窗、封面制作和 MCP / AI 接入。Privacy-first image & GIF compression for Web, Windows, macOS and Linux, with floating results, cover creation and MCP / AI integration.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/amiaoapp/PicLite",
-      "stargazersCount": 1319,
+      "stargazersCount": 1323,
       "forksCount": 83,
       "language": "TypeScript",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/amiaoapp/PicLite/releases{/id}",
-      "updatedAt": "2026-12-29T05:53:39Z",
+      "updatedAt": "2026-12-30T01:53:22Z",
       "createdAt": "2026-07-28T10:55:01Z",
       "pushedAt": "2026-12-21T08:15:31Z",
-      "downloadCount": 15740,
-      "openIssuesCount": 1,
+      "downloadCount": 15866,
+      "openIssuesCount": 2,
       "archived": false,
       "latestReleaseDate": "2026-12-21T10:07:21Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
     },
     {
       "id": 1172914445,
@@ -2087,7 +2128,7 @@
       "description": "Privacy-first API platform built with Tauri v2. No login, no cloud, ~60 MB RAM. A lightweight Postman alternative.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/berbicanes/apiark",
-      "stargazersCount": 1310,
+      "stargazersCount": 1311,
       "forksCount": 86,
       "language": "TypeScript",
       "topics": [
@@ -2099,15 +2140,15 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/berbicanes/apiark/releases{/id}",
-      "updatedAt": "2026-12-28T03:23:27Z",
+      "updatedAt": "2026-12-30T08:15:37Z",
       "createdAt": "2026-03-04T20:27:53Z",
       "pushedAt": "2026-03-26T08:56:32Z",
-      "downloadCount": 41814,
+      "downloadCount": 41991,
       "openIssuesCount": 54,
       "archived": false,
       "latestReleaseDate": "2026-03-25T07:45:37Z",
-      "releaseRecency": 279,
-      "releaseRecencyText": "Released 279 days ago"
+      "releaseRecency": 280,
+      "releaseRecencyText": "Released 280 days ago"
     },
     {
       "id": 669468498,
@@ -2121,7 +2162,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/geek-fun/dockit",
       "stargazersCount": 1154,
-      "forksCount": 142,
+      "forksCount": 143,
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -2148,13 +2189,13 @@
       "releasesUrl": "https://api.github.com/repos/geek-fun/dockit/releases{/id}",
       "updatedAt": "2026-12-23T08:20:48Z",
       "createdAt": "2023-07-22T11:30:02Z",
-      "pushedAt": "2026-12-29T09:08:04Z",
-      "downloadCount": 25515,
-      "openIssuesCount": 23,
+      "pushedAt": "2026-12-30T06:58:23Z",
+      "downloadCount": 25579,
+      "openIssuesCount": 25,
       "archived": false,
       "latestReleaseDate": "2026-12-14T02:59:17Z",
-      "releaseRecency": 15,
-      "releaseRecencyText": "Released 15 days ago"
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago"
     },
     {
       "id": 949433844,
@@ -2167,7 +2208,7 @@
       "description": "A modern, privacy-focused browser with a minimalistic design.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MultiboxLabs/flow-browser",
-      "stargazersCount": 1102,
+      "stargazersCount": 1101,
       "forksCount": 66,
       "language": "TypeScript",
       "topics": [
@@ -2182,15 +2223,15 @@
         "vite"
       ],
       "releasesUrl": "https://api.github.com/repos/MultiboxLabs/flow-browser/releases{/id}",
-      "updatedAt": "2026-12-29T03:00:13Z",
+      "updatedAt": "2026-12-30T00:40:15Z",
       "createdAt": "2025-03-16T13:06:59Z",
       "pushedAt": "2026-12-23T15:48:14Z",
-      "downloadCount": 869951,
+      "downloadCount": 871064,
       "openIssuesCount": 62,
       "archived": false,
       "latestReleaseDate": "2026-12-23T15:48:14Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago"
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago"
     },
     {
       "id": 151043940,
@@ -2222,12 +2263,12 @@
       "updatedAt": "2026-12-28T11:48:50Z",
       "createdAt": "2018-10-01T06:13:46Z",
       "pushedAt": "2026-12-25T07:04:45Z",
-      "downloadCount": 11860,
+      "downloadCount": 11909,
       "openIssuesCount": 6,
       "archived": false,
       "latestReleaseDate": "2026-12-25T05:07:25Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago"
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago"
     },
     {
       "id": 1234008446,
@@ -2240,7 +2281,7 @@
       "description": "A free, privacy-first automatic file organizer that quietly sorts your Downloads folder from the system tray.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/hsr88/mouzi",
-      "stargazersCount": 1088,
+      "stargazersCount": 1089,
       "forksCount": 58,
       "language": "TypeScript",
       "topics": [
@@ -2261,15 +2302,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/hsr88/mouzi/releases{/id}",
-      "updatedAt": "2026-12-29T02:08:49Z",
+      "updatedAt": "2026-12-29T15:42:32Z",
       "createdAt": "2026-05-09T16:22:54Z",
       "pushedAt": "2026-12-27T10:53:50Z",
-      "downloadCount": 129784,
+      "downloadCount": 131092,
       "openIssuesCount": 16,
       "archived": false,
       "latestReleaseDate": "2026-12-27T10:53:29Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 616501839,
@@ -2282,7 +2323,7 @@
       "description": ":shield: Take control of your Discord experience with GoofCord – a highly configurable and privacy minded discord client.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Milkshiift/GoofCord",
-      "stargazersCount": 1025,
+      "stargazersCount": 1026,
       "forksCount": 31,
       "language": "TypeScript",
       "topics": [
@@ -2304,15 +2345,15 @@
         "vencord"
       ],
       "releasesUrl": "https://api.github.com/repos/Milkshiift/GoofCord/releases{/id}",
-      "updatedAt": "2026-12-29T04:17:59Z",
+      "updatedAt": "2026-12-29T21:17:34Z",
       "createdAt": "2023-03-20T14:08:20Z",
       "pushedAt": "2026-12-13T16:05:45Z",
-      "downloadCount": 156479,
+      "downloadCount": 156713,
       "openIssuesCount": 35,
       "archived": false,
       "latestReleaseDate": "2026-12-02T12:56:37Z",
-      "releaseRecency": 26,
-      "releaseRecencyText": "Released 26 days ago"
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago"
     },
     {
       "id": 1113287126,
@@ -2333,12 +2374,12 @@
       "updatedAt": "2026-12-23T06:30:49Z",
       "createdAt": "2025-12-09T19:12:39Z",
       "pushedAt": "2026-08-14T13:38:33Z",
-      "downloadCount": 13450,
+      "downloadCount": 13616,
       "openIssuesCount": 35,
       "archived": false,
       "latestReleaseDate": "2026-05-20T14:17:04Z",
-      "releaseRecency": 222,
-      "releaseRecencyText": "Released 222 days ago"
+      "releaseRecency": 223,
+      "releaseRecencyText": "Released 223 days ago"
     },
     {
       "id": 726294467,
@@ -2351,8 +2392,8 @@
       "description": "Salvanza: open-source backup client for Proxmox Backup Server. Folder and whole-machine backups on Windows, Linux based systems (amd64 and arm64), with a desktop app, background service, text mode interface, command line, and bootable backup/restore ISO. Restore, Undelete, Roll back, encryption, deduplication and P2V. GPL-3.0",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Salvanza/salvanza_client",
-      "stargazersCount": 536,
-      "forksCount": 55,
+      "stargazersCount": 537,
+      "forksCount": 54,
       "language": "Go",
       "topics": [
         "backup",
@@ -2367,15 +2408,15 @@
         "windows-pbs-client"
       ],
       "releasesUrl": "https://api.github.com/repos/Salvanza/salvanza_client/releases{/id}",
-      "updatedAt": "2026-12-27T02:25:11Z",
+      "updatedAt": "2026-12-29T19:27:19Z",
       "createdAt": "2023-12-02T00:59:55Z",
-      "pushedAt": "2026-12-27T11:23:13Z",
-      "downloadCount": 8633,
+      "pushedAt": "2026-12-30T08:46:48Z",
+      "downloadCount": 8677,
       "openIssuesCount": 8,
       "archived": false,
       "latestReleaseDate": "2026-12-06T11:11:40Z",
-      "releaseRecency": 22,
-      "releaseRecencyText": "Released 22 days ago"
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago"
     },
     {
       "id": 1033965075,
@@ -2388,20 +2429,20 @@
       "description": "A very small, very simple, yet very secure encryption tool.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Picocrypt-NG/Picocrypt-NG",
-      "stargazersCount": 524,
+      "stargazersCount": 525,
       "forksCount": 31,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Picocrypt-NG/Picocrypt-NG/releases{/id}",
-      "updatedAt": "2026-12-28T20:11:16Z",
+      "updatedAt": "2026-12-29T11:43:17Z",
       "createdAt": "2025-08-07T16:11:35Z",
       "pushedAt": "2026-12-28T16:18:00Z",
-      "downloadCount": 36521,
+      "downloadCount": 36976,
       "openIssuesCount": 5,
       "archived": false,
       "latestReleaseDate": "2026-12-27T19:59:28Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago"
     },
     {
       "id": 200452183,
@@ -2431,12 +2472,12 @@
       "updatedAt": "2026-12-22T13:28:30Z",
       "createdAt": "2019-08-04T05:06:57Z",
       "pushedAt": "2026-12-20T23:51:50Z",
-      "downloadCount": 8097,
+      "downloadCount": 8131,
       "openIssuesCount": 41,
       "archived": false,
       "latestReleaseDate": "2026-02-25T04:34:29Z",
-      "releaseRecency": 307,
-      "releaseRecencyText": "Released 307 days ago"
+      "releaseRecency": 308,
+      "releaseRecencyText": "Released 308 days ago"
     },
     {
       "id": 1157592286,
@@ -2462,13 +2503,13 @@
       "releasesUrl": "https://api.github.com/repos/fjrevoredo/mini-diarium/releases{/id}",
       "updatedAt": "2026-12-28T23:13:18Z",
       "createdAt": "2026-02-14T02:22:58Z",
-      "pushedAt": "2026-12-29T03:12:46Z",
-      "downloadCount": 19840,
+      "pushedAt": "2026-12-29T17:11:42Z",
+      "downloadCount": 19997,
       "openIssuesCount": 13,
       "archived": false,
       "latestReleaseDate": "2026-12-28T16:23:54Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 67684772,
@@ -2495,13 +2536,13 @@
       "releasesUrl": "https://api.github.com/repos/Scille/parsec-cloud/releases{/id}",
       "updatedAt": "2026-12-19T19:07:55Z",
       "createdAt": "2016-09-08T08:38:02Z",
-      "pushedAt": "2026-12-29T09:18:11Z",
-      "downloadCount": 178713,
+      "pushedAt": "2026-12-30T09:22:49Z",
+      "downloadCount": 178939,
       "openIssuesCount": 581,
       "archived": false,
       "latestReleaseDate": "2026-10-28T13:42:22Z",
-      "releaseRecency": 61,
-      "releaseRecencyText": "Released 61 days ago"
+      "releaseRecency": 62,
+      "releaseRecencyText": "Released 62 days ago"
     },
     {
       "id": 649369073,
@@ -2537,12 +2578,12 @@
       "updatedAt": "2026-12-28T00:29:31Z",
       "createdAt": "2023-06-04T16:23:40Z",
       "pushedAt": "2026-12-18T20:33:16Z",
-      "downloadCount": 42625,
+      "downloadCount": 42882,
       "openIssuesCount": 0,
       "archived": false,
       "latestReleaseDate": "2026-12-18T17:43:59Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago"
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago"
     },
     {
       "id": 988417687,
@@ -2584,12 +2625,12 @@
       "updatedAt": "2026-12-19T09:59:02Z",
       "createdAt": "2025-05-22T14:14:18Z",
       "pushedAt": "2026-12-24T21:17:15Z",
-      "downloadCount": 3239,
+      "downloadCount": 3244,
       "openIssuesCount": 61,
       "archived": false,
       "latestReleaseDate": "2026-11-28T06:49:30Z",
-      "releaseRecency": 31,
-      "releaseRecencyText": "Released 31 days ago"
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago"
     }
   ]
 }
