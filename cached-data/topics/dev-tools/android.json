@@ -1,7 +1,7 @@
 {
   "category": "topics/dev-tools",
   "platform": "android",
-  "lastUpdated": "2026-12-31T09:02:49.677265Z",
+  "lastUpdated": "2027-01-01T09:27:04.823417Z",
   "totalCount": 11,
   "repositories": [
     {
@@ -15,8 +15,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/termux/termux-app",
-      "stargazersCount": 68302,
-      "forksCount": 8935,
+      "stargazersCount": 68369,
+      "forksCount": 8960,
       "language": "Java",
       "topics": [
         "android",
@@ -26,15 +26,15 @@
         "termux"
       ],
       "releasesUrl": "https://api.github.com/repos/termux/termux-app/releases{/id}",
-      "updatedAt": "2026-12-31T09:03:03Z",
+      "updatedAt": "2027-01-01T09:53:58Z",
       "createdAt": "2015-10-23T09:42:46Z",
       "pushedAt": "2026-12-19T23:24:42Z",
-      "downloadCount": 12228507,
-      "openIssuesCount": 686,
+      "downloadCount": 12250135,
+      "openIssuesCount": 690,
       "archived": false,
       "latestReleaseDate": "2025-05-22T22:47:26Z",
-      "releaseRecency": 587,
-      "releaseRecencyText": "Released 587 days ago"
+      "releaseRecency": 588,
+      "releaseRecencyText": "Released 588 days ago"
     },
     {
       "id": 1289958986,
@@ -47,8 +47,8 @@
       "description": "A fast, GPU-accelerated cross-platform terminal, SSH workspace, and native home for AI CLI workflows, written in Rust.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kuddev/pebrel",
-      "stargazersCount": 4227,
-      "forksCount": 245,
+      "stargazersCount": 4247,
+      "forksCount": 244,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -73,15 +73,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Kuddev/pebrel/releases{/id}",
-      "updatedAt": "2026-12-31T08:40:29Z",
+      "updatedAt": "2027-01-01T09:47:58Z",
       "createdAt": "2026-07-05T12:17:36Z",
-      "pushedAt": "2026-12-31T05:53:42Z",
-      "downloadCount": 97939,
-      "openIssuesCount": 109,
+      "pushedAt": "2027-01-01T07:21:30Z",
+      "downloadCount": 98949,
+      "openIssuesCount": 115,
       "archived": false,
-      "latestReleaseDate": "2026-12-28T03:31:48Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago"
+      "latestReleaseDate": "2026-12-31T10:43:06Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 632255125,
@@ -94,7 +94,7 @@
       "description": "Turn your Android device into a powerful game streaming terminal! Gawr! ✨",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/qiin2333/moonlight-vplus",
-      "stargazersCount": 5482,
+      "stargazersCount": 5496,
       "forksCount": 171,
       "language": "Kotlin",
       "topics": [
@@ -104,15 +104,15 @@
         "sunshine"
       ],
       "releasesUrl": "https://api.github.com/repos/qiin2333/moonlight-vplus/releases{/id}",
-      "updatedAt": "2026-12-31T09:21:59Z",
+      "updatedAt": "2027-01-01T09:47:00Z",
       "createdAt": "2023-04-25T03:14:39Z",
-      "pushedAt": "2026-12-31T09:10:32Z",
-      "downloadCount": 466934,
-      "openIssuesCount": 151,
+      "pushedAt": "2027-01-01T08:12:59Z",
+      "downloadCount": 468275,
+      "openIssuesCount": 152,
       "archived": false,
       "latestReleaseDate": "2026-12-25T03:22:33Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago"
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago"
     },
     {
       "id": 32483164,
@@ -125,7 +125,7 @@
       "description": "a cross-platform, terminal-based music player, audio engine, metadata indexer, and server in c++",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/clangen/musikcube",
-      "stargazersCount": 4879,
+      "stargazersCount": 4880,
       "forksCount": 322,
       "language": "C++",
       "topics": [
@@ -144,15 +144,15 @@
         "wasapi"
       ],
       "releasesUrl": "https://api.github.com/repos/clangen/musikcube/releases{/id}",
-      "updatedAt": "2026-12-30T08:56:28Z",
+      "updatedAt": "2027-01-01T08:22:06Z",
       "createdAt": "2015-03-18T20:41:57Z",
-      "pushedAt": "2026-12-31T06:32:35Z",
-      "downloadCount": 157040,
+      "pushedAt": "2027-01-01T09:44:48Z",
+      "downloadCount": 157182,
       "openIssuesCount": 103,
       "archived": false,
       "latestReleaseDate": "2025-09-21T07:16:59Z",
-      "releaseRecency": 466,
-      "releaseRecencyText": "Released 466 days ago"
+      "releaseRecency": 467,
+      "releaseRecencyText": "Released 467 days ago"
     },
     {
       "id": 1489138749,
@@ -165,8 +165,8 @@
       "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/stencil-hq/tern",
-      "stargazersCount": 3624,
-      "forksCount": 433,
+      "stargazersCount": 3673,
+      "forksCount": 440,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -180,15 +180,15 @@
         "terminal-multiplexer"
       ],
       "releasesUrl": "https://api.github.com/repos/stencil-hq/tern/releases{/id}",
-      "updatedAt": "2026-12-31T09:23:31Z",
+      "updatedAt": "2027-01-01T08:45:07Z",
       "createdAt": "2026-12-08T23:15:03Z",
-      "pushedAt": "2026-12-31T09:29:41Z",
-      "downloadCount": 6414,
-      "openIssuesCount": 669,
+      "pushedAt": "2027-01-01T09:40:22Z",
+      "downloadCount": 7463,
+      "openIssuesCount": 639,
       "archived": false,
       "latestReleaseDate": "2026-12-31T03:42:23Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 812362660,
@@ -201,8 +201,8 @@
       "description": "Mobile Git client for syncing a repository between remote and a local directory",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ViscousPot/GitSync",
-      "stargazersCount": 2657,
-      "forksCount": 219,
+      "stargazersCount": 2661,
+      "forksCount": 220,
       "language": "Dart",
       "topics": [
         "git",
@@ -211,15 +211,15 @@
         "sync"
       ],
       "releasesUrl": "https://api.github.com/repos/ViscousPot/GitSync/releases{/id}",
-      "updatedAt": "2026-12-31T01:18:49Z",
+      "updatedAt": "2027-01-01T09:33:01Z",
       "createdAt": "2024-06-08T17:10:16Z",
-      "pushedAt": "2026-12-29T00:42:06Z",
-      "downloadCount": 23268,
-      "openIssuesCount": 219,
+      "pushedAt": "2026-12-31T19:27:48Z",
+      "downloadCount": 23626,
+      "openIssuesCount": 221,
       "archived": false,
-      "latestReleaseDate": "2026-12-28T19:41:08Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago"
+      "latestReleaseDate": "2026-12-31T16:21:51Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 1191052193,
@@ -232,8 +232,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "stargazersCount": 10774,
-      "forksCount": 1386,
+      "stargazersCount": 10811,
+      "forksCount": 1399,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -258,15 +258,15 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/PurpleDoubleD/locally-uncensored/releases{/id}",
-      "updatedAt": "2026-12-31T08:07:30Z",
+      "updatedAt": "2027-01-01T09:35:14Z",
       "createdAt": "2026-03-24T21:52:47Z",
-      "pushedAt": "2026-12-31T08:25:17Z",
-      "downloadCount": 1773800,
-      "openIssuesCount": 167,
+      "pushedAt": "2027-01-01T09:46:37Z",
+      "downloadCount": 1794402,
+      "openIssuesCount": 172,
       "archived": false,
       "latestReleaseDate": "2026-12-23T13:55:02Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago"
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago"
     },
     {
       "id": 1051789550,
@@ -279,8 +279,8 @@
       "description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Gaurav-Gosain/tuios",
-      "stargazersCount": 7087,
-      "forksCount": 383,
+      "stargazersCount": 7091,
+      "forksCount": 386,
       "language": "Go",
       "topics": [
         "ai-agents",
@@ -305,15 +305,15 @@
         "zellij-alternative"
       ],
       "releasesUrl": "https://api.github.com/repos/Gaurav-Gosain/tuios/releases{/id}",
-      "updatedAt": "2026-12-31T09:26:30Z",
+      "updatedAt": "2027-01-01T08:28:57Z",
       "createdAt": "2025-09-06T18:13:51Z",
-      "pushedAt": "2026-12-31T09:22:27Z",
-      "downloadCount": 77449,
-      "openIssuesCount": 25,
+      "pushedAt": "2027-01-01T09:20:16Z",
+      "downloadCount": 78217,
+      "openIssuesCount": 26,
       "archived": false,
       "latestReleaseDate": "2026-12-30T17:52:11Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today"
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday"
     },
     {
       "id": 741230168,
@@ -326,20 +326,20 @@
       "description": "Generate images of code and terminal output 📸",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/charmbracelet/freeze",
-      "stargazersCount": 4949,
-      "forksCount": 115,
+      "stargazersCount": 4950,
+      "forksCount": 116,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/charmbracelet/freeze/releases{/id}",
-      "updatedAt": "2026-12-28T21:54:52Z",
+      "updatedAt": "2026-12-31T10:40:08Z",
       "createdAt": "2024-01-10T00:51:47Z",
       "pushedAt": "2026-09-16T14:00:08Z",
-      "downloadCount": 110675,
-      "openIssuesCount": 79,
+      "downloadCount": 111094,
+      "openIssuesCount": 80,
       "archived": false,
       "latestReleaseDate": "2025-04-01T23:42:28Z",
-      "releaseRecency": 638,
-      "releaseRecencyText": "Released 638 days ago"
+      "releaseRecency": 639,
+      "releaseRecencyText": "Released 639 days ago"
     },
     {
       "id": 618514446,
@@ -352,8 +352,8 @@
       "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gptme/gptme",
-      "stargazersCount": 4605,
-      "forksCount": 584,
+      "stargazersCount": 4606,
+      "forksCount": 592,
       "language": "Python",
       "topics": [
         "agent",
@@ -378,15 +378,15 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/gptme/gptme/releases{/id}",
-      "updatedAt": "2026-12-30T15:34:28Z",
+      "updatedAt": "2027-01-01T09:18:33Z",
       "createdAt": "2023-03-24T16:25:01Z",
-      "pushedAt": "2026-12-31T09:30:41Z",
-      "downloadCount": 22881,
-      "openIssuesCount": 231,
+      "pushedAt": "2027-01-01T09:50:36Z",
+      "downloadCount": 23370,
+      "openIssuesCount": 145,
       "archived": false,
-      "latestReleaseDate": "2026-12-29T13:35:39Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday"
+      "latestReleaseDate": "2026-12-31T11:14:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today"
     },
     {
       "id": 656839452,
@@ -399,20 +399,20 @@
       "description": "Send emails from your terminal 📬",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/charmbracelet/pop",
-      "stargazersCount": 2946,
+      "stargazersCount": 2947,
       "forksCount": 79,
       "language": "Go",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/charmbracelet/pop/releases{/id}",
-      "updatedAt": "2026-12-25T15:36:08Z",
+      "updatedAt": "2027-01-01T06:20:39Z",
       "createdAt": "2023-06-21T18:45:38Z",
       "pushedAt": "2026-11-09T12:53:15Z",
-      "downloadCount": 29306,
+      "downloadCount": 29395,
       "openIssuesCount": 31,
       "archived": false,
       "latestReleaseDate": "2026-08-20T12:29:01Z",
-      "releaseRecency": 132,
-      "releaseRecencyText": "Released 132 days ago"
+      "releaseRecency": 133,
+      "releaseRecencyText": "Released 133 days ago"
     }
   ]
 }
